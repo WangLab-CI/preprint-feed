@@ -40,9 +40,9 @@ How it works: `build_feed.py` runs on GitHub Actions twice a day (05:30 and 17:3
 
 | URL | What |
 |---|---|
-| `https://OWNER.github.io/REPO/feed.xml` | All topics: add this to FeedFlow |
-| `https://OWNER.github.io/REPO/<topic>.xml` | One feed per topic, e.g. `single-cell-spatial.xml` |
-| `https://OWNER.github.io/REPO/` | Phone-friendly page with topic filter buttons and abstracts |
+| `https://wanglab-ci.github.io/preprint-feed/feed.xml` | All topics: add this to FeedFlow |
+| `https://wanglab-ci.github.io/preprint-feed/<topic>.xml` | One feed per topic, e.g. `single-cell-spatial.xml` |
+| `https://wanglab-ci.github.io/preprint-feed/` | Phone-friendly page with topic filter buttons and abstracts |
 
 Each title starts with its topic, e.g. `[Single-cell] ...`, so the widget shows why a paper is there. A paper stays in the feed for 7 days.
 

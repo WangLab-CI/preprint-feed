@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Build feed
-        run: python build_feed.py "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+        run: python build_feed.py "https://wanglab-ci.github.io/${{ github.event.repository.name }}"
       - name: Commit feed
         run: |
           git config user.name "github-actions[bot]"
