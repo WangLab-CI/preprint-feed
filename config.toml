@@ -11,7 +11,7 @@ title = "Daily preprints"
 fetch_days = 3            # look back this many days each run (covers late postings)
 keep_days = 7             # how long a paper stays in the feed
 include_revisions = false # false = only first versions (genuinely new preprints)
-tag_titles = true         # prefix titles with the topic, e.g. "[Single-cell] ..."
+tag_titles = false        # prefix titles with the topic, e.g. "[Single-cell] ..."
 max_items = 400
 # How strongly a paper must match a topic. Each keyword scores +3 if it is in the title,
 # plus 1 per mention in the abstract (up to 3). 1 = any mention at all; 2 = default;

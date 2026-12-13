@@ -44,7 +44,7 @@ How it works: `build_feed.py` runs on GitHub Actions twice a day (05:30 and 17:3
 | `https://wanglab-ci.github.io/preprint-feed/<topic>.xml` | One feed per topic, e.g. `single-cell-spatial.xml` |
 | `https://wanglab-ci.github.io/preprint-feed/` | Phone-friendly page with topic filter buttons and abstracts |
 
-Each title starts with its topic, e.g. `[Single-cell] ...`, so the widget shows why a paper is there. A paper stays in the feed for 7 days.
+Titles are shown as published; to prefix each with its topic (e.g. `[Single-cell] ...`), set `tag_titles = true` in `config.toml`. A paper stays in the feed for 7 days.
 
 **Changing topics:** edit `config.toml` on github.com (open the file and click the pencil icon). The feed rebuilds within a couple of minutes. The comments in the file explain how matching works: `*` wildcards, `require_any`, `min_score`, and following named authors.
 
