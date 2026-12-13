@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Cancer genomics</title>
-<id>urn:preprint-feed:https://example.github.io/preprints/cancer-genomics.xml</id>
-<updated>2026-12-13T18:38:38Z</updated>
-<link rel="self" href="https://example.github.io/preprints/cancer-genomics.xml"/>
+<id>urn:preprint-feed:https://WangLab-CI.github.io/preprint-feed/cancer-genomics.xml</id>
+<updated>2026-12-13T19:26:14Z</updated>
+<link rel="self" href="https://WangLab-CI.github.io/preprint-feed/cancer-genomics.xml"/>
 <entry>
 <title>[Cancer] pyMut: a Python toolkit for integrated somatic mutation analysis of VCF and MAF data in cancer genomics</title>
 <id>https://doi.org/10.64898/2026.12.10.772889</id>

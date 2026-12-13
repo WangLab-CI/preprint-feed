@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Epigenetics &amp; chromatin</title>
-<id>urn:preprint-feed:https://example.github.io/preprints/epigenetics-chromatin.xml</id>
-<updated>2026-12-13T18:38:38Z</updated>
-<link rel="self" href="https://example.github.io/preprints/epigenetics-chromatin.xml"/>
+<id>urn:preprint-feed:https://WangLab-CI.github.io/preprint-feed/epigenetics-chromatin.xml</id>
+<updated>2026-12-13T19:26:14Z</updated>
+<link rel="self" href="https://WangLab-CI.github.io/preprint-feed/epigenetics-chromatin.xml"/>
 <entry>
 <title>[Epigenetics] Data-driven guidelines for high-quality CUT&amp;Tag experiments</title>
 <id>https://doi.org/10.64898/2026.12.10.773148</id>
