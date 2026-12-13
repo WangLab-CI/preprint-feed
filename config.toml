@@ -1,0 +1,75 @@
+# Keyword-filtered preprint feed: edit this file to change what you see.
+#
+# Matching rules (title + abstract, case-insensitive):
+#   - a space or hyphen matches either, so "single cell" also matches "single-cell"
+#   - * at the end of a word matches any ending: "tumo*" matches tumor, tumour, tumours
+#   - require_any (optional): the paper must ALSO mention one of these
+#   - authors (optional): matches the author list instead, e.g. "Wang, G." or "Smith, J*"
+
+[feed]
+title = "Daily preprints"
+fetch_days = 3            # look back this many days each run (covers late postings)
+keep_days = 7             # how long a paper stays in the feed
+include_revisions = false # false = only first versions (genuinely new preprints)
+tag_titles = true         # prefix titles with the topic, e.g. "[Single-cell] ..."
+max_items = 400
+# How strongly a paper must match a topic. Each keyword scores +3 if it is in the title,
+# plus 1 per mention in the abstract (up to 3). 1 = any mention at all; 2 = default;
+# 3+ = only papers clearly about the topic.
+min_score = 2
+biorxiv = true
+medrxiv = true
+europepmc = true          # also Research Square, Preprints.org, SSRN etc. (via Europe PMC)
+
+# Words that drop a paper whatever else it matches.
+exclude = []
+
+[[topic]]
+name = "Cancer genomics"
+short = "Cancer"
+keywords = [
+  "cancer genom*", "tumo* genom*", "somatic mutation*", "driver mutation*",
+  "clonal evolution", "tumo* evolution", "cancer evolution", "intratumo* heterogeneity",
+  "copy number alteration*", "copy number aberration*", "somatic copy number", "ctDNA", "cell-free DNA", "circulating tumo* DNA", "liquid biops*",
+  "mutational signature*", "whole genome sequencing", "tumo* microenvironment",
+]
+
+[[topic]]
+name = "Single-cell & spatial"
+short = "Single-cell"
+keywords = [
+  "single cell", "scRNA-seq", "snRNA-seq", "scATAC-seq", "multiome",
+  "spatial transcriptomic*", "spatial omics", "spatial proteomic*", "spatially resolved",
+  "Visium", "Xenium", "MERFISH", "CosMx", "Slide-seq", "Stereo-seq", "CODEX", "imaging mass cytometry",
+]
+
+[[topic]]
+name = "Computational & ML biology"
+short = "ML"
+keywords = [
+  "deep learning", "machine learning", "neural network*", "foundation model*",
+  "language model*", "transformer*", "generative model*", "diffusion model*",
+  "variational autoencoder*", "graph neural network*", "contrastive learning",
+]
+# Only keep ML papers on molecular data (otherwise this matches half of bioRxiv,
+# plus lots of medical-imaging work). Add "cancer", "tumo*" here to include imaging too.
+require_any = [
+  "genomic*", "single cell", "transcriptom*", "epigen*", "chromatin", "methylation",
+  "spatial transcriptom*", "spatial omics", "multi-omic*", "gene expression",
+  "gene regulat*", "somatic mutation*", "sequencing data",
+]
+
+[[topic]]
+name = "Epigenetics & chromatin"
+short = "Epigenetics"
+keywords = [
+  "epigenetic*", "epigenom*", "DNA methylation", "methylome", "chromatin",
+  "histone modification*", "histone mark*", "ATAC-seq", "ChIP-seq", "CUT&Tag", "CUT&RUN",
+  "Hi-C", "3D genome", "enhancer-promoter", "cis-regulatory", "polycomb",
+]
+
+# Follow specific people: uncomment and add names as they appear in author lists.
+# [[topic]]
+# name = "Followed authors"
+# short = "Author"
+# authors = ["Smith, J*", "Garcia, M. A."]

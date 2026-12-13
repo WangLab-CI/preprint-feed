@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Daily preprints</title>
+    <dateCreated>Sun, 13 Dec 2026 18:30:00 GMT</dateCreated>
+  </head>
+  <body>
+    <outline text="Cancer" title="Cancer">
+      <outline type="rss" text="bioRxiv: Cancer Biology" title="bioRxiv: Cancer Biology"
+        xmlUrl="https://connect.biorxiv.org/biorxiv_xml.php?subject=cancer_biology"
+        htmlUrl="https://www.biorxiv.org/collection/cancer-biology"/>
+      <outline type="rss" text="medRxiv: Oncology" title="medRxiv: Oncology"
+        xmlUrl="https://connect.medrxiv.org/medrxiv_xml.php?subject=oncology"
+        htmlUrl="https://www.medrxiv.org/collection/oncology"/>
+    </outline>
+    <outline text="Genomics, single-cell &amp; spatial" title="Genomics, single-cell &amp; spatial">
+      <outline type="rss" text="bioRxiv: Genomics" title="bioRxiv: Genomics"
+        xmlUrl="https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+        htmlUrl="https://www.biorxiv.org/collection/genomics"/>
+      <outline type="rss" text="medRxiv: Genetic and Genomic Medicine" title="medRxiv: Genetic and Genomic Medicine"
+        xmlUrl="https://connect.medrxiv.org/medrxiv_xml.php?subject=genetic_and_genomic_medicine"
+        htmlUrl="https://www.medrxiv.org/collection/genetic-and-genomic-medicine"/>
+    </outline>
+    <outline text="Computational &amp; ML biology" title="Computational &amp; ML biology">
+      <outline type="rss" text="bioRxiv: Bioinformatics" title="bioRxiv: Bioinformatics"
+        xmlUrl="https://connect.biorxiv.org/biorxiv_xml.php?subject=bioinformatics"
+        htmlUrl="https://www.biorxiv.org/collection/bioinformatics"/>
+      <outline type="rss" text="bioRxiv: Systems Biology" title="bioRxiv: Systems Biology"
+        xmlUrl="https://connect.biorxiv.org/biorxiv_xml.php?subject=systems_biology"
+        htmlUrl="https://www.biorxiv.org/collection/systems-biology"/>
+      <outline type="rss" text="arXiv: q-bio Genomics, Quant. Methods, Cell Behavior" title="arXiv: q-bio Genomics, Quant. Methods, Cell Behavior"
+        xmlUrl="https://rss.arxiv.org/rss/q-bio.GN+q-bio.QM+q-bio.CB"
+        htmlUrl="https://arxiv.org/list/q-bio/new"/>
+      <outline type="rss" text="arXiv: ML for single-cell, spatial, cancer &amp; epigenomics" title="arXiv: ML for single-cell, spatial, cancer &amp; epigenomics"
+        xmlUrl="https://export.arxiv.org/api/query?search_query=%28abs:%22single-cell%22+OR+abs:scRNA-seq+OR+abs:%22spatial+transcriptomics%22+OR+abs:%22DNA+methylation%22+OR+abs:chromatin+OR+abs:cancer+OR+abs:tumor+OR+abs:genomics%29+AND+%28cat:q-bio.*+OR+cat:cs.LG+OR+cat:stat.ML%29&amp;sortBy=submittedDate&amp;sortOrder=descending&amp;max_results=30"
+        htmlUrl="https://arxiv.org"/>
+    </outline>
+    <outline text="Epigenetics &amp; chromatin" title="Epigenetics &amp; chromatin">
+      <outline type="rss" text="bioRxiv: Genetics" title="bioRxiv: Genetics"
+        xmlUrl="https://connect.biorxiv.org/biorxiv_xml.php?subject=genetics"
+        htmlUrl="https://www.biorxiv.org/collection/genetics"/>
+      <outline type="rss" text="bioRxiv: Molecular Biology" title="bioRxiv: Molecular Biology"
+        xmlUrl="https://connect.biorxiv.org/biorxiv_xml.php?subject=molecular_biology"
+        htmlUrl="https://www.biorxiv.org/collection/molecular-biology"/>
+    </outline>
+  </body>
+</opml>
