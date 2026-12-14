@@ -36,7 +36,7 @@ The arXiv q-bio feed is empty at weekends because arXiv doesn't announce new pap
 
 The subject feeds give you everything in a field. The keyword feed gives you only the papers that match your topics, from bioRxiv, medRxiv, and (via Europe PMC) Research Square, Preprints.org, SSRN and other servers. Once it's running, you can remove the subject feeds and keep just this one.
 
-How it works: `build_feed.py` runs on GitHub Actions twice a day (05:30 and 17:30 UTC). It reads `config.toml`, checks the last 3 days of new preprints, scores each one against your topics, and publishes the results to GitHub Pages:
+How it works: `build_feed.py` runs on GitHub Actions every 4 hours. It reads `config.toml`, checks the last 3 days of new preprints, scores each one against your topics, and publishes the results to GitHub Pages:
 
 | URL | What |
 |---|---|

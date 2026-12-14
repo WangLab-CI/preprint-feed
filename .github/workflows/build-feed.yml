@@ -2,8 +2,9 @@ name: Build preprint feed
 
 on:
   schedule:
-    - cron: "30 5 * * *"    # 05:30 UTC, before your morning
-    - cron: "30 17 * * *"   # 17:30 UTC, picks up the day's later postings
+    # Every 4 hours, off the busy top of the hour. GitHub sometimes drops a
+    # scheduled run, so frequent runs mean a skipped one doesn't matter.
+    - cron: "17 */4 * * *"
   workflow_dispatch:        # "Run workflow" button on the Actions tab
   push:
     paths: [config.toml, build_feed.py]   # rebuild as soon as you edit keywords
