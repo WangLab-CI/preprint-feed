@@ -2,8 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Cancer genomics</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/cancer-genomics.xml</id>
-<updated>2026-12-13T22:41:22Z</updated>
+<updated>2026-12-14T08:55:02Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/cancer-genomics.xml"/>
+<entry>
+<title>Utility of clinical nanopore long-read whole-genome sequencing for resolving complex genotypes at the OPN1LW/OPN1MW paralogous gene cluster</title>
+<id>https://doi.org/10.64898/2026.12.11.26370214</id>
+<link href="https://www.medrxiv.org/content/10.64898/2026.12.11.26370214v1"/>
+<updated>2026-12-13T00:00:00Z</updated>
+<published>2026-12-13T00:00:00Z</published>
+<author><name>Buena-Atienza, E; Gross, C; Admard, J; Achberger, K et al.</name></author>
+<category term="Cancer genomics"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Cancer genomics&lt;/b&gt; — medRxiv · genetic and genomic medicine&lt;/p&gt;&lt;p&gt;Buena-Atienza, E; Gross, C; Admard, J; Achberger, K et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: whole genome sequencing&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Background: The utility of long-read genome sequencing (lrGS) for variant detection in clinical genetics is increasingly recognized. However, the extent of its added diagnostic value remains incompletely defined. Comparative assessments are commonly performed against short-read genome and exome sequencing. Although lrGS has demonstrated apparent advantages, its accuracy and robustness in technically challenging loci require systematic investigation, through benchmarking with expert-led custom genotyping strategies that represent the gold-standard for the respective clinical indications. Here we evaluated exemplarily the utility of Nanopore lrGS to reconstruct the order and location of disease-linked variants at the complex OPN1LW/OPN1MW (LW/MW) gene cluster. Methods: We evaluated the performance of lrGS for ten subjects carrying different types of variants within the LW/MW gene cluster, including clinically relevant genotypes causing Blue Cone Monochromacy (BCM) and other LW/MW gene cluster-linked disorders. We compared the usage of longer reads (20-40kb) with standard long-read lengths (10-20kb). Beyond genome-wide alignment-based analysis, we evaluated a dedicated phasing analysis to differentiate paralogous gene copies and annotate variants for interpretation. Furthermore, we applied long-read RNA sequencing to identify which gene copies are expressed in human retina and retinal organoids. Results: We corroborated a deletion in a female carrier of BCM and reconstructed gene-copy order in six diagnostic cases with exon 3 haplotypes, hybrid copies or rare variants, as well as in biosamples from a human postmortem eye donor and two iPSC-derived retinal organoids. Our approach enabled confirmation or exclusion of LW/MW gene cluster-related molecular diagnoses in all samples. An N50 read length of &amp;gt;20kb and super-accuracy basecalling was beneficial for reconstructing the order of gene copies. By analysing haplotypes of LW and MW transcripts, the lrGS-based array order matched the gradient expression model in the human retina while a skewed overrepresentation of MW transcripts was detected in the retinal organoids. Conclusions: We demonstrate the validity of a lrGS-based phasing approach for gene array reconstruction in previously incompletely characterized complex LW/MW genotypes. Thus, lrGS provides an unprecedented clinical utility for this locus because discrimination and the order of disease-bearing copies is essential for unambiguous diagnosis. Full-length transcript analysis can aid to discriminate LW from MW expression.&lt;/p&gt;</summary>
+</entry>
 <entry>
 <title>pyMut: a Python toolkit for integrated somatic mutation analysis of VCF and MAF data in cancer genomics</title>
 <id>https://doi.org/10.64898/2026.12.10.772889</id>

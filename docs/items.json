@@ -1,5 +1,78 @@
 [
 {
+"doi": "10.64898/2026.12.12.773555",
+"title": "ROI Protein Browser: from tissue regions of interest to publication-ready spatial omics figures",
+"authors": "Ribeiro de Souza, B.; Gomez-Cardona, E.; Nazri, J.; Aletaha, M.; Ghaffari-Nazari, H.; Ghavami, M.; Lim, C. J.; Reid, G. S. D.; Lange, P. F.",
+"abstract": "Summary: Spatial omics studies measure regions of interest (ROIs), from compartments to single cells in a tissue. Visualizing these measurements back in their tissue context enables deeper interpretation. Available visualization solutions generally require programming, complex setup or lack functionality and do not generate publication-ready figures. ROI Protein Browser is a user-friendly, coding-free web application that overlays any ROI-based spatial data onto tissue images to generate fully customizable, high-quality figures. High-content data can be filtered by optional feature metadata (e.g., p-values, log2FC), with the same style maintained across multiple features for batch export. We applied ROI Protein Browser to visualize datasets generated using Deep Visual Proteomics, immunofluorescence-guided phosphoproteomics, and spot-level spatial transcriptomics. Availability and implementation: ROI Protein Browser is deployed and freely available at https://proteinbrowser.langelab.org. Source code (MIT license): https://github.com/LangeLab/roiprotbrowser.",
+"date": "2026-12-13",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773555v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 5,
+"hits": [
+"spatial omics",
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.64898/2026.12.13.773672",
+"title": "Devo: A spatiotemporal world model of cell state across development and disease",
+"authors": "He, S.; Cui, Y.; Alameri, A.; Ye, H.; Queen, O.; Lu, P.; Baig, Y.; Zhu, X.; Sun, W.; Huang, Z.; Sun, E.; Leong, K. W.; Qiu, X.; Zhou, J.; Quake, S. R.; Zou, J.",
+"abstract": "Cellular states change over time through the interplay of intracellular regulation, cell-cell interactions, and environmental cues. Predicting these changes requires models capable of simulating cellular trajectories over extended time horizons while accounting for changes in both cellular state and external conditions. Here we introduce Devo, a generative conditional flow-matching model that learns conditional transitions between cell states from cross-sectional single-cell measurements and composes them into long-horizon predictions. Trained on 1.76 million cells spanning zebrafish, mouse, and human embryogenesis, Devo outperforms linear extrapolation and existing single-cell models in predicting developmental changes in gene expression. Devo further retains most of its single-step predictive accuracy across up to 18 successive developmental transitions, whereas competing methods progressively lose accuracy as the transitions accumulate. Across diverse biological systems, we demonstrate that Devo predicts tissue defects following genetic knockout, captures nonlinear responses to previously untested morphogen combinations, and recovers delayed cortical differentiation in mice from autism-associated perturbations measured in human organoids. Incorporating spatial context further enables prediction of regional differences in brain aging in mice and transcriptional changes accompanying lung cancer progression. Together, these results establish a unified framework that extends single-cell modeling from predicting the molecular consequences of perturbations to forecasting the biological trajectories they produce.",
+"date": "2026-12-13",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773672v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 3,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.11.26370214",
+"title": "Utility of clinical nanopore long-read whole-genome sequencing for resolving complex genotypes at the OPN1LW/OPN1MW paralogous gene cluster",
+"authors": "Buena-Atienza, E.; Gross, C.; Admard, J.; Achberger, K.; Baumann, B.; Ossowski, S.; Wissinger, B.",
+"abstract": "Background: The utility of long-read genome sequencing (lrGS) for variant detection in clinical genetics is increasingly recognized. However, the extent of its added diagnostic value remains incompletely defined. Comparative assessments are commonly performed against short-read genome and exome sequencing. Although lrGS has demonstrated apparent advantages, its accuracy and robustness in technically challenging loci require systematic investigation, through benchmarking with expert-led custom genotyping strategies that represent the gold-standard for the respective clinical indications. Here we evaluated exemplarily the utility of Nanopore lrGS to reconstruct the order and location of disease-linked variants at the complex OPN1LW/OPN1MW (LW/MW) gene cluster. Methods: We evaluated the performance of lrGS for ten subjects carrying different types of variants within the LW/MW gene cluster, including clinically relevant genotypes causing Blue Cone Monochromacy (BCM) and other LW/MW gene cluster-linked disorders. We compared the usage of longer reads (20-40kb) with standard long-read lengths (10-20kb). Beyond genome-wide alignment-based analysis, we evaluated a dedicated phasing analysis to differentiate paralogous gene copies and annotate variants for interpretation. Furthermore, we applied long-read RNA sequencing to identify which gene copies are expressed in human retina and retinal organoids. Results: We corroborated a deletion in a female carrier of BCM and reconstructed gene-copy order in six diagnostic cases with exon 3 haplotypes, hybrid copies or rare variants, as well as in biosamples from a human postmortem eye donor and two iPSC-derived retinal organoids. Our approach enabled confirmation or exclusion of LW/MW gene cluster-related molecular diagnoses in all samples. An N50 read length of >20kb and super-accuracy basecalling was beneficial for reconstructing the order of gene copies. By analysing haplotypes of LW and MW transcripts, the lrGS-based array order matched the gradient expression model in the human retina while a skewed overrepresentation of MW transcripts was detected in the retinal organoids. Conclusions: We demonstrate the validity of a lrGS-based phasing approach for gene array reconstruction in previously incompletely characterized complex LW/MW genotypes. Thus, lrGS provides an unprecedented clinical utility for this locus because discrimination and the order of disease-bearing copies is essential for unambiguous diagnosis. Full-length transcript analysis can aid to discriminate LW from MW expression.",
+"date": "2026-12-13",
+"version": 1,
+"source": "medRxiv",
+"category": "genetic and genomic medicine",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370214v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 3,
+"hits": [
+"whole genome sequencing"
+]
+},
+{
 "doi": "10.64898/2026.12.10.773148",
 "title": "Data-driven guidelines for high-quality CUT&Tag experiments",
 "authors": "Tian, M.; Chen, Q.; Hu, S. S.; Zang, C.",
@@ -566,15 +639,15 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-11962265/v1",
-"title": "Expanding the scope of a longstanding aging cohort in rural Malawi: Integration of DNA methylation data into the Malawi Longitudinal Study of Families and Health",
-"authors": "Edwards K, Purcell H, Brewis HT, Kohler IV, Zhuang BC, Konwar C, MacIsaac JL, Dever K, Verma M, Kumwenda B, Katundu K, Zulu A, Mwapasa V, McMillan CT, Kobor MS, Kohler H.",
-"abstract": " Abstract    Background  Populations from sub-Saharan Africa remain underrepresented in DNA methylation (DNAm) research, and few population-based cohorts in the region combine DNAm data with detailed longitudinal life-course information. The Malawi Longitudinal Study of Families and Health (MLSFH), which has followed individuals in rural Malawi since 1998, a country with a low Human Development Index and a rapidly aging population. Integrating DNAm data into the MLSFH links molecular measures with decades of demographic, socioeconomic, psychosocial, behavioral, and health data. Methods  In 2024, dried blood spots (DBS) were collected from 3,486 participants in the MLSFH Mature Adults Cohort and profiled using the Infinium MethylationEPIC v2.0 array. A broad panel of DNAm-based measures was derived, including epigenetic clocks and predictors of health behaviors and inflammation. We characterized sample quality, technical reproducibility, and immune cell composition. We also evaluated three first-generation epigenetic clocks and their principal component-based versions, examining differences by sex and age. Results  The 2024 survey reached 96% of living participants, and DBS were collected from all eligible respondents. Following quality control, the final dataset included 3,461 participants (99.3% of samples) and 895,441 CpG sites. Participants had a mean age of 58.6 years (SD 12.6; range 26–102), and 61% were female. Technical replicate agreement was high after processing (mean Pearson r = 0.9977; RMSE = 0.0237). All six clocks were positively correlated with chronological age (r = 0.73–0.87), although prediction accuracy varied. Males had higher DNAm-predicted ages than females across all clocks (1.6–2.7 years), with no evidence that these differences varied with age. Neutrophils were the most abundant estimated immune cell type (42.3%), followed by memory CD4 (14.6%) and memory CD8 T cells (13.6%). Eight of 12 cell types differed by sex, and age-related differences were modest. Conclusions  The MLSFH now includes high-quality DNAm data from DBS linked to decades of longitudinal biosocial information, demonstrating the feasibility of generating such data at scale in a resource-limited setting. Preliminary analyses of epigenetic age estimates and immune cell composition provide a descriptive baseline and generate hypotheses for future investigations of biological aging and immune variation. This dataset enables investigation of biological embedding, aging, immune variation, and health in a population underrepresented in epigenetic research. Integration with cognitive assessments and forthcoming whole-genome sequencing will further expand opportunities for life-course and population health research. ",
+"doi": "10.21203/rs.3.rs-9124990/v1",
+"title": "Epigenetic Modulation of Reward Systems: Explaining Variability in Sensation Seeking Following Adverse Experiences",
+"authors": "Romano T, Leshem R, Samra NN, Ein-Dor T.",
+"abstract": " Abstract    Adverse life experiences shape developmental trajectories, and are associated with heterogeneous behavioral outcomes. These divergent effects may reflect variability in epigenetic regulation within reward systems. This regulation is examined in relation to the behavioral expression of sensation seeking, conceptualized as a health-relevant behavioral phenotype. This study examined DNA methylation patterns in dopaminergic and opioid-related genes to explore how adversity is associated with differential reward-system methylation profiles in relation to sensation-seeking levels. Robust regression analyses revealed significant interaction patterns consistent with three distinct epigenetic configurations: (1) a pattern of relatively high dopaminergic and low opioid methylation; (2) lower dopaminergic and higher opioid methylation; and (3) a pattern of lower methylation in both systems regardless of adverse experiences. These findings indicate that the association between adversity and sensation seeking is conditional on epigenetic regulation of reward-related genes, highlighting biological heterogeneity in behavioral responses to stress. ",
 "date": "2026-12-11",
 "version": 1,
 "source": "Research Square",
 "category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11962265/v1",
+"url": "https://doi.org/10.21203/rs.3.rs-9124990/v1",
 "topics": [
 "Epigenetics & chromatin"
 ],
@@ -591,15 +664,15 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-9124990/v1",
-"title": "Epigenetic Modulation of Reward Systems: Explaining Variability in Sensation Seeking Following Adverse Experiences",
-"authors": "Romano T, Leshem R, Samra NN, Ein-Dor T.",
-"abstract": " Abstract    Adverse life experiences shape developmental trajectories, and are associated with heterogeneous behavioral outcomes. These divergent effects may reflect variability in epigenetic regulation within reward systems. This regulation is examined in relation to the behavioral expression of sensation seeking, conceptualized as a health-relevant behavioral phenotype. This study examined DNA methylation patterns in dopaminergic and opioid-related genes to explore how adversity is associated with differential reward-system methylation profiles in relation to sensation-seeking levels. Robust regression analyses revealed significant interaction patterns consistent with three distinct epigenetic configurations: (1) a pattern of relatively high dopaminergic and low opioid methylation; (2) lower dopaminergic and higher opioid methylation; and (3) a pattern of lower methylation in both systems regardless of adverse experiences. These findings indicate that the association between adversity and sensation seeking is conditional on epigenetic regulation of reward-related genes, highlighting biological heterogeneity in behavioral responses to stress. ",
+"doi": "10.21203/rs.3.rs-11962265/v1",
+"title": "Expanding the scope of a longstanding aging cohort in rural Malawi: Integration of DNA methylation data into the Malawi Longitudinal Study of Families and Health",
+"authors": "Edwards K, Purcell H, Brewis HT, Kohler IV, Zhuang BC, Konwar C, MacIsaac JL, Dever K, Verma M, Kumwenda B, Katundu K, Zulu A, Mwapasa V, McMillan CT, Kobor MS, Kohler H.",
+"abstract": " Abstract    Background  Populations from sub-Saharan Africa remain underrepresented in DNA methylation (DNAm) research, and few population-based cohorts in the region combine DNAm data with detailed longitudinal life-course information. The Malawi Longitudinal Study of Families and Health (MLSFH), which has followed individuals in rural Malawi since 1998, a country with a low Human Development Index and a rapidly aging population. Integrating DNAm data into the MLSFH links molecular measures with decades of demographic, socioeconomic, psychosocial, behavioral, and health data. Methods  In 2024, dried blood spots (DBS) were collected from 3,486 participants in the MLSFH Mature Adults Cohort and profiled using the Infinium MethylationEPIC v2.0 array. A broad panel of DNAm-based measures was derived, including epigenetic clocks and predictors of health behaviors and inflammation. We characterized sample quality, technical reproducibility, and immune cell composition. We also evaluated three first-generation epigenetic clocks and their principal component-based versions, examining differences by sex and age. Results  The 2024 survey reached 96% of living participants, and DBS were collected from all eligible respondents. Following quality control, the final dataset included 3,461 participants (99.3% of samples) and 895,441 CpG sites. Participants had a mean age of 58.6 years (SD 12.6; range 26–102), and 61% were female. Technical replicate agreement was high after processing (mean Pearson r = 0.9977; RMSE = 0.0237). All six clocks were positively correlated with chronological age (r = 0.73–0.87), although prediction accuracy varied. Males had higher DNAm-predicted ages than females across all clocks (1.6–2.7 years), with no evidence that these differences varied with age. Neutrophils were the most abundant estimated immune cell type (42.3%), followed by memory CD4 (14.6%) and memory CD8 T cells (13.6%). Eight of 12 cell types differed by sex, and age-related differences were modest. Conclusions  The MLSFH now includes high-quality DNAm data from DBS linked to decades of longitudinal biosocial information, demonstrating the feasibility of generating such data at scale in a resource-limited setting. Preliminary analyses of epigenetic age estimates and immune cell composition provide a descriptive baseline and generate hypotheses for future investigations of biological aging and immune variation. This dataset enables investigation of biological embedding, aging, immune variation, and health in a population underrepresented in epigenetic research. Integration with cognitive assessments and forthcoming whole-genome sequencing will further expand opportunities for life-course and population health research. ",
 "date": "2026-12-11",
 "version": 1,
 "source": "Research Square",
 "category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-9124990/v1",
+"url": "https://doi.org/10.21203/rs.3.rs-11962265/v1",
 "topics": [
 "Epigenetics & chromatin"
 ],
@@ -766,7 +839,7 @@
 "doi": "10.64898/2026.12.04.771423",
 "title": "RescueNet: A Forward-Consistent Single-Cell Framework for Alzheimers Disease Drug Repurposing",
 "authors": "Li, Z.; Huang, Y.",
-"abstract": "Single-cell brain atlases enable Alzheimer's disease (AD) drug repurposing, yet classifiers often assign sign-flipped weights to noise-canceling suppressor genes, inverting rankings. We present RescueNet, a four-stage, forward-consistent framework spanning seven cohorts (745 donors) and 2,082 multi-task donors. Forward consistency ensures machine-learning gene weights match the true biological direction of gene changes in AD rather than classifier suppressor artifacts. First, APOE4-dose pooling beats stratification in 20/20 repeats (0.828 CV, 0.809 carrier; 0.774 cross-cohort AUROC vs. 0.651/0.670 demographics+APOE4). Second, auditing Geneformer V2 (140,999 cells; 18,990 exact deletions) exposes low rank, out-of-cohort collapse (0.962 to 0.160), and near-orthogonal linearizations (0.122 cosine). Instead, leave-one-cell-type-out meta-analysis boosts four-cohort stability 4.2x and enriches 6/7 raw CRISPRi tau screens (0/7 expression-adjusted FDR, yet a ~2-SD neuronal-vs.-glial shift; top-25% expressed p = 0.029). Meanwhile, Haufe concordance rescues 316-drug electronic health record (EHR) AUROC (0.462 to 0.569, p = 0.002; protective-vs.-risk 0.742; non-oncology 0.748; 0.736 vs. 0.552 CMap, p = 0.033). Finally, dual-form Ridge improves cancer-to-CNS translation (1.42x-2.15x) with mixed downstream transfer (nominal gliosarcoma pTau rho = +0.237, q > 0.05). Without clinical or screen supervision, RescueNet matches or exceeds EHR-supervised linear baselines (0.666-0.682 protective-vs.-risk CV).",
+"abstract": "Single-cell brain atlases enable Alzheimer's disease (AD) drug repurposing through a three-step chain: model disease from donor transcriptomes, extract gene-level weights as a disease signature, and search for compounds whose transcriptional effects reverse it. However, classifiers trained purely for prediction can assign large, sign-inverted weights to genes that merely cancel correlated noise, making a harmful compound look like a therapeutic candidate. We present RescueNet, a four-stage framework built on forward consistency: a gene's weight is retained only when its sign agrees with how that gene's expression actually changes with disease. In Stage 1 (disease modeling), pooling all genotypes with APOE4 allele count as an input reaches 0.842 cross-validated and 0.801 held-out-cohort AUROC (0.838 and 0.793 when combined with Geneformer V2 embeddings, which lead held-out-cohort APOE4-carrier transfer at 0.762). In Stage 2 (gene attribution), estimating each cell type's gene weights from Geneformer-predicted disease severity in the remaining cell types makes gene rankings 2.6 more reproducible across cohorts (Spearman 0.564 vs. 0.221), while a sign-agreement filter corrects the input gradients of a 12-network ensemble trained on diagnosis and neuropathology. In Stage 3 (perturbation translation), mapping compound signatures from cancer cell lines to neural and gliosarcoma cells before scoring improves agreement with measured responses 1.42-2.15x over direct transfer. In Stage 4 (multi-endpoint evaluation), without using clinical outcomes during training, sign-agreement filtering lifts separation of protective from risk-associated drugs against electronic health record (EHR)-derived AD risk from 0.46 to 0.67 AUROC (p=0.003), matching models trained directly on EHR outcomes (0.666-0.682) and scoring above official CMap (0.67 vs. 0.55 on 90 matched drugs).",
 "date": "2026-12-11",
 "version": 1,
 "source": "bioRxiv",
@@ -864,30 +937,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-11734489/v1",
-"title": "Single-Cell Transcriptomics Reveals Lipid Metabolism Heterogeneity Associated with Cellular Dedifferentiation in Thyroid Cancer",
-"authors": "Yin D, Zuo D, Zhao Q, Fu J, Zhao Y, Ma R.",
-"abstract": " Abstract    Lipid metabolism is reprogrammed in thyroid cancer, yet how it varies between individual cells remains unclear. We analyzed single-cell RNA-sequencing data from 30 thyroid tumors and 13 normal tissues (199,851 cells) from three public datasets. Malignant cells were identified from copy-number profiles, and lipid metabolic activity was scored in each cell with four independent methods and averaged. Overall activity was lower in tumors than in normal tissue, although malignant cells remained among the most metabolically active cell types. Malignant cells were grouped into high, intermediate and low metabolic states; those with high activity were less differentiated and lay at the start of a trajectory towards the low-activity state. Co-expression network analysis, differential expression and five machine-learning approaches together identified nine consensus genes, four of which were confirmed in an independent cohort, where NELL2 showed the best diagnostic accuracy (area under the curve 0.751). In paired patient tissues, NELL2 was reduced at both RNA and protein levels. Signaling between malignant cells and the microenvironment also varied with metabolic state. These findings link lipid metabolic activity to dedifferentiation and nominate NELL2 as a validated biomarker for diagnostic evaluation. ",
-"date": "2026-12-11",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11734489/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 4,
-"hits": [
-"single cell"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-12054669/v1",
 "title": "Frequency and Spectrum of TP53 Mutations in Ovarian Cancer: Analysis of 316 Tumors from The Cancer Genome Atlas",
 "authors": "Tamadon A.",
@@ -909,6 +958,30 @@
 "score": 4,
 "hits": [
 "cancer genom*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11734489/v1",
+"title": "Single-Cell Transcriptomics Reveals Lipid Metabolism Heterogeneity Associated with Cellular Dedifferentiation in Thyroid Cancer",
+"authors": "Yin D, Zuo D, Zhao Q, Fu J, Zhao Y, Ma R.",
+"abstract": " Abstract    Lipid metabolism is reprogrammed in thyroid cancer, yet how it varies between individual cells remains unclear. We analyzed single-cell RNA-sequencing data from 30 thyroid tumors and 13 normal tissues (199,851 cells) from three public datasets. Malignant cells were identified from copy-number profiles, and lipid metabolic activity was scored in each cell with four independent methods and averaged. Overall activity was lower in tumors than in normal tissue, although malignant cells remained among the most metabolically active cell types. Malignant cells were grouped into high, intermediate and low metabolic states; those with high activity were less differentiated and lay at the start of a trajectory towards the low-activity state. Co-expression network analysis, differential expression and five machine-learning approaches together identified nine consensus genes, four of which were confirmed in an independent cohort, where NELL2 showed the best diagnostic accuracy (area under the curve 0.751). In paired patient tissues, NELL2 was reduced at both RNA and protein levels. Signaling between malignant cells and the microenvironment also varied with metabolic state. These findings link lipid metabolic activity to dedifferentiation and nominate NELL2 as a validated biomarker for diagnostic evaluation. ",
+"date": "2026-12-11",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11734489/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"single cell"
 ]
 },
 {
