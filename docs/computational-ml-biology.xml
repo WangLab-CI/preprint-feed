@@ -2,8 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Computational &amp; ML biology</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/computational-ml-biology.xml</id>
-<updated>2026-12-14T09:52:47Z</updated>
+<updated>2026-12-15T10:21:31Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/computational-ml-biology.xml"/>
+<entry>
+<title>RecurSieve: A Python Package to Detect Subtle Gene Expression Differences Across Single-Cell RNA-seq Comparisons Using Iterative Machine Learning</title>
+<id>https://doi.org/10.12688/f1000research.195802.1</id>
+<link href="https://doi.org/10.12688/f1000research.195802.1"/>
+<updated>2026-12-14T00:00:00Z</updated>
+<published>2026-12-14T00:00:00Z</published>
+<author><name>Mittal A, Chin G, Frankston C, Ben Ameur L et al.</name></author>
+<category term="Single-cell &amp; spatial"/>
+<category term="Computational &amp; ML biology"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Single-cell &amp;amp; spatial · Computational &amp;amp; ML biology&lt;/b&gt; — F1000Res&lt;/p&gt;&lt;p&gt;Mittal A, Chin G, Frankston C, Ben Ameur L et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: machine learning, single cell&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Most existing methods for performing differential expression testing using single-cell RNA-seq data evaluate genes independently and primarily detect shifts in mean RNA levels. These methods may thus miss RNAs that distinguish experimental groups jointly or through changes in the shape of genes’ expression distributions. To address this limitation, we developed RecurSieve, an iterative ensemble learning method that combines shared expression classification with unsupervised clustering to recursively identify gene sets with group-based expression differences. Because experimental labels apply to heterogeneous populations of single cells within each comparative group, RecurSieve allows dynamic label reassignment during iterative training to detect subtle, non-linear expression patterns. In benchmarking experiments using simulated data with staged distributional expression differences, RecurSieve recovered more genes (2.3–3.9 of 10 staged genes) across groups as compared to standard methods (Wilcoxon, t-test, and logistic regression; 0.0–0.7 staged genes). When applied to a single nuclei RNA-seq analysis containing low and high-pathology stages of Alzheimer’s disease (46 human donor brains), RecurSieve extended results from standard approaches by identifying genes including  WWOX ,  DPP10 ,  KCNIP4 ,  HS6ST3 , and  CNTN5 which tend to exhibit stage-specific distributional expression differences accompanied by only minor changes in average expression. A subset of the genes exclusively detected in RecurSieve analysis had been previously associated with Alzheimer’s disease, underscoring the potential importance resulting from the unique sensitivity of our method. These simulated and empirical single-cell RNA-seq results demonstrate how the RecurSieve framework complements standard methods for identifying genes with unique group-specific expression differences independent of changes in average expression.&lt;/p&gt;</summary>
+</entry>
 <entry>
 <title>LeukoFlux: Zero-Shot Perturbation Modeling for Drug Sensitivity and CAR-T Priming in AML</title>
 <id>https://doi.org/10.64898/2026.12.09.772087</id>

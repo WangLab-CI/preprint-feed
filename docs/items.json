@@ -1,5 +1,300 @@
 [
 {
+"doi": "10.21203/rs.3.rs-11569377/v1",
+"title": "Polycomb Marked Promoter Methylation Gains in Aging and Cancer are Independent of Replication",
+"authors": "Easwaran H, Thursby S, Patel N, Jin Z, Blum J, Bisht S, Tao Y, Bhandari Y, Petkovich D, Ro H, Yang L, Wang T, II TP, Baylin S.",
+"abstract": " Abstract    DNA methylation alterations are hallmark features of aging and cancer, occurring early during tumor initiation. Yet how these changes evolve during early tumorigenesis, and whether oncogenic signaling actively drives them, remains poorly understood due to limitations in resolving this at the longitudinal and clonal level. Here we developed a genome-wide DNA methylation profiling method for low DNA amounts and applied it to single stem cell-derived clones from a BRAFV600E -inducible mouse colon organoid model, tracking nucleotide-level methylation heterogeneity over time. BRAFV600E induction produced stepwise methylation divergence consistent with progressive clonal takeover, in contrast to gradual epigenetic drift in uninduced controls. Strikingly, while the specific CpG sites altered differed between BRAFV600E and control lineages, they converged on the same genomic elements. Particularly, Polycomb-marked promoter CpG-island methylation gains were not induced or accelerated by BRAFV600E, challenging models in which oncogenic signaling or cell proliferation actively instructs de novo methylation of Polycomb-targeted promoters. Instead, these gains tracked with \"biological aging\" independent of replication, which was validated across independent aging, cancer, and cell-line datasets. BRAFV600E -induced clones additionally showed progressive loss of intestinal lineage-specification transcription factor programs, consistent with selection for cells adapted to oncogenic stress. Together, these findings show that epigenetic trajectories during early tumor development, are rooted in baseline, age-dependent drivers of epigenetic alterations, and that oncogenic signaling acts primarily by selecting and expanding clones bearing pre-existing, age-associated epigenetic drift rather than instructing new methylation. Our findings have implications for how promoter methylation is interpreted as a cancer biomarker and for identifying upstream aging-associated processes as targets for early intervention. ",
+"date": "2026-12-14",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11569377/v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 10,
+"hits": [
+"DNA methylation",
+"epigenetic*",
+"polycomb"
+]
+},
+{
+"doi": "10.12688/f1000research.195802.1",
+"title": "RecurSieve: A Python Package to Detect Subtle Gene Expression Differences Across Single-Cell RNA-seq Comparisons Using Iterative Machine Learning",
+"authors": "Mittal A, Chin G, Frankston C, Ben Ameur L, Saunders A, Pavan K.",
+"abstract": "Most existing methods for performing differential expression testing using single-cell RNA-seq data evaluate genes independently and primarily detect shifts in mean RNA levels. These methods may thus miss RNAs that distinguish experimental groups jointly or through changes in the shape of genes’ expression distributions. To address this limitation, we developed RecurSieve, an iterative ensemble learning method that combines shared expression classification with unsupervised clustering to recursively identify gene sets with group-based expression differences. Because experimental labels apply to heterogeneous populations of single cells within each comparative group, RecurSieve allows dynamic label reassignment during iterative training to detect subtle, non-linear expression patterns. In benchmarking experiments using simulated data with staged distributional expression differences, RecurSieve recovered more genes (2.3–3.9 of 10 staged genes) across groups as compared to standard methods (Wilcoxon, t-test, and logistic regression; 0.0–0.7 staged genes). When applied to a single nuclei RNA-seq analysis containing low and high-pathology stages of Alzheimer’s disease (46 human donor brains), RecurSieve extended results from standard approaches by identifying genes including  WWOX ,  DPP10 ,  KCNIP4 ,  HS6ST3 , and  CNTN5 which tend to exhibit stage-specific distributional expression differences accompanied by only minor changes in average expression. A subset of the genes exclusively detected in RecurSieve analysis had been previously associated with Alzheimer’s disease, underscoring the potential importance resulting from the unique sensitivity of our method. These simulated and empirical single-cell RNA-seq results demonstrate how the RecurSieve framework complements standard methods for identifying genes with unique group-specific expression differences independent of changes in average expression.",
+"date": "2026-12-14",
+"version": 1,
+"source": "F1000Res",
+"category": "",
+"url": "https://doi.org/10.12688/f1000research.195802.1",
+"topics": [
+"Single-cell & spatial",
+"Computational & ML biology"
+],
+"topics_short": [
+"Single-cell",
+"ML"
+],
+"slugs": [
+"single-cell-spatial",
+"computational-ml-biology"
+],
+"score": 8,
+"hits": [
+"machine learning",
+"single cell"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11738693/v1",
+"title": "LIFE-seq: longitudinal spatial transcriptomics of living tissue",
+"authors": "Zhao X, Wang W, Wang H, Ye K, Ding F, Chu L, Ma X, Dang K, He L, Huang Y, Li H, Yin Z.",
+"abstract": " Abstract      Spatial transcriptomics (ST) has deepened our understanding of cellular spatial heterogeneity, yet existing technologies are predominantly confined to fixed or frozen specimens, limiting longitudinal molecular profiling of the same living tissue. To overcome this limitation, we developed LIFE-seq (Living-tissue in situ nanoforest extraction for spatiotemporal transcriptomic mapping), a minimally invasive approach that combines high-density nanoforest arrays for molecular sampling with directed transfer onto spatially barcoded messenger RNA (mRNA) capture chips. LIFE-seq enables spatial transcriptomic profiling while preserving overall tissue integrity and provides a modular strategy with the potential to integrate different 3’-end capture platforms. Performance validation demonstrated high concordance in global transcriptomic profiles and spatial gene expression patterns between nanoforest-derived replicas and conventional tissue sections, as well as faithful recapitulation of pathological features in a traumatic brain injury (TBI) model. Furthermore, longitudinal spatial transcriptomic profiling of cortical injury in the same mouse revealed temporally distinct injury responses, progressive activation of immune-associated gene programs, and spatially heterogeneous cell-type-specific expression changes. By enabling repeated molecular sampling and spatial transcriptomic analysis of living tissue, LIFE-seq provides a versatile framework for investigating tissue dynamics and pathological progression   in vivo   .   ",
+"date": "2026-12-14",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11738693/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 6,
+"hits": [
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11946397/v1",
+"title": "Disruption of the epigenomic architecture by cell-type-specific non-coding variants drives divergent cardiac lineage fates",
+"authors": "Jia S, Fu M, Ai S, Li X.",
+"abstract": " Abstract      The vast majority of congenital heart disease (CHD) risk variants reside in non-coding regions, yet how these variants function within specific chromatin states and cell types during human cardiogenesis remains largely unexplored. Here, we established a single-cell multi-omics scoring framework to prioritize high-confidence non-coding   de novo   variants (ncDNVs) across active, repressive, and bivalent chromatin landscapes. Functional interrogation of a prioritized variant,   HOMEZ   _DNV, revealed that it resides within a complex 3D regulatory neighborhood containing active elements governed by the cardiac transcription factor ESRRG. Beyond active enhancers, we dissected ncDNVs in non-active “dark regions.” Remarkably, a repressive-state variant,   LINC   _DNV, induced cellular stress and impaired early commitment, driving a fate shift away from the cardiomyocyte lineage toward smooth muscle and mesenchymal identities. Conversely, a bivalent-state variant,   AP1S1   _DNV, silenced cell cycle inhibitors to accelerate cardiomyocyte maturation. Together, this framework decodes how non-coding variants in diverse chromatin contexts dictate variant-specific cardiac fates.   ",
+"date": "2026-12-14",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11946397/v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 6,
+"hits": [
+"chromatin",
+"epigenom*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11931715/v1",
+"title": "Maternal and Paternal Adverse Childhood Experiences on Adolescent Epigenetic Age Acceleration",
+"authors": "Zhen-Duan J, Lussier AA, Wilson AE, Chavez AD, Merrill SM, Valentino K.",
+"abstract": " Abstract    Background  Parental adverse childhood experiences (ACEs) significantly impact children's biobehavioral outcomes, including offspring epigenetic age acceleration (EAA; faster biological aging), though family functioning factors can buffer this link. However, most studies focus narrowly on mother–infant dyads and family-level adversities (e.g., maltreatment), omitting community-level ACEs (e.g., violence, discrimination) that disproportionately impact racial/ethnic minoritized communities. Consequently, critical gaps remain regarding whether family factors buffer both maternal and paternal ACEs, and whether these effects persist into adolescence. Methods  The analytical sample included Mexican-origin youth (N = 117) and their parents. EAA was estimated from two clocks: the Pediatric Buccal Epigenetic (PedBE) and Horvath clocks. Path analysis with robust standard errors was performed in R. Results  Parental family-level ACEs were significantly associated with adolescent EAA. Mothers’ family-level ACEs were associated with increased EAA (β = 0.33), while fathers’ ACEs were associated with decreased EAA (β= -0.13). Parental community-level ACEs were not associated with adolescents’ EAA. Notably, the quality of the parent-child relationship moderated the association between fathers’ ACEs and EAA. At high parent-child relationship quality, fathers' family-level ACEs were associated with increased EAA (β = 0.06), whereas community-level ACEs were associated with decreased EAA (β = -0.07). Conclusion  Consistent with previous mother-child dyadic studies, fathers’ ACEs also impact offspring EAA, and these effects can also be observed during adolescence. The quality of the relationship between fathers and their offspring seems to be an important factor influencing adolescents’ outcomes. While the exact nuances of these family dynamics warrant further study, our findings demonstrate that both parents' childhood experiences and current family environment can affect their children at the molecular level. ",
+"date": "2026-12-14",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11931715/v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 5,
+"hits": [
+"epigenetic*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11851042/v1",
+"title": "MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability",
+"authors": "Shekhar H, Deep A, Minocha S, Kumar S.",
+"abstract": " Abstract    Background  Spatial transcriptomics is now routine, but paired spatial metabolomics remains scarce. Existing integration tools need metabolites measured in the tissue of interest, and transcriptome-only methods estimate pathway flux rather than the ion signal that mass-spectrometry imaging (MSI) records. Results  MetaboCast is a Python package, with an R/Seurat interface, that learns from paired MSI and spatial transcriptomics and predicts metabolite ion maps for sections profiled by transcriptomics alone. For every ion it reports an uncertainty width and a reliability tier stating whether its accuracy has been shown within sections or on unseen tissue. In seven paired tumour sections it outperformed factorisation and pathway-feature baselines (median Spearman 0.34 versus at most 0.27), whereas flux-inference tools did not track measured ions. Its 90% uncertainty intervals covered 88% of spots on average when whole patients were held out. Transfer to unseen tumour sections was weak (median 0.045) but improved with histology features; in anatomically stereotyped brain sections it reached 0.10–0.32. Of the 2,086 ion channels in the shipped model, 310 are transfer-supported. Conclusions  MetaboCast turns transcriptome-only datasets into testable metabolite hypotheses ranked by per-ion reliability. ",
+"date": "2026-12-14",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11851042/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 5,
+"hits": [
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11950111/v1",
+"title": "Development of a Standardized Pancreatic Stellate Cell–Derived Matrix Platform for Pancreatic Tumor Microenvironment Modeling",
+"authors": "Lehel A, Cremer M, Ferrall-Fairbanks M.",
+"abstract": " Abstract    Pancreatic cancer is characterized by a dense, fibrotic tumor microenvironment promoted by pancreatic stellate cells (PSCs) that contribute to therapeutic resistance and poor patient survival. Crosstalk between stellate and tumor cells contributes to phenotypic plasticity and resistance, but current in vitro platforms for pancreatic cancer do not include matrisomal components from PSCs. Three-dimensional cell-derived matrices (CDMs) offer a powerful platform for examining how stromal cells drive desmoplasia, yet pancreatic stellate CDMs remain underdeveloped, and methods are poorly defined. Our goal was to generate and refine a process to develop CDM models that recapitulate the ECM contribution to pancreatic cancer. A PSC-derived matrix method was developed using treated culture plates. PSCs were cultured with 50 µg/mL of ascorbic acid for 8 days to encourage ECM deposition and decellularized in Triton-X solution to preserve the ECM. Immunocytochemistry (ICC) revealed matrix deposition through abundant presence of collagen I and fibronectin. BxPC-3 pancreatic cancer cells sustained growth for 11 days on a decellularized stellate CDM, and ICC confirmed similar results. Such a model could aid in tumor-stromal and therapeutic resistance studies with a pancreatic-specific platform that emphasizes the effects of ECM composition. ",
+"date": "2026-12-14",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11950111/v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 4,
+"hits": [
+"tumo* microenvironment"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12027925/v1",
+"title": "Erosion of the HDL-Apolipoprotein Protective Shield and LGALS9– HAVCR2 Checkpoint Activation Characterize Impaired Immune Recovery in Diabetic Sepsis: A Multi-Cohort Proteomic, Single-Cell, and Virtual Knockout Study",
+"authors": "Jin Y, Sun Q, Fan Y, Hu Y, Chen M.",
+"abstract": " Abstract       Background:   Type 2 diabetes mellitus (T2DM) aggravates septic immunoparalysis and organ failure, but the molecular features linking diabetic dyslipidemia to septic immune dysfunction remain unclear. We examined plasma proteomic and single-cell regulatory features shared by T2DM and sepsis and prioritized candidate small-molecule modulators.   Methods:   Plasma proteomic summary statistics from the UK Biobank Proteome-Phenome Atlas (2,920 Olink proteins across prevalent T2DM [N  = 0.6).   Results:   Cross-disease screening identified 272 shared high-risk upregulated proteins enriched in immune and cytokine signaling (OR > 2.0, P  Conclusions:   These findings suggest that reduced HDL-apolipoprotein protection and LGALS9–HAVCR2 checkpoint activation are shared features of T2DM and sepsis. Because the analyses were computational and association-based, the therapeutic value of APOM/HDL restoration and TIM-3 blockade requires experimental validation.   ",
+"date": "2026-12-14",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12027925/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12050726/v1",
+"title": "Scoping review of whole genome sequencing for genomic epidemiology and detection of drug-resistance for Mycobacterium tuberculosis in India: Implications for reaching End TB goals.",
+"authors": "Sakyi E, Kabeer BSA, Shrinivasa BM, Geng X, Devi U, Shin SS.",
+"abstract": " Abstract    India has the highest burden of tuberculosis (TB) globally, with an estimated 2.7 million new cases and 305,000 TB-related deaths in 2024, falling far short of the World Health Organization (WHO) End TB targets. Early detection of drug-resistant TB (DR-TB) and administration of appropriate anti-TB therapy could significantly improve treatment outcomes and reduce transmission. Whole-genome sequencing (WGS) shows great potential in improving DR-TB detection, guiding therapy, and aiding outbreak investigations to interrupt transmission. The purpose of this scoping review was to examine how WGS has been used for understanding TB transmission and detecting drug-resistant TB in India. This review was conducted following the Preferred Reporting Items for Systematic reviews and Meta-Analyses extension for Scoping Reviews. We searched four electronic databases (PubMed, Cinahl Complete, Scopus, Web of Science) for studies that used WGS for detecting TB drug resistance and understanding TB transmission in India. Articles were screened and selected based on predefined eligibility criteria using Covidence platform. Thirty publications were included in our review, and almost all were cross-sectional studies. All the studies performed drug resistance evaluation whereas twenty-seven were genomic epidemiology studies. More than half of the studies sequenced less than 100 TB isolates, and seven studies reported sensitivity and or specificity estimates for anti-TB drugs. Nine studies reported genotypic clustering based on single nucleotide polymorphism (SNP) cutoffs. No study used either a phylodynamic or advanced transmission reconstruction approach to infer TB transmission dynamics or patterns in India. This review showed the growing use of WGS for TB drug resistance and genomic epidemiology research in India. However, critical gaps remain in the diagnostic evaluation of WGS against reference standards and application of advanced transmission-inference methods for outbreak investigation. Addressing these gaps through larger studies involving populations at high risk of TB are needed to support India’s End TB goals. ",
+"date": "2026-12-14",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12050726/v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 4,
+"hits": [
+"whole genome sequencing"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12054670/v1",
+"title": "Frequency and Spectrum of PIK3CA Mutations in Breast Cancer: Analysis of 982 Tumors from The Cancer Genome Atlas",
+"authors": "Tamadon A.",
+"abstract": " Abstract      Background   PIK3CA   encodes the p110α catalytic subunit of phosphoinositide 3-kinase (PI3K) and is one of the most frequently mutated oncogenes in breast cancer. Its mutations are clinically important because they predict benefit from PI3Kα inhibitors, but their frequency and spectrum vary between cohorts and subtypes. Methods  We analyzed publicly available mutation data from the Breast Invasive Carcinoma cohort of The Cancer Genome Atlas (TCGA, study brca_tcga), accessed through the cBioPortal public application programming interface on 8 December 2026.   PIK3CA   mutations were identified by Entrez Gene ID 5290, and frequency was calculated as mutated samples divided by sequenced samples. Mutation frequency was also examined by estrogen receptor (ER), progesterone receptor (PR), and HER2 status from patient-level clinical data, and in triple-negative versus non-triple-negative tumors. Results  Of 1,108 samples, 982 had sequencing data, and 319 of these carried at least one   PIK3CA   mutation, giving an overall frequency of 32.5%. A total of 355 mutation records were found, with 34 samples carrying two or three mutations each. Missense mutations dominated the spectrum (347 of 355 records, 97.7%), and the three classic hotspot changes — H1047R (128 records), E545K (63), and E542K (41) — together accounted for 65.4% of all records.   PIK3CA   mutations were far more common in ER-positive tumors (273 of 722, 37.8%) than in ER-negative tumors (30 of 215, 14.0%), and in PR-positive tumors (249 of 624, 39.9%) than in PR-negative tumors (54 of 310, 17.4%). HER2 status by immunohistochemistry made little difference (31.1% in HER2-positive versus 32.8% in HER2-negative tumors). Triple-negative tumors rarely carried   PIK3CA   mutations (8 of 105, 7.6%) compared with non-triple-negative tumors (206 of 550, 37.5%). Conclusions   PIK3CA   is mutated in approximately one in three breast tumors in the TCGA cohort. The spectrum is almost entirely missense mutations concentrated at a few hotspot residues, consistent with activation of an oncogene, and the frequency is strongly patterned by hormone receptor status. These findings support routine   PIK3CA   testing to guide targeted therapy, particularly in hormone receptor-positive breast cancer.   ",
+"date": "2026-12-14",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12054670/v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 4,
+"hits": [
+"cancer genom*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12051876/v1",
+"title": "Fetal-like epithelial and cytotoxic immune gene expression in relation to postoperative outcomes in stage II–III colorectal cancer",
+"authors": "Ma A, Yan Z.",
+"abstract": " Abstract    Background. Colorectal cancers of the same pathological stage differ in their postoperative course. We asked whether a regenerative epithelial expression program considered together with cytotoxic immune activity identifies patients with a higher hazard of recurrence or progression.  Methods. We evaluated the Fetal–Immune Escape Index (FEI) in five public cohorts of stage II–III colorectal cancer. FEI contrasts a 12-gene fetal-like epithelial score with a 10-gene cytotoxic immune score, each calculated from primary-tumor expression. Three cohorts had contributed to earlier pathway exploration. Two further cohorts tested the fixed combination. We used cohort-specific Cox models adjusted for stage where applicable, age, sex and stromal gene expression, then pooled hazard ratios (HRs). Single-cell data from the microsatellite-stable (MSS) subsets of two series were used to identify the cells contributing to selected transcripts and examine patient-level associations.  Results. Among 917 patients with complete covariates and 253 endpoint events, the pooled HR per interquartile-range increase in FEI was 1.54 (95% confidence interval [CI] 1.30–1.84). In the two cohorts held apart from pathway exploration, the fixed-effect HR was 1.40 (95% CI 1.06–1.83) and the random-effects HR was 1.43 (95% CI 1.02–2.01). Patients with both high fetal-like and low cytotoxic scores had a higher event hazard than those with the opposite profile (HR 2.56, 95% CI 1.72–3.81). In the single-cell datasets, LAMC2 and S100A2 transcripts arose predominantly from the epithelial compartment, whereas PLAUR had substantial myeloid expression. The pooled patient-level association between epithelial fetal-like expression and the fraction of GZMB-positive CD8-like T cells was inverse and imprecise (partial ρ = −0.38, permutation P = 0.059, n = 28).  Conclusions. The balance of fetal-like epithelial and cytotoxic immune expression carried prognostic information after adjustment for clinical factors and stromal expression. Single-cell data identify the contributing lineages. The spatial relationship between these compartments and the value of the score for treatment decisions require separate validation. ",
+"date": "2026-12-14",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12051876/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 3,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-9704330/v1",
+"title": "Progressive Bone Marrow Failure in a Child With a SAMD9L Pathogenic Variant and Monosomy7: the first genetically confirmed case report from Palestine",
+"authors": "Elewa R, Hindi I, Dweikat T, Hamdan M.",
+"abstract": " Abstract    Background  Germline gain-of-function mutations in SAMD9L cause ataxia–pancytopenia syndrome (ATXPC), a rare autosomal dominant disorder characterized by bone marrow failure, cytopenias, immunodeficiency, and a high risk of clonal evolution, particularly monosomy 7 and myelodysplastic syndrome. While neurologic manifestations are commonly reported, early-onset predominantly hematologic presentations remain uncommon, and data from Middle Eastern populations are limited. Case presentation  We report a 6-year-old girl from Palestine with genetically confirmed SAMD9L-associated ATXPC. She presented in early infancy with severe thrombocytopenia and persistent multilineage cytopenias. Whole-exome sequencing identified a heterozygous pathogenic SAMD9L variant (NM_001303500.1:c.4519T > C; p.Trp1507Arg), consistent with autosomal dominant ATXPC. Over time, she developed recurrent severe infections associated with B cell and natural killer cell lymphopenia, ultimately leading to bronchiectasis. Bone marrow evaluation disclosed low cellularity with dysplastic features, while cytogenetic studies identified monosomy 7 in 81.5% of the marrow cells, indicating high-risk clonal evolution at a young age. Despite supportive care, intravenous immunoglobulin, and granulocyte colony-stimulating factor therapy, the patient showed progressive disease and was referred for hematopoietic stem cell transplantation. Conclusion  This case expands the phenotypic spectrum of SAMD9L-associated ATXPC by highlighting an infantile-onset presentation dominated by severe hematologic and immunologic manifestations, early monosomy 7, and absence of neurological symptoms. It underscores the importance of early genetic testing, comprehensive immunologic assessment, and close cytogenetic surveillance to guide timely definitive management, including consideration of hematopoietic stem cell transplantation. ",
+"date": "2026-12-14",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-9704330/v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 2,
+"hits": [
+"clonal evolution"
+]
+},
+{
 "doi": "10.64898/2026.12.12.773555",
 "title": "ROI Protein Browser: from tissue regions of interest to publication-ready spatial omics figures",
 "authors": "Ribeiro de Souza, B.; Gomez-Cardona, E.; Nazri, J.; Aletaha, M.; Ghaffari-Nazari, H.; Ghavami, M.; Lim, C. J.; Reid, G. S. D.; Lange, P. F.",
@@ -25,30 +320,6 @@
 ]
 },
 {
-"doi": "10.64898/2026.12.13.773672",
-"title": "Devo: A spatiotemporal world model of cell state across development and disease",
-"authors": "He, S.; Cui, Y.; Alameri, A.; Ye, H.; Queen, O.; Lu, P.; Baig, Y.; Zhu, X.; Sun, W.; Huang, Z.; Sun, E.; Leong, K. W.; Qiu, X.; Zhou, J.; Quake, S. R.; Zou, J.",
-"abstract": "Cellular states change over time through the interplay of intracellular regulation, cell-cell interactions, and environmental cues. Predicting these changes requires models capable of simulating cellular trajectories over extended time horizons while accounting for changes in both cellular state and external conditions. Here we introduce Devo, a generative conditional flow-matching model that learns conditional transitions between cell states from cross-sectional single-cell measurements and composes them into long-horizon predictions. Trained on 1.76 million cells spanning zebrafish, mouse, and human embryogenesis, Devo outperforms linear extrapolation and existing single-cell models in predicting developmental changes in gene expression. Devo further retains most of its single-step predictive accuracy across up to 18 successive developmental transitions, whereas competing methods progressively lose accuracy as the transitions accumulate. Across diverse biological systems, we demonstrate that Devo predicts tissue defects following genetic knockout, captures nonlinear responses to previously untested morphogen combinations, and recovers delayed cortical differentiation in mice from autism-associated perturbations measured in human organoids. Incorporating spatial context further enables prediction of regional differences in brain aging in mice and transcriptional changes accompanying lung cancer progression. Together, these results establish a unified framework that extends single-cell modeling from predicting the molecular consequences of perturbations to forecasting the biological trajectories they produce.",
-"date": "2026-12-13",
-"version": 1,
-"source": "bioRxiv",
-"category": "bioinformatics",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773672v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 3,
-"hits": [
-"single cell"
-]
-},
-{
 "doi": "10.64898/2026.12.11.26370214",
 "title": "Utility of clinical nanopore long-read whole-genome sequencing for resolving complex genotypes at the OPN1LW/OPN1MW paralogous gene cluster",
 "authors": "Buena-Atienza, E.; Gross, C.; Admard, J.; Achberger, K.; Baumann, B.; Ossowski, S.; Wissinger, B.",
@@ -70,6 +341,30 @@
 "score": 3,
 "hits": [
 "whole genome sequencing"
+]
+},
+{
+"doi": "10.64898/2026.12.13.773672",
+"title": "Devo: A spatiotemporal world model of cell state across development and disease",
+"authors": "He, S.; Cui, Y.; Alameri, A.; Ye, H.; Queen, O.; Lu, P.; Baig, Y.; Zhu, X.; Sun, W.; Huang, Z.; Sun, E.; Leong, K. W.; Qiu, X.; Zhou, J.; Quake, S. R.; Zou, J.",
+"abstract": "Cellular states change over time through the interplay of intracellular regulation, cell-cell interactions, and environmental cues. Predicting these changes requires models capable of simulating cellular trajectories over extended time horizons while accounting for changes in both cellular state and external conditions. Here we introduce Devo, a generative conditional flow-matching model that learns conditional transitions between cell states from cross-sectional single-cell measurements and composes them into long-horizon predictions. Trained on 1.76 million cells spanning zebrafish, mouse, and human embryogenesis, Devo outperforms linear extrapolation and existing single-cell models in predicting developmental changes in gene expression. Devo further retains most of its single-step predictive accuracy across up to 18 successive developmental transitions, whereas competing methods progressively lose accuracy as the transitions accumulate. Across diverse biological systems, we demonstrate that Devo predicts tissue defects following genetic knockout, captures nonlinear responses to previously untested morphogen combinations, and recovers delayed cortical differentiation in mice from autism-associated perturbations measured in human organoids. Incorporating spatial context further enables prediction of regional differences in brain aging in mice and transcriptional changes accompanying lung cancer progression. Together, these results establish a unified framework that extends single-cell modeling from predicting the molecular consequences of perturbations to forecasting the biological trajectories they produce.",
+"date": "2026-12-13",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773672v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 3,
+"hits": [
+"single cell"
 ]
 },
 {
