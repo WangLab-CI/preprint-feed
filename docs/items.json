@@ -52,6 +52,57 @@
 ]
 },
 {
+"doi": "10.64898/2026.12.14.26368994",
+"title": "Assessing levels of circulating tumor genome in gynecological cancers",
+"authors": "Wigler, M.; Kendall, J.; Barrett Moffit, A.; Alexander, J.; Stepansky, A.; Wang, Z.; Ranade, N.; Ronemus, M.; Rothnie, K.; Moss, M. A.; Podszus, C.; B Lakshmi, B.; Rishi, A.; Krasnitz, A.; Levy, D.; Frimer, M.; Goldberg, G.",
+"abstract": "Accurate interpretation of low levels of circulating tumor DNA (ctDNA) requires separating true tumor signal from stochastic sampling and sequence context-dependent errors. We measured circulating cell-free tumor DNA (ctDNA) in patients with ovarian and endometrial cancers, sampling blood just before (46 patients) and several weeks after (14 patients) surgery using multiplex accurate sensitive quantitation (MASQ). Patients had up to a three-year clinical follow-up. Using ~30 variant loci per patient, genome counts spanned three orders of magnitude. Positive counts were detected in preoperative plasma samples from 36 patients, but did not show any clear prognostic significance. The remaining 10 patients had no detectable signal, and all had very favorable outcomes. ctDNA diminished following surgery in about half of cases but was largely still detectable, and even increased in one case. To explain these findings, we propose that ctDNA often arises from largely asymptomatic shedding of cancer cells which persist in the body, and this may account for some of the signal in blood even prior to removal of primary tumors. To achieve greater clinical utility, at least ten-fold higher sensitivity would be needed, and we provide a pathway to achieving that.",
+"date": "2026-12-16",
+"version": 1,
+"source": "medRxiv",
+"category": "oncology",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26368994v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 7,
+"hits": [
+"circulating tumo* DNA",
+"ctDNA",
+"tumo* genom*"
+]
+},
+{
+"doi": "10.64898/2026.12.14.26370349",
+"title": "Advancing methylation-based brain tumor classification through Nanopore sequencing data of cerebrospinal fluid-derived cell-free DNA",
+"authors": "Freese, J.; Appelt, A.; Ciernik, L.; Wieck, E.; Sönksen, M.; Mynarek, M.; Sura, N.; Forisch, J.; Leitheiser, M.; Jurmeister, P.; Woo, M.; Ricklefs, F. L.; Dührsen, L.; Rutkowski, S.; Glatzel, M.; Schoof, M.; Müller, K.-R.; Schüller, U.; Bockmayr, M.",
+"abstract": "Liquid biopsy of cerebrospinal fluid (CSF) offers a minimally invasive alternative for diagnosing brain tumors, with Nanopore sequencing of cell-free DNA (cfDNA) becoming an increasingly used rapid analytical method. However, existing classification algorithms, originally designed for tissue samples, perform suboptimally with low tumor fractions typical for liquid biopsies. We developed NanoFlux, an ensemble model specifically designed to classify common brain tumors using Nanopore-sequenced cfDNA isolated from CSF. NanoFlux was trained on array-based methylation data from 3,871 tissue samples representing 18 tumor classes and controls, validated on a cohort of 140 Nanopore-sequenced cfDNA samples, and benchmarked against three established methods. Specific confidence thresholds for liquid biopsy applications were defined for all algorithms. In the validation cohort, NanoFlux correctly diagnosed 78/127 tumor samples (61.4%) without any misdiagnoses, outperforming other methods, which achieved at most 56/127 correct classifications (44.1%). NanoFlux was further evaluated on an independent, unselected, real-world clinical test cohort of 74 patients with imaging-suspected tumors who underwent tissue biopsies. Pre-operative detection of tumor DNA was possible in 20/60 patients (33.3%) with confirmed tumors. Correct tumor class prediction was feasible in 13/60 cases (21.7%), compared to a maximum of 5 cases (8.3%) identified by alternative methods. In 14 cases, MRI-based tumor suspicion was rejected after tissue biopsy, and all such cases had correctly been foreseen to lack tumor DNA in pre-operative CSF. In summary, NanoFlux enables rapid and reliable CSF-based diagnostics, supporting the translation of CSF-based liquid biopsies into routine clinical practice.",
+"date": "2026-12-16",
+"version": 1,
+"source": "medRxiv",
+"category": "oncology",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370349v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 7,
+"hits": [
+"cell-free DNA",
+"liquid biops*"
+]
+},
+{
 "doi": "10.64898/2026.12.15.774065",
 "title": "Mitochondria NAD+ transport couples metabolism to chromatin regulation and pluripotency exit",
 "authors": "Low, Y.; Doherty, E.; Akademir, E.; Aramayo, R.; Verhelst, S.; De Maesschalck, A.; Dhaenens, M.; Fets, L.; Percharde, M.",
@@ -205,6 +256,31 @@
 ]
 },
 {
+"doi": "10.64898/2026.12.14.26370418",
+"title": "A Novel Attention-Based Mixture-of-Experts Framework for Multi-Omics Data Integration",
+"authors": "Guveyi, E.; Kurt, Z.; Ilhan, H. O.",
+"abstract": "Coronary artery disease (CAD) is one of the leading causes of death worldwide. We developed an attention-based deep network with a mixture-of-experts (MoE) architecture, called MiSE-NET, to identify CAD-related genes driven by genomic variants, single nucleotide polymorphisms (SNPs).The data used to train the neural network were curated from three different sources: CAD-associated Genome wide association studies (GWAS), relevant tissues expression quantitative trait loci (eQTL), and microarray data. In our multi-omics integration, eQTL signals were used as weights to generate gene-SNP pairs with weighted expression values. These features were used to classify CAD and healthy samples and to identify the most discriminative features related to CAD. MiSE-NET combines a one-dimensional convolutional neural network(1D CNN) with squeeze-and-excitation (SE) attention blocks and a modified mixture-of-experts (MoE) architecture to improve classification performance. This hybrid architecture provides a novel deep learning approach for multi-omics analysis. MiSE-NET outperformed the state-of-the-art methods, Support Vector Machine(SVM), Multilayer Perceptron(MLP), and TabNet, achieving an accuracy of 98.29% on the independent test data. Feature importance analysis identified 55 gene-SNP features mapping to 20 distinct genes. CCND2, PTPN11, MRAS, and PDE5A were among the top-ranked genes and have previously been associated with CAD or related cardiovascular processes. On the other hand, the prioritization of SSR3, PRKAR1A, and ANP32E highlights them as potential, novel candidates, requiring further experimental validation. Another important contribution of the proposed model to the knowledge is the identification of unexplored gene-SNP relationships. While rs12893887, rs57812455, rs10176176, and rs28451064 have previously been linked to CAD or myocardial infarction, their relationships with CCND2, PTPN11, SSR3, and MRAS, respectively, were newly identified by MiSE-NET. By combining deep neural networks with a specific gene-SNP feature preparation strategy, MiSE-NET provides a new approach to multi-omics data integration and disease classification.",
+"date": "2026-12-16",
+"version": 1,
+"source": "medRxiv",
+"category": "health informatics",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370418v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 4,
+"hits": [
+"deep learning",
+"neural network*"
+]
+},
+{
 "doi": "10.64898/2026.12.15.774075",
 "title": "Morphology-enhanced whole-slide reconstruction of cell-resolved spatial transcriptomes",
 "authors": "Sun, J.; Chen, Z.; Shen, M.; Fang, X.; Jin, X.; Xiao, J.; Ming, J.",
@@ -351,6 +427,30 @@
 ]
 },
 {
+"doi": "10.64898/2026.12.15.26370165",
+"title": "Association of ITSN1 variants with Parkinson's disease risk and onset in large-scale biobank data",
+"authors": "Yeboah, S. N.; Isayan, M.; Grant, S.; Khani, M.; Bandres-Ciga, S.; Lee, P. S.; Leonard, H. L.; Makarious, M. B.; Global Parkinson's Genetics Program (GP2),  ",
+"abstract": "Rare loss-of-function variants in ITSN1 have been reported to increase Parkinson's disease risk in European ancestry, with odds ratios reflecting a 7-fold to 10-fold increase in disease risk. However, this association has not been extensively investigated for common ITSN1 variants, nor across other genetic ancestries. This study aims to explore the associations of both rare and common genetic variants in ITSN1 with Parkinson's disease risk and age at onset across nine diverse ancestries using case-control association and gene-collapsing analyses. We use multi-ancestry genome-wide genotyping array and whole-genome sequencing data from the Global Parkinson's Genetics Program (GP2), and additional whole-genome sequencing from the UK Biobank (UKB), and All of Us (AoU), totaling 64,076 cases and 354,293 controls across the three datasets. Variants were annotated and filtered to protein-coding and splicing variants as well as those predicted to be high confidence loss-of-function. We performed a case-control association analysis for ITSN1 variants with Parkinson's disease, linear regression of age-at-onset restricted to cases, and gene collapsing models using sequence kernel association test (SKAT) and optimized-SKAT (SKAT-O). We identified 1,142 ITSN1 coding and splicing variants across nine ancestral groups, including 40 novel LoF variants, and 52 previously reported variants. In the case-control analysis, four novel missense variants passed Bonferroni correction for significant association with disease. No ITSN1 variants were found to be significantly associated with age of disease onset in Parkinson's disease carriers compared to non-carriers. SKAT results suggest coding ITSN1 variant burden in Middle Eastern (MDE), Ashkenazi Jewish (AJ), and Latino and Indigenous Americas (AMR) populations, and loss-of-function ITSN1 variant burden in European populations is associated with Parkinson's disease risk. However, these results did not replicate across the same ancestries within different datasets. This study represents the largest multi-ancestry assessment of ITSN1 variation in Parkinson's disease to date. We replicate the previously reported enrichment of ITSN1 LoF case carriers in European ancestry in UKB, however, this enrichment was not observed in the GP2 or AoU European ancestry groups. Similarly, in gene-based analyses, SKAT and SKAT-O results did not support ITSN1 loss-of-function variant burden in the GP2 European ancestry ITSN1. SKAT and SKAT-O showed nominally significant associations of coding variants and Parkinson's disease in the AJ, AMR, and MDE ancestry groups in GP2, but not in the AoU or UKB datasets. Overall, these findings provide mixed support for ITSN1 as a Parkinson's disease risk locus.",
+"date": "2026-12-16",
+"version": 1,
+"source": "medRxiv",
+"category": "genetic and genomic medicine",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370165v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 2,
+"hits": [
+"whole genome sequencing"
+]
+},
+{
 "doi": "10.64898/2026.12.14.773915",
 "title": "Itk deficiency reveals essential roles for IL-2 for metabolic reprogramming, effector function and global CD4+ T-cell activation",
 "authors": "Kaul, Z.; Golec, D.; Gomez-Rodriguez, J.; Zhu, X.; Dutta, A.; Markowitz, T. E.; Zhang, Y.; Shibata, H.; Reilley, J. M.; ARGUELLO, R. J.; Taylor, N.; Zhu, J.; Schwartzberg, P. L.",
@@ -450,32 +550,6 @@
 ]
 },
 {
-"doi": "10.64898/2026.12.13.773423",
-"title": "Multiomic profiling of ReNcell VM differentiation reveals regulatory genome remodeling and prioritizes candidate effector genes for neuropsychiatric and behavioral traits",
-"authors": "Faryean, J. B.; Lewkiewicz, S. M.; Tulina, N.; Chesi, A.",
-"abstract": "Genome-wide association studies (GWAS) have identified numerous loci associated with neuropsychiatric and behavioral traits, but the regulatory mechanisms and effector genes underlying these associations remain difficult to resolve. Here, we generated an integrated transcriptomic and regulatory genomic resource in ReNcell VM, an expandable human ventral midbrain neural progenitor line that differentiates into neurons with dopaminergic and GABAergic features. Using RNA-seq, ATAC-seq, and Hi-C, we characterized changes in gene expression, chromatin accessibility, and three-dimensional genome organization during neuronal differentiation. RNA-seq revealed a transition from proliferative progenitor-associated programs toward neuronal differentiation and synaptic function, accompanied by increased transcriptional similarity to human brain tissues, including substantia nigra. ATAC-seq identified extensive regulatory remodeling, with differentiation-associated accessibility gains preferentially occurring in distal genomic regions rather than at gene promoters. Hi-C revealed largely conserved A/B compartment and TAD organization, accompanied by changes in focal chromatin interactions. Integrating TF footprint enrichment in promoter-associated accessible regions with gene expression and inferred motif activity identified candidate transcriptional regulators and revealed differentiation-associated changes in their expression and inferred regulatory activity. We applied these regulatory maps to interpret GWAS loci for attention-deficit/hyperactivity disorder (ADHD), obsessive-compulsive disorder (OCD), and risk tolerance. Stratified LD score regression revealed distinct patterns of heritability enrichment across differentiation states, with significant enrichment in promoter-connected regulatory regions for all three traits. Integrating GWAS-associated variants with ATAC-seq, Hi-C, and RNA-seq prioritized 84 candidate effector genes in undifferentiated cells and 50 in differentiated cells, supported by both promoter accessibility and gene expression. Notably, across all SNP-gene assignments, more than 80% implicated genes other than the nearest annotated gene. At the risk-tolerance-associated PHC2 locus, coordinated changes in chromatin accessibility, promoter contact frequency, and gene expression illustrated the value of convergent regulatory evidence. Together, these findings establish an integrated regulatory resource in a tractable human neuronal model for prioritizing candidate regulatory variants, effector genes, and mechanisms underlying neuropsychiatric and behavioral GWAS associations.",
-"date": "2026-12-15",
-"version": 1,
-"source": "bioRxiv",
-"category": "genomics",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773423v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 9,
-"hits": [
-"ATAC-seq",
-"Hi-C",
-"chromatin"
-]
-},
-{
 "doi": "10.64898/2026.12.13.26370345",
 "title": "A foundation model for generalizable hematologic embeddings of the complete blood count",
 "authors": "Chen, Y.-L.; Ashok, A.; Zhang, C.; Lucas, F.; Hadlock, J.; Foy, B. H.",
@@ -501,6 +575,32 @@
 "hits": [
 "foundation model*",
 "single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.13.773423",
+"title": "Multiomic profiling of ReNcell VM differentiation reveals regulatory genome remodeling and prioritizes candidate effector genes for neuropsychiatric and behavioral traits",
+"authors": "Faryean, J. B.; Lewkiewicz, S. M.; Tulina, N.; Chesi, A.",
+"abstract": "Genome-wide association studies (GWAS) have identified numerous loci associated with neuropsychiatric and behavioral traits, but the regulatory mechanisms and effector genes underlying these associations remain difficult to resolve. Here, we generated an integrated transcriptomic and regulatory genomic resource in ReNcell VM, an expandable human ventral midbrain neural progenitor line that differentiates into neurons with dopaminergic and GABAergic features. Using RNA-seq, ATAC-seq, and Hi-C, we characterized changes in gene expression, chromatin accessibility, and three-dimensional genome organization during neuronal differentiation. RNA-seq revealed a transition from proliferative progenitor-associated programs toward neuronal differentiation and synaptic function, accompanied by increased transcriptional similarity to human brain tissues, including substantia nigra. ATAC-seq identified extensive regulatory remodeling, with differentiation-associated accessibility gains preferentially occurring in distal genomic regions rather than at gene promoters. Hi-C revealed largely conserved A/B compartment and TAD organization, accompanied by changes in focal chromatin interactions. Integrating TF footprint enrichment in promoter-associated accessible regions with gene expression and inferred motif activity identified candidate transcriptional regulators and revealed differentiation-associated changes in their expression and inferred regulatory activity. We applied these regulatory maps to interpret GWAS loci for attention-deficit/hyperactivity disorder (ADHD), obsessive-compulsive disorder (OCD), and risk tolerance. Stratified LD score regression revealed distinct patterns of heritability enrichment across differentiation states, with significant enrichment in promoter-connected regulatory regions for all three traits. Integrating GWAS-associated variants with ATAC-seq, Hi-C, and RNA-seq prioritized 84 candidate effector genes in undifferentiated cells and 50 in differentiated cells, supported by both promoter accessibility and gene expression. Notably, across all SNP-gene assignments, more than 80% implicated genes other than the nearest annotated gene. At the risk-tolerance-associated PHC2 locus, coordinated changes in chromatin accessibility, promoter contact frequency, and gene expression illustrated the value of convergent regulatory evidence. Together, these findings establish an integrated regulatory resource in a tractable human neuronal model for prioritizing candidate regulatory variants, effector genes, and mechanisms underlying neuropsychiatric and behavioral GWAS associations.",
+"date": "2026-12-15",
+"version": 1,
+"source": "bioRxiv",
+"category": "genomics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773423v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 9,
+"hits": [
+"ATAC-seq",
+"Hi-C",
+"chromatin"
 ]
 },
 {
@@ -709,6 +809,30 @@
 ]
 },
 {
+"doi": "10.64898/2026.12.14.26369855",
+"title": "OncoITE: Machine learning to predict personalized treatment outcomes in advanced non-small cell lung cancer",
+"authors": "Schweisthal, J.; Ciora, O.-A.; Frauen, D.; Kurz, C.; Dowling, O.; Pattipaka, T.; Feuerriegel, S.",
+"abstract": "Advanced non-small cell lung cancer (aNSCLC) is characterized by substantial clinical, pathological, and genomic heterogeneity, making personalized treatment strategies necessary to optimize patient outcomes. Yet, it is often unclear which treatment strategy will have the best predicted treatment outcome. Machine learning (ML) has strong potential in the challenge of predicting treatment outcomes in aNSCLC. Here, we develop OncoITE, a machine learning framework to predict individual-level treatment effects in aNSCLC. Methodologically, OncoITE predicts individual-level treatment effects by generating counterfactual predictions of time-to-next-treatment (TTNT) and overall survival (OS) across first-line treatment strategies, including chemotherapy, immunotherapy, targeted therapy, and combination regimens. OncoITE combines treatment-specific random survival forests within a T-learner architecture to account for heterogeneity in the treatment response across demographic, clinical, pathological, and genomic factors, thereby predicting the relative effectiveness of various treatment options for different endpoints. We applied OncoITE to a deidentified US-based NSCLC clinicogenomic database comprising real-world data from patients with aNSCLC (N = 9,812). In a model-based analysis, patients whose observed first-line treatment was concordant with the OncoITE-selected treatment strategy showed a higher predicted TTNT under the observed treatment than discordant patients (median 332.3 vs. 187.2 days; difference 145.1 days; p < 0.001). A model-based counterfactual evaluation suggests that, compared to era-averaged 2013-2020 treatment practice, OncoITE-selected treatment strategies were estimated to increase the median predicted TTNT by 29.7%, corresponding to 67.5 days. OncoITE also identified patient clinical and molecular characteristics associated with differences in predicted benefit across treatment strategies. These findings suggest that OncoITE can provide personalized predictions of treatment outcomes and generate hypotheses about treatment effect heterogeneity, including mutation-specific treatment effectiveness and predictive biomarkers for identifying clinically relevant subgroups for further study.",
+"date": "2026-12-15",
+"version": 1,
+"source": "medRxiv",
+"category": "health informatics",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26369855v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 5,
+"hits": [
+"machine learning"
+]
+},
+{
 "doi": "10.64898/2026.12.13.772595",
 "title": "Deep Learning-Enabled Label-Free Quantification of Polyploid Cancer Cells",
 "authors": "Wang, H.-C.; Sun, K.; Lin, P.-R.; Ye, W.; Chen, H.-C.; Zhang, Y.; Ma, Y.; Chen, Y.-C.",
@@ -879,30 +1003,6 @@
 ]
 },
 {
-"doi": "10.64898/2026.12.14.26369855",
-"title": "OncoITE: Machine learning to predict personalized treatment outcomes in advanced non-small cell lung cancer",
-"authors": "Schweisthal, J.; Ciora, O.-A.; Frauen, D.; Kurz, C.; Dowling, O.; Pattipaka, T.; Feuerriegel, S.",
-"abstract": "Advanced non-small cell lung cancer (aNSCLC) is characterized by substantial clinical, pathological, and genomic heterogeneity, making personalized treatment strategies necessary to optimize patient outcomes. Yet, it is often unclear which treatment strategy will have the best predicted treatment outcome. Machine learning (ML) has strong potential in the challenge of predicting treatment outcomes in aNSCLC. Here, we develop OncoITE, a machine learning framework to predict individual-level treatment effects in aNSCLC. Methodologically, OncoITE predicts individual-level treatment effects by generating counterfactual predictions of time-to-next-treatment (TTNT) and overall survival (OS) across first-line treatment strategies, including chemotherapy, immunotherapy, targeted therapy, and combination regimens. OncoITE combines treatment-specific random survival forests within a T-learner architecture to account for heterogeneity in the treatment response across demographic, clinical, pathological, and genomic factors, thereby predicting the relative effectiveness of various treatment options for different endpoints. We applied OncoITE to a deidentified US-based NSCLC clinicogenomic database comprising real-world data from patients with aNSCLC (N = 9,812). In a model-based analysis, patients whose observed first-line treatment was concordant with the OncoITE-selected treatment strategy showed a higher predicted TTNT under the observed treatment than discordant patients (median 332.3 vs. 187.2 days; difference 145.1 days; p < 0.001). A model-based counterfactual evaluation suggests that, compared to era-averaged 2013-2020 treatment practice, OncoITE-selected treatment strategies were estimated to increase the median predicted TTNT by 29.7%, corresponding to 67.5 days. OncoITE also identified patient clinical and molecular characteristics associated with differences in predicted benefit across treatment strategies. These findings suggest that OncoITE can provide personalized predictions of treatment outcomes and generate hypotheses about treatment effect heterogeneity, including mutation-specific treatment effectiveness and predictive biomarkers for identifying clinically relevant subgroups for further study.",
-"date": "2026-12-15",
-"version": 1,
-"source": "medRxiv",
-"category": "health informatics",
-"url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26369855v1",
-"topics": [
-"Computational & ML biology"
-],
-"topics_short": [
-"ML"
-],
-"slugs": [
-"computational-ml-biology"
-],
-"score": 5,
-"hits": [
-"machine learning"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-12092916/v1",
 "title": "MacrophageFramework: a multidimensional single-cell computational framework for context-aware profiling of macrophage identity, lineage and functional state",
 "authors": "Palma A.",
@@ -977,6 +1077,56 @@
 ]
 },
 {
+"doi": "10.64898/2026.12.14.26369294",
+"title": "Integrated genomic and transcriptomic profiling of advanced early-onset colorectal cancer",
+"authors": "Zuljan, E.; Alampalli, S. V.; Serbetci, O.; Blanc, E.; Kohler, B.; Jackstadt, R.-F.; Siveke, J.; Boerries, M.; Brandts, C.; Klauschen, F.; Kindler, T.; Schulze-Osthoff, K.; Lange, S.; Keller, U.; Modest, D. P.; Stintzing, S.; Keilholz, U.; Glimm, H.; Hubschmann, D.; Horak, P.; Frohling, S.; Bluthgen, N.; Hasenburg, A. A.; Leser, U.; Beule, D.; Jelas, I.; Rieke, D. T.; Benary, M.",
+"abstract": "Background: Incidence rates of sporadic colorectal cancer in young adults (early-onset, EO-CRC) are rising in high-income countries. The underlying causes and molecular profiles of EO-CRC remain insufficiently defined. Methods: We analyzed RNA-sequencing and whole-exome or whole-genome sequencing data in a large cohort of recurrent/metastatic, early-onset and almost exclusively sporadic colorectal cancer patients enrolled in a national precision oncology program (NCT/DKTK MASTER). Three published CRC sequencing cohorts (n=569, n=1063, n=1099) were used to compare the molecular landscape of EO-CRC (n=169) with late-onset colorectal cancer (LO-CRC, n=1681). Results: No major differences between MSS-EO-CRC and MSS-LO-CRC were observed with regards to mutational profiles, tumor mutational burden, copy number alterations and gene expression profiles, including consensus molecular subtypes. Mutational signatures revealed a prevalence in mutational signatures related to ageing and damage by ROS in both EO-CR and LO-CRC cohort, while other signatures such as SBS8, SBS17 and SBS93 were enriched in EO-CRC. In-depth analyses revealed distinct clonality patterns in TP53 mutations, with more frequent subclonal TP53 mutations in LO-CRC and more clonal TP53 mutations in EO-CRC. Similarly, the loss of chromosome 17, including TP53, appeared to be a preferentially early event in EO-CRC. Furthermore, significantly higher ploidy and a higher proportion of homologous recombination deficiency (HRD)-positive and whole-genome duplication (WGD)-positive tumors were observed in EO-CRC.",
+"date": "2026-12-15",
+"version": 1,
+"source": "medRxiv",
+"category": "oncology",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26369294v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 4,
+"hits": [
+"copy number alteration*",
+"mutational signature*",
+"whole genome sequencing"
+]
+},
+{
+"doi": "10.64898/2026.12.14.26370420",
+"title": "Association of Common Infections With Accelerated Epigenetic Aging in the Baltimore Epidemiologic Catchment Area Study Follow-Up",
+"authors": "Sosnowski, D. W.; Liu, C.; Eaton, W. W.; Weng, N.-P.; Ferrucci, L.; Yolken, R. H.; Spira, A. P.; Maher, B. S.",
+"abstract": "We examined whether seropositivity to five common, persistent infections was associated with epigenetic age acceleration in older adults from the population-based Baltimore Epidemiologic Catchment Area Study. Data were drawn from waves 4 (2003-2004) and 5 (2016-2022). Multivariable linear models were used to assess whether seropositivity to Toxoplasma gondii (TOX), cytomegalovirus (CMV), Epstein-Barr virus (EBV), Herpes Simplex Virus Type-1 (HSV-1), and Varicella zoster virus (VZV) is associated with GrimAge and PhenoAge acceleration, and DunedinPACE, within and across two timepoints. Greater cumulative seropositivity across infections was associated with faster DunedinPACE at both timepoints and, in some instances, with GrimAge acceleration. Seropositivity to CMV was associated with faster GrimAge acceleration at both timepoints and faster PhenoAge acceleration at the latter timepoint. Repeated HSV-1 seropositivity across timepoints predicted faster DunedinPACE. Findings suggest common, persistent infections may contribute to biological aging and warrant prospective examination of downstream functional and clinical aging outcomes.",
+"date": "2026-12-15",
+"version": 1,
+"source": "medRxiv",
+"category": "epidemiology",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370420v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 4,
+"hits": [
+"epigenetic*"
+]
+},
+{
 "doi": "10.64898/2026.12.09.772687",
 "title": "Cysteine and Glycine Rich Protein 2 is a copper-binding regulator of myoblast proliferation and skeletal muscle regeneration",
 "authors": "Carrazco-Carrillo, J.; Parikh, A.; Olea-Flores, M.; Bakhshian, A.; Klein, D. C.; Rivera, A.; O'Neill, N.; Novoa-Aponte, L.; Imbalzano, A. N.; Lanzirotti, A.; Navea, J. G.; Blaby-Haas, C.; Hainer, S. J.; PADILLA-BENAVIDES, T.",
@@ -1047,56 +1197,6 @@
 "score": 4,
 "hits": [
 "neural network*"
-]
-},
-{
-"doi": "10.64898/2026.12.14.26369294",
-"title": "Integrated genomic and transcriptomic profiling of advanced early-onset colorectal cancer",
-"authors": "Zuljan, E.; Alampalli, S. V.; Serbetci, O.; Blanc, E.; Kohler, B.; Jackstadt, R.-F.; Siveke, J.; Boerries, M.; Brandts, C.; Klauschen, F.; Kindler, T.; Schulze-Osthoff, K.; Lange, S.; Keller, U.; Modest, D. P.; Stintzing, S.; Keilholz, U.; Glimm, H.; Hubschmann, D.; Horak, P.; Frohling, S.; Bluthgen, N.; Hasenburg, A. A.; Leser, U.; Beule, D.; Jelas, I.; Rieke, D. T.; Benary, M.",
-"abstract": "Background: Incidence rates of sporadic colorectal cancer in young adults (early-onset, EO-CRC) are rising in high-income countries. The underlying causes and molecular profiles of EO-CRC remain insufficiently defined. Methods: We analyzed RNA-sequencing and whole-exome or whole-genome sequencing data in a large cohort of recurrent/metastatic, early-onset and almost exclusively sporadic colorectal cancer patients enrolled in a national precision oncology program (NCT/DKTK MASTER). Three published CRC sequencing cohorts (n=569, n=1063, n=1099) were used to compare the molecular landscape of EO-CRC (n=169) with late-onset colorectal cancer (LO-CRC, n=1681). Results: No major differences between MSS-EO-CRC and MSS-LO-CRC were observed with regards to mutational profiles, tumor mutational burden, copy number alterations and gene expression profiles, including consensus molecular subtypes. Mutational signatures revealed a prevalence in mutational signatures related to ageing and damage by ROS in both EO-CR and LO-CRC cohort, while other signatures such as SBS8, SBS17 and SBS93 were enriched in EO-CRC. In-depth analyses revealed distinct clonality patterns in TP53 mutations, with more frequent subclonal TP53 mutations in LO-CRC and more clonal TP53 mutations in EO-CRC. Similarly, the loss of chromosome 17, including TP53, appeared to be a preferentially early event in EO-CRC. Furthermore, significantly higher ploidy and a higher proportion of homologous recombination deficiency (HRD)-positive and whole-genome duplication (WGD)-positive tumors were observed in EO-CRC.",
-"date": "2026-12-15",
-"version": 1,
-"source": "medRxiv",
-"category": "oncology",
-"url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26369294v1",
-"topics": [
-"Cancer genomics"
-],
-"topics_short": [
-"Cancer"
-],
-"slugs": [
-"cancer-genomics"
-],
-"score": 4,
-"hits": [
-"copy number alteration*",
-"mutational signature*",
-"whole genome sequencing"
-]
-},
-{
-"doi": "10.64898/2026.12.14.26370420",
-"title": "Association of Common Infections With Accelerated Epigenetic Aging in the Baltimore Epidemiologic Catchment Area Study Follow-Up",
-"authors": "Sosnowski, D. W.; Liu, C.; Eaton, W. W.; Weng, N.-P.; Ferrucci, L.; Yolken, R. H.; Spira, A. P.; Maher, B. S.",
-"abstract": "We examined whether seropositivity to five common, persistent infections was associated with epigenetic age acceleration in older adults from the population-based Baltimore Epidemiologic Catchment Area Study. Data were drawn from waves 4 (2003-2004) and 5 (2016-2022). Multivariable linear models were used to assess whether seropositivity to Toxoplasma gondii (TOX), cytomegalovirus (CMV), Epstein-Barr virus (EBV), Herpes Simplex Virus Type-1 (HSV-1), and Varicella zoster virus (VZV) is associated with GrimAge and PhenoAge acceleration, and DunedinPACE, within and across two timepoints. Greater cumulative seropositivity across infections was associated with faster DunedinPACE at both timepoints and, in some instances, with GrimAge acceleration. Seropositivity to CMV was associated with faster GrimAge acceleration at both timepoints and faster PhenoAge acceleration at the latter timepoint. Repeated HSV-1 seropositivity across timepoints predicted faster DunedinPACE. Findings suggest common, persistent infections may contribute to biological aging and warrant prospective examination of downstream functional and clinical aging outcomes.",
-"date": "2026-12-15",
-"version": 1,
-"source": "medRxiv",
-"category": "epidemiology",
-"url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370420v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 4,
-"hits": [
-"epigenetic*"
 ]
 },
 {
@@ -1174,6 +1274,31 @@
 "mutational signature*",
 "somatic mutation*",
 "tumo* microenvironment"
+]
+},
+{
+"doi": "10.64898/2026.12.13.26370337",
+"title": "A Synthetic Data-Assisted Likelihood Approach for Genome-wide Association Studies with Missing Discrete and Continuous Phenotypes",
+"authors": "Wang, R.; Song, S.; Lin, X.",
+"abstract": "Biobank genome-wide association studies (GWAS) often face limited availability of high-value phenotypes, including multi-omics and imaging traits, measured in subsets of participants because of cost or logistical constraints. Machine learning (ML) and generative AI (GenAI) can generate synthetic phenotypes from cohort-wide predictors, potentially improving GWAS power. However, existing ML-assisted semi-supervised inference methods rely on different assumptions and are rarely compared within a unified framework. We unify a broad class of these methods within the augmented inverse probability weighting (AIPW) framework, revealing vulnerabilities to generative-model misspecification or covariate shift, or reliance on strong distributional assumptions such as normality. Motivated by these limitations and the prevalence of discrete phenotypes, including disease status and questionnaire responses, we propose Synthetic Phenotype-Assisted Likelihood (SynPAL) for discrete and continuous phenotypes. SynPAL generates synthetic phenotypes using ML/GenAI, calibrates and augments them, and performs likelihood-based inference using the augmented synthetic phenotypes. Under MCAR, SynPAL is robust to generative-model misspecification and guarantees nonnegative asymptotic efficiency gains. Under MAR, SynPAL remains valid under a correct augmented synthetic phenotype model. SynPAL can be efficiently computed by maximizing concave likelihood functions. Extensive simulations and UK Biobank GWAS applications across diverse phenotypes demonstrate improved statistical efficiency and robustness over existing methods.",
+"date": "2026-12-15",
+"version": 1,
+"source": "medRxiv",
+"category": "genetic and genomic medicine",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370337v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 3,
+"hits": [
+"generative model*",
+"machine learning"
 ]
 },
 {
@@ -1274,31 +1399,6 @@
 ]
 },
 {
-"doi": "10.64898/2026.12.13.26370337",
-"title": "A Synthetic Data-Assisted Likelihood Approach for Genome-wide Association Studies with Missing Discrete and Continuous Phenotypes",
-"authors": "Wang, R.; Song, S.; Lin, X.",
-"abstract": "Biobank genome-wide association studies (GWAS) often face limited availability of high-value phenotypes, including multi-omics and imaging traits, measured in subsets of participants because of cost or logistical constraints. Machine learning (ML) and generative AI (GenAI) can generate synthetic phenotypes from cohort-wide predictors, potentially improving GWAS power. However, existing ML-assisted semi-supervised inference methods rely on different assumptions and are rarely compared within a unified framework. We unify a broad class of these methods within the augmented inverse probability weighting (AIPW) framework, revealing vulnerabilities to generative-model misspecification or covariate shift, or reliance on strong distributional assumptions such as normality. Motivated by these limitations and the prevalence of discrete phenotypes, including disease status and questionnaire responses, we propose Synthetic Phenotype-Assisted Likelihood (SynPAL) for discrete and continuous phenotypes. SynPAL generates synthetic phenotypes using ML/GenAI, calibrates and augments them, and performs likelihood-based inference using the augmented synthetic phenotypes. Under MCAR, SynPAL is robust to generative-model misspecification and guarantees nonnegative asymptotic efficiency gains. Under MAR, SynPAL remains valid under a correct augmented synthetic phenotype model. SynPAL can be efficiently computed by maximizing concave likelihood functions. Extensive simulations and UK Biobank GWAS applications across diverse phenotypes demonstrate improved statistical efficiency and robustness over existing methods.",
-"date": "2026-12-15",
-"version": 1,
-"source": "medRxiv",
-"category": "genetic and genomic medicine",
-"url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370337v1",
-"topics": [
-"Computational & ML biology"
-],
-"topics_short": [
-"ML"
-],
-"slugs": [
-"computational-ml-biology"
-],
-"score": 3,
-"hits": [
-"generative model*",
-"machine learning"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-12109762/v1",
 "title": "Machine Learning-Guided Transcriptomic Endotyping and Pathway-Based Prediction of Pretreatment Transarterial Chemoembolization Response in Hepatocellular Carcinoma",
 "authors": "Fajar R.",
@@ -1320,6 +1420,31 @@
 "score": 3,
 "hits": [
 "machine learning"
+]
+},
+{
+"doi": "10.64898/2026.12.12.26370333",
+"title": "Glomerular alterations according to body mass index in non-diabetic glomerular disease",
+"authors": "Hong, S. G.; Lee, J.; Kim, D.; Oh, J.-I.; Koh, J. H.; Ko, A.; Kang, M. W.; Ku, H.; Joo, J. H.; Kim, M.; Shin, Y.; Park, H.-B.; Park, G.; Lee, H.; Han, S. S.; Kim, Y.; Kwon, J.; Lee, J.; Lee, J. P.; Park, J. I.; Park, J. T.; An, J. N.; Han, D.; Kim, H. J.; Kim, Y.-G.; Lee, J. S.; Moon, K.-C.; Park, S.; Kim, D. K.; KORNERSTONE investigators,  ",
+"abstract": "Background. Obesity enlarges glomeruli and lowers podocyte density. The glomerular changes that accompany a higher body mass index (BMI) in non-diabetic glomerular disease have been little studied. Methods. In 525 patients of the KORNERSTONE multicenter kidney biopsy cohort with IgA nephropathy, minimal change disease or membranous nephropathy, we related BMI at biopsy to glomerular size, cells and transcripts measured by single-cell-level spatial transcriptomics (95 pa-tients), the glomerular proteome measured by mass spectrometry (309), plasma proteins measured by Olink proteomics (267) and a 40% decline in estimated glomerular filtration rate or kidney failure during follow-up (407). Zero-time biopsies of 56 living kidney donors were controls. Results. With a higher BMI, the largest glomerular profile was larger (2,936 m2 per 5 kg/m2; 95% confidence interval 523 to 5,348), and podocytes formed a smaller and mesangial cells a larger proportion of podocytes, mesangial cells and parietal epithelial cells (-5.0 percentage points, -8.1 to -1.9, and 3.8, 0.5 to 7.1), most in IgA nephropathy. Podocyte density did not differ significantly, and glomeruli were also larger in patients with higher plasma leptin. Podocytes expressed more CXCL12 and NPR3, and matrix transcripts were higher in glomerular and tubulointerstitial cells. In the glomerular proteome, collagen VI was higher (0.24 SD; 0.13 to 0.34), independent of glomerulosclerosis and interstitial fibrosis, together with tenascin-C and TGFBI, and its estimate had the same direction in living donor controls. Glomerular collagen VI was associated with the kidney outcome (hazard ratio 1.49 per SD; 1.06 to 2.10; 1.56 with BMI in the model), whereas BMI itself was not. Conclusions. In non-diabetic glomerular disease, a higher BMI was accompanied by larger glo-meruli and more mesangial cells relative to podocytes, most in IgA nephropathy, and by more glomerular collagen VI, a matrix change associated with the kidney outcome.",
+"date": "2026-12-15",
+"version": 1,
+"source": "medRxiv",
+"category": "nephrology",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.12.26370333v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"single cell",
+"spatial transcriptomic*"
 ]
 },
 {
@@ -1467,31 +1592,6 @@
 "hits": [
 "spatial transcriptomic*",
 "spatially resolved"
-]
-},
-{
-"doi": "10.64898/2026.12.12.26370333",
-"title": "Glomerular alterations according to body mass index in non-diabetic glomerular disease",
-"authors": "Hong, S. G.; Lee, J.; Kim, D.; Oh, J.-I.; Koh, J. H.; Ko, A.; Kang, M. W.; Ku, H.; Joo, J. H.; Kim, M.; Shin, Y.; Park, H.-B.; Park, G.; Lee, H.; Han, S. S.; Kim, Y.; Kwon, J.; Lee, J.; Lee, J. P.; Park, J. I.; Park, J. T.; An, J. N.; Han, D.; Kim, H. J.; Kim, Y.-G.; Lee, J. S.; Moon, K.-C.; Park, S.; Kim, D. K.; KORNERSTONE investigators,  ",
-"abstract": "Background. Obesity enlarges glomeruli and lowers podocyte density. The glomerular changes that accompany a higher body mass index (BMI) in non-diabetic glomerular disease have been little studied. Methods. In 525 patients of the KORNERSTONE multicenter kidney biopsy cohort with IgA nephropathy, minimal change disease or membranous nephropathy, we related BMI at biopsy to glomerular size, cells and transcripts measured by single-cell-level spatial transcriptomics (95 pa-tients), the glomerular proteome measured by mass spectrometry (309), plasma proteins measured by Olink proteomics (267) and a 40% decline in estimated glomerular filtration rate or kidney failure during follow-up (407). Zero-time biopsies of 56 living kidney donors were controls. Results. With a higher BMI, the largest glomerular profile was larger (2,936 m2 per 5 kg/m2; 95% confidence interval 523 to 5,348), and podocytes formed a smaller and mesangial cells a larger proportion of podocytes, mesangial cells and parietal epithelial cells (-5.0 percentage points, -8.1 to -1.9, and 3.8, 0.5 to 7.1), most in IgA nephropathy. Podocyte density did not differ significantly, and glomeruli were also larger in patients with higher plasma leptin. Podocytes expressed more CXCL12 and NPR3, and matrix transcripts were higher in glomerular and tubulointerstitial cells. In the glomerular proteome, collagen VI was higher (0.24 SD; 0.13 to 0.34), independent of glomerulosclerosis and interstitial fibrosis, together with tenascin-C and TGFBI, and its estimate had the same direction in living donor controls. Glomerular collagen VI was associated with the kidney outcome (hazard ratio 1.49 per SD; 1.06 to 2.10; 1.56 with BMI in the model), whereas BMI itself was not. Conclusions. In non-diabetic glomerular disease, a higher BMI was accompanied by larger glo-meruli and more mesangial cells relative to podocytes, most in IgA nephropathy, and by more glomerular collagen VI, a matrix change associated with the kidney outcome.",
-"date": "2026-12-15",
-"version": 1,
-"source": "medRxiv",
-"category": "nephrology",
-"url": "https://www.medrxiv.org/content/10.64898/2026.12.12.26370333v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 2,
-"hits": [
-"single cell",
-"spatial transcriptomic*"
 ]
 },
 {
