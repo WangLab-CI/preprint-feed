@@ -1,5 +1,83 @@
 [
 {
+"doi": "10.64898/2026.12.17.773713",
+"title": "Single-Cell Atlas Integration through Batch-Invariant Representation Learning",
+"authors": "Liu, G.-T.; Hsiao, Y.-H.; Liu, J. T.-Y.",
+"abstract": "Advances in single-cell RNA sequencing (scRNA-seq) technology have made it possible to characterize cellular heterogeneity across human tissues, facilitating the construction of large-scale cell atlases such as the Human Cell Atlas. Building such atlases requires curating and integrating single-cell RNA-sequencing datasets from different laboratories and sequencing platforms. These technical differences may introduce batch-associated variation that could obscure biologically meaningful signals. However, existing computational methods remain limited in their ability to balance biological conservation and batch correction during cell atlas integration. We developed scAIR, a multi-objective Transformer-based integration framework. scAIR supports two encoder architectures: a lightweight simple Transformer and a pretrained scGPT encoder. scAIR outperformed the compared supervised methods in overall integration score on three benchmark datasets. Furthermore, scAIR enables large-scale cell atlas integration, constructing a unified representation of 584,944 cells across 166 batches from the Human Lung Cell Atlas core dataset.",
+"date": "2026-12-17",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.17.773713v1",
+"topics": [
+"Single-cell & spatial",
+"Computational & ML biology"
+],
+"topics_short": [
+"Single-cell",
+"ML"
+],
+"slugs": [
+"single-cell-spatial",
+"computational-ml-biology"
+],
+"score": 8,
+"hits": [
+"scRNA-seq",
+"single cell",
+"transformer*"
+]
+},
+{
+"doi": "10.64898/2026.12.15.774442",
+"title": "K-Nexus predicts perturbation-responsive single-cell expression distributions through gene-to-cell AI modeling",
+"authors": "Zhao, Z.; Li, B.; Sano, A.; Kalluri, R.",
+"abstract": "Predicting transcriptional responses to unseen genetic perturbations could reduce experimental screening, but generalization across perturbations and cellular contexts remains challenging because sparse response signals are obscured by non-responsive genes and single-cell measurements are heterogeneous and unpaired. Here we introduce K-Nexus, a hierarchical gene-to-cell framework for predicting post-perturbation transcriptomic distributions. K-Nexus integrates regulatory and functional knowledge through graph-based encoding, aggregates expression-modulated gene representations using multi-head attention, and applies a response-weighted distributional objective to emphasize perturbation-induced changes. Across six single-cell perturbation datasets, K-Nexus improved recovery of differentially expressed genes and their expression distributions relative to eight comparators, with the most consistent gains in distributional metrics focused on perturbation-responsive genes. In a previously unseen cell line, K-Nexus outperformed competing methods after adaptation using control cells alone, without target-cell-line perturbation responses, and improved further after fine-tuning on only 5% of available perturbations. In a retrospective melanoma-T-cell co-culture screen, K-Nexus-derived features enriched experimentally supported immune-evasion perturbations, recovered the validated regulators CD58, STAT1 and JAK1, and nominated CCT3 for prospective validation. These results establish response-aware distributional learning as an effective approach for predicting single-cell perturbation responses across cellular contexts and prioritizing candidates for experimental investigation.",
+"date": "2026-12-17",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774442v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 6,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.16.774550",
+"title": "A Bromodomain and Extra-Terminal motif protein-dependent epigenetic-mitochondrial axis mediates cadmium cytotoxicity",
+"authors": "Kumar, S.; Guo, A. H.; El-Senduny, F.; Gannamedi, D. P.; Skinner, M. E.; Lavezzo, G. M.; Beckedorff, F.; Kurmi, K.; Das, N. K.; Shah, Y.; Lyssiotis, C. A.; Farkash, E. A.; Zuo, Y.; Lombard, D. B.",
+"abstract": "Cadmium (Cd) is a widespread pollutant that accumulates in the renal cortex and drives proximal tubular injury and chronic kidney disease, and lacks specific therapy. In a chemical screen for compounds conferring Cd resistance in proximal tubule cells, we identified bromodomain and extra-terminal (BET) protein inhibitors. Distinct BET inhibitors, including the clinical-stage agent mivebresib, and BRD4 knockdown all rescue Cd-induced death in mouse and human cells. Transcriptomic, metabolomic, and chromatin profiling reveal that Cd suppresses mitochondrial complex II (CII) subunit expression, impairs succinate dehydrogenase activity, inverts the succinate/fumarate ratio, and suppresses mitochondrial respiration. Mechanistically, Cd extensively remodels H3K27ac and BRD4 occupancy, whereas BET inhibition reverses most of these chromatin, transcriptional, and metabolite changes. In mice, Cd induces tubular injury, oxidative stress, and apoptosis, effects all attenuated by BET inhibitor co-administration. A common environmental toxicant thus impairs complex II through a BET-dependent mechanism that is pharmacologically reversible.",
+"date": "2026-12-17",
+"version": 1,
+"source": "bioRxiv",
+"category": "molecular biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774550v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 5,
+"hits": [
+"chromatin",
+"epigenetic*"
+]
+},
+{
 "doi": "10.64898/2026.12.09.772631",
 "title": "Population coding of sound at single-cell resolution in the living cochlea",
 "authors": "Presker, M. A.; Lin, S.; Molina, G.; Ohlemiller, K. K.; Han, E. B.; Holy, T. E.; Kim, J.",
@@ -19,6 +97,55 @@
 "single-cell-spatial"
 ],
 "score": 4,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.16.26370613",
+"title": "A hierarchical generative model of healthy cell states identifies candidate therapeutics in aortic dissection",
+"authors": "Cao, G.; Shi, R.; Fang, H.; Chen, Z.; Hu, Y.; Fu, W.; Lin, X.; Feng, J.; Wang, L.",
+"abstract": "Aortic dissection (AD) is a severe vascular disease involving complex changes in vascular and immune cell states, yet pharmacological strategies targeting the underlying pathology remain limited. Although single-cell transcriptomics enables cell-type-specific characterization of these changes, translating disease-associated signatures to prioritize drugs with the potential to reverse multicellular dysregulation remains challenging. Here we collected 423,126 human aortic cells from 26 individuals with AD and 23 controls, and defined 61 control-derived healthy-reference subtype states across 11 major cell types using a hierarchical mixture-of-experts variational autoencoder. Twelve states showed significantly higher reconstruction errors in AD, with notable deviations observed in specific fibroblast, endothelial and smooth muscle cell populations. These disease-associated abnormalities were accompanied by convergent transcriptional alterations involving extracellular-matrix remodeling and immune responses, informing the prioritization of potential candidate compounds. Top-ranked candidates were subsequently evaluated in a {beta}-aminopropionitrile-induced mouse model of AD. Treatment with GSK-429286A, PD-0325901 and tanespimycin were found to attenuate aortic dilatation, with the latter two also improving survival and reducing elastin degradation. Together, these findings establish a healthy-reference framework linking disease-associated cellular deviations to multicellular drug prioritization and identify potential therapeutic candidates for AD with supporting preclinical evidence.",
+"date": "2026-12-17",
+"version": 1,
+"source": "medRxiv",
+"category": "cardiovascular medicine",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370613v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 4,
+"hits": [
+"generative model*",
+"variational autoencoder*"
+]
+},
+{
+"doi": "10.64898/2026.12.16.774720",
+"title": "PertVC: biologically informed prediction of single-cell transcriptional responses to genetic perturbations",
+"authors": "Liu, G.; Wang, T.; He, H.; Zhou, Q.; Qi, X.; Guo, S.; Chang, S.; Yan, J.; Hu, J.; Wang, H.; Liu, J.; Lin, Y.; Li, S.; Jiang, J.; Feng, G.; Liu, J.; Wang, Y.; Yang, G.; Li, X.",
+"abstract": "Accurate in silico prediction of cellular transcriptional responses to genetic perturbations is critical for deciphering gene regulation and advancing therapeutic discovery. However, a fundamental challenge in virtual cell modeling is the limited generalization across unseen perturbations and cellular contexts, particularly in accurately predicting perturbation-induced differentially expressed genes (DEGs). Here, we introduce PertVC, a biologically informed framework that integrates multi-source prior-guided perturbation encoding and DEG-aware learning to improve the accuracy and generalizability of perturbation response prediction. We further systematically select discriminative evaluation metrics and investigate the factors underlying model generalization, highlighting the importance of perturbation coverage. Across multiple public benchmarks, PertVC achieves state-of-the-art performance in single-gene and combinatorial perturbation prediction, outperforming existing deep learning methods and linear baselines in overall evaluations. Furthermore, PertVC captures biologically coherent transcriptional responses to perturbations of functionally related genes. Together, PertVC provides a biologically grounded framework for accurate perturbation prediction, multidimensional evaluation, and generalization analysis.",
+"date": "2026-12-17",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774720v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 3,
 "hits": [
 "single cell"
 ]
@@ -84,6 +211,31 @@
 "source": "bioRxiv",
 "category": "cancer biology",
 "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774210v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"single cell",
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.64898/2026.12.15.774357",
+"title": "Ultrastructure of blood vessels in the human dorsal root ganglion",
+"authors": "Haberberger, R. V.; Leigh, C.; Humenick, A.; Barry, C.; Shiers, S.; Sankaranarayanan, I.; Mazhar, K.; Wangzhou, A.; Price, T. J.; Matusica, D.",
+"abstract": "Background and Aims: Dorsal root ganglia (DRG) contain the cell bodies of primary sensory neurons including nociceptors, which have a high metabolic demand met by a dense vascular network. In contrast to the vasculature of brain and spinal cord, DRG vessels lie outside the blood-brain barrier, and in rats and dogs show high permeability and contain fenestrations. Although human DRG are highly vascularized, their vascular ultrastructure has not been investigated so far. Methods: We used data from single nucleus RNA sequencing, spatial transcriptomics in combination with multiple-labelling immunohistochemistry and transmission electron microscopy to define the structural and ultrastructural characteristics of the human DRG vasculature. Results: Human DRG showed abundant vascular profiles. Multiple-labelling immunohistochemistry demonstrated the colocalization of the tight junction marker protein, claudin-5 (CLDN5) and the marker of diaphragms associated with fenestration and caveolae, plasmalemma vesicle associated protein (PLVAP), in most vessels of neuron-rich areas. Nerve-fibre rich areas had a significantly lower proportion of CLDN5/PLVAP positive vessels. Endothelium was positive for caveolin-1 and CD34 but showed reduced or absent occludin immunoreactivity. Transmission electron microscopy identified tight junctions, small vesicles and caveolae, whereas fenestrations could not be observed. Single cell nucleus sequencing data identified eight populations of vascular endothelial cells and confirmed the co-expression of CLDN5 and PLVAP and reduced or absent OCLN expression in vascular subpopulations. Interpretation: Human DRG blood vessels possess tight junctions and caveolae whereas fenestrations appear to be rare or absent. The expression of PLVAP may reflect presence of caveolae in the vascular endothelium.",
+"date": "2026-12-17",
+"version": 1,
+"source": "bioRxiv",
+"category": "neuroscience",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774357v1",
 "topics": [
 "Single-cell & spatial"
 ],

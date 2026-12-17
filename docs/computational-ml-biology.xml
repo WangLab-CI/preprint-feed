@@ -2,8 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Computational &amp; ML biology</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/computational-ml-biology.xml</id>
-<updated>2026-12-17T18:04:08Z</updated>
+<updated>2026-12-17T23:43:17Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/computational-ml-biology.xml"/>
+<entry>
+<title>Single-Cell Atlas Integration through Batch-Invariant Representation Learning</title>
+<id>https://doi.org/10.64898/2026.12.17.773713</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.17.773713v1"/>
+<updated>2026-12-17T00:00:00Z</updated>
+<published>2026-12-17T00:00:00Z</published>
+<author><name>Liu, G.-T; Hsiao, Y.-H; Liu, J. T.-Y</name></author>
+<category term="Single-cell &amp; spatial"/>
+<category term="Computational &amp; ML biology"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Single-cell &amp;amp; spatial · Computational &amp;amp; ML biology&lt;/b&gt; — bioRxiv · bioinformatics&lt;/p&gt;&lt;p&gt;Liu, G.-T; Hsiao, Y.-H; Liu, J. T.-Y&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: scRNA-seq, single cell, transformer*&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Advances in single-cell RNA sequencing (scRNA-seq) technology have made it possible to characterize cellular heterogeneity across human tissues, facilitating the construction of large-scale cell atlases such as the Human Cell Atlas. Building such atlases requires curating and integrating single-cell RNA-sequencing datasets from different laboratories and sequencing platforms. These technical differences may introduce batch-associated variation that could obscure biologically meaningful signals. However, existing computational methods remain limited in their ability to balance biological conservation and batch correction during cell atlas integration. We developed scAIR, a multi-objective Transformer-based integration framework. scAIR supports two encoder architectures: a lightweight simple Transformer and a pretrained scGPT encoder. scAIR outperformed the compared supervised methods in overall integration score on three benchmark datasets. Furthermore, scAIR enables large-scale cell atlas integration, constructing a unified representation of 584,944 cells across 166 batches from the Human Lung Cell Atlas core dataset.&lt;/p&gt;</summary>
+</entry>
+<entry>
+<title>A hierarchical generative model of healthy cell states identifies candidate therapeutics in aortic dissection</title>
+<id>https://doi.org/10.64898/2026.12.16.26370613</id>
+<link href="https://www.medrxiv.org/content/10.64898/2026.12.16.26370613v1"/>
+<updated>2026-12-17T00:00:00Z</updated>
+<published>2026-12-17T00:00:00Z</published>
+<author><name>Cao, G; Shi, R; Fang, H; Chen, Z et al.</name></author>
+<category term="Computational &amp; ML biology"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Computational &amp;amp; ML biology&lt;/b&gt; — medRxiv · cardiovascular medicine&lt;/p&gt;&lt;p&gt;Cao, G; Shi, R; Fang, H; Chen, Z et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: generative model*, variational autoencoder*&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Aortic dissection (AD) is a severe vascular disease involving complex changes in vascular and immune cell states, yet pharmacological strategies targeting the underlying pathology remain limited. Although single-cell transcriptomics enables cell-type-specific characterization of these changes, translating disease-associated signatures to prioritize drugs with the potential to reverse multicellular dysregulation remains challenging. Here we collected 423,126 human aortic cells from 26 individuals with AD and 23 controls, and defined 61 control-derived healthy-reference subtype states across 11 major cell types using a hierarchical mixture-of-experts variational autoencoder. Twelve states showed significantly higher reconstruction errors in AD, with notable deviations observed in specific fibroblast, endothelial and smooth muscle cell populations. These disease-associated abnormalities were accompanied by convergent transcriptional alterations involving extracellular-matrix remodeling and immune responses, informing the prioritization of potential candidate compounds. Top-ranked candidates were subsequently evaluated in a {beta}-aminopropionitrile-induced mouse model of AD. Treatment with GSK-429286A, PD-0325901 and tanespimycin were found to attenuate aortic dilatation, with the latter two also improving survival and reducing elastin degradation. Together, these findings establish a healthy-reference framework linking disease-associated cellular deviations to multicellular drug prioritization and identify potential therapeutic candidates for AD with supporting preclinical evidence.&lt;/p&gt;</summary>
+</entry>
 <entry>
 <title>Predicting Triple-Negative Breast Cancer from Somatic Mutation Profiles: A Machine Learning Analysis of 652 Tumors from The Cancer Genome Atlas</title>
 <id>https://doi.org/10.21203/rs.3.rs-12105300/v1</id>

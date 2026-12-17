@@ -2,8 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Epigenetics &amp; chromatin</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/epigenetics-chromatin.xml</id>
-<updated>2026-12-17T18:04:08Z</updated>
+<updated>2026-12-17T23:43:17Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/epigenetics-chromatin.xml"/>
+<entry>
+<title>A Bromodomain and Extra-Terminal motif protein-dependent epigenetic-mitochondrial axis mediates cadmium cytotoxicity</title>
+<id>https://doi.org/10.64898/2026.12.16.774550</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.16.774550v1"/>
+<updated>2026-12-17T00:00:00Z</updated>
+<published>2026-12-17T00:00:00Z</published>
+<author><name>Kumar, S; Guo, A. H; El-Senduny, F; Gannamedi, D. P et al.</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin&lt;/b&gt; — bioRxiv · molecular biology&lt;/p&gt;&lt;p&gt;Kumar, S; Guo, A. H; El-Senduny, F; Gannamedi, D. P et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: chromatin, epigenetic*&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Cadmium (Cd) is a widespread pollutant that accumulates in the renal cortex and drives proximal tubular injury and chronic kidney disease, and lacks specific therapy. In a chemical screen for compounds conferring Cd resistance in proximal tubule cells, we identified bromodomain and extra-terminal (BET) protein inhibitors. Distinct BET inhibitors, including the clinical-stage agent mivebresib, and BRD4 knockdown all rescue Cd-induced death in mouse and human cells. Transcriptomic, metabolomic, and chromatin profiling reveal that Cd suppresses mitochondrial complex II (CII) subunit expression, impairs succinate dehydrogenase activity, inverts the succinate/fumarate ratio, and suppresses mitochondrial respiration. Mechanistically, Cd extensively remodels H3K27ac and BRD4 occupancy, whereas BET inhibition reverses most of these chromatin, transcriptional, and metabolite changes. In mice, Cd induces tubular injury, oxidative stress, and apoptosis, effects all attenuated by BET inhibitor co-administration. A common environmental toxicant thus impairs complex II through a BET-dependent mechanism that is pharmacologically reversible.&lt;/p&gt;</summary>
+</entry>
 <entry>
 <title>A CSF myeloid population mirrors CD204high brain microglia-like cells and orchestrates neuroimmune dysregulation in treated HIV</title>
 <id>https://doi.org/10.64898/2026.12.15.774078</id>
