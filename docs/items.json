@@ -1,5 +1,55 @@
 [
 {
+"doi": "10.64898/2026.12.09.772631",
+"title": "Population coding of sound at single-cell resolution in the living cochlea",
+"authors": "Presker, M. A.; Lin, S.; Molina, G.; Ohlemiller, K. K.; Han, E. B.; Holy, T. E.; Kim, J.",
+"abstract": "Sensory systems rely on population coding to accurately represent complex external stimuli. A fundamental challenge for the auditory system is to preserve fine frequency discrimination across an extraordinary range of sound levels. This challenge begins in the cochlea, where a single acoustic stimulus engages multiple inner hair cells (IHCs), the primary sensory receptors of the auditory system, which have overlapping frequency selectivity and level-dependent responses. Yet how these responses are organized into a population code remains largely unknown because of the technical challenges of accessing the cochlea while preserving hearing function. Here, using two-photon calcium imaging in the intact, functional cochlea, we resolved sound-evoked population activity at single-cell resolution in vivo. Individual IHCs exhibited sharp, uniform frequency tuning comparable to auditory nerve population responses. Spatial mapping of these responses revealed cellular-scale tonotopy, with increasing sound level progressively recruiting a broader population of IHCs. Across IHCs, these responses exhibited a shared low-dimensional structure whose dominant variation followed cochlear tonotopy. Notably, with increasing sound level, responses preferentially plateaued near the characteristic frequency (frequency of greatest sensitivity) but often continued to increase at lower frequencies. This differential response growth produced systematic downward shifts in best frequency (frequency of maximal response) with increasing sound level, closely matching predictions from cochlear traveling-wave models. Despite these shifts, collective IHC activity patterns preserved frequency information across sound levels for stimuli, with decoding accuracy improving as more cells were included. By revealing how individual sensory receptor responses are organized into a population code in vivo, our work bridges a critical gap between cochlear mechanics and auditory neural coding.",
+"date": "2026-12-17",
+"version": 1,
+"source": "bioRxiv",
+"category": "neuroscience",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772631v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.15.26370567",
+"title": "Decidual limnal cells are a ubiquitous un(der)recognized, endometrial epithelial-derived cell with a role in placental separation at delivery",
+"authors": "Chou, T.; Rogers, L. M.; Thakur, S.; Bakas, S.; Shaw, P. L.; Shanes, E. D.; Cooper, L.; Aronoff, D. M.; Goldstein, J. A.",
+"abstract": "Introduction The placenta supports fetal development and receives 20% of cardiac output at term. After delivery of the fetus, the placenta rapidly separates, and appropriate timing of separation is critical. Early separation - abruption - threatens the fetus and pregnant patient. Late separation - retained placenta - is associated with infection and hemorrhage. We identify a modified endometrial epithelial cell present in placental membranes that we newly term \"limnal cells\". We propose the placental zone of separation as a plexus of limned glands and blood vessels in the decidua. Finally, we provide evidence for an association of limned delivered membranes with adverse delivery and postpartum outcomes. Methods Procedures were approved under IRB STU00225072. Visium-HD spatial transcriptomics (ST) data of eight placental membrane cases co-registered with high resolution hematoxylin-and-eosin-stained scans were processed with Seurat. Limnal cells were identified in a single-cell (SC) dataset of 3rd trimester placental membranes (GEO: GSE282837) and integrated with an SC dataset of 1st trimester placental disc (E-MTAB-6701). DESEQ2 and Enrichr were used for differential gene expression and pathway analysis. Immunohistochemistry (IHC) was performed for pan-keratin, SLC34A2, and PAX-8 on placental membrane and gravid hysterectomy specimens with membranes in situ. Placental membrane whole-slide images from 2,344 placentas underwent machine learning (ML) patch classification to identify areas with and without limnal cells. Proportion limned was calculated from total limned and unlimned patches. Association with adverse delivery outcomes was tested using ordinary least squares linear regression or logistic regression. Results ST analysis identified a cell cluster expressing endometrial epithelial cell markers that mapped to morphologically distinct, attenuated cells along the basal aspect of the placental membranes, which we term limnal cells. Integrated SC analysis found that limnal cells show a distinct transcriptome with enriched cell shape and adhesion pathways relative to 1st trimester endometrial epithelium. On IHC, these cells express SLC34A2, cytokeratin 8/18, and PAX8. In the gravid uterus with membranes in situ, IHC identifies a plexus of SLC34A2+ limned glands and CD34+ blood vessels, which may define the placental separation zone. ML patch classification revealed the presence of limned decidua in all examined placental membrane slides. Decreases in proportion limned was associated with abnormally adherent placenta, estimated blood loss, hemoglobin decrement, and abruption. Conclusion We describe decidual limnal cells as a population of endometrial epithelium with distinct transcription, localization, morphology, and function. Based on the presence of a limned glandular and vascular plexus in the decidua of the gravid uterus, we propose their role as deliberate break points in the placental separation zone, akin to tearable perforations in a notebook. Lower proportions of limned decidua correlate with postpartum hemorrhage, hemoglobin drop, and abnormally adherent placenta.",
+"date": "2026-12-17",
+"version": 1,
+"source": "medRxiv",
+"category": "pathology",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370567v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 3,
+"hits": [
+"Visium",
+"single cell",
+"spatial transcriptomic*"
+]
+},
+{
 "doi": "10.64898/2026.12.15.774078",
 "title": "A CSF myeloid population mirrors CD204high brain microglia-like cells and orchestrates neuroimmune dysregulation in treated HIV",
 "authors": "Filippidis, P.; Lu, C.; Pang, A.; Orlinick, B.; Bichmann, L.; Mehta, S.; Das, B.; Zigackova, D.; Singareddy, N.; Machiavello Roman, F.; Palmatier, M.; Xu, X.; Cyktor, J. C.; Spudich, S.; Kleinstein, S. H.; Rubin, L. H.; Corley, M. J.; Farhadian, S.",
@@ -46,6 +96,31 @@
 "score": 2,
 "hits": [
 "single cell",
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.64898/2026.12.15.26370564",
+"title": "Integrated Multi-omics reveal a Pericyte-centered Molecular Signature in Diabetic Microangiopathy",
+"authors": "Boas, L.; Theofilatos, K.; Pruktanakul, T.; Romeo, S. G.; Pooni, A.; Alhaque, S.; Secco, I.; Khawaja, S.; Oexner, R. R.; Lynham, S.; Zeng, L.; Lee, C. N.; Jackson, T. L.; Modarai, B.; Margariti, A.; Giacca, M.; Shah, A. M.; Zampetaki, A.",
+"abstract": "Microvascular impairment is a major complication of diabetes mellitus. We recently demonstrated that human blood vessel organoids (BVOs) can capture key aspects of the microvasculature, respond rapidly to metabolic rewiring and following treatment with diabetic media display the hallmark characteristics of diabetic microvascular dysfunction. In this study, we establish a framework for the integration of multi-omics datasets, scRNA-seq, Spatial Transcriptomics (ST) and proteomics and provide an atlas of key mediators of diabetic microangiopathy. Here, for the first time, using BVOs as a human model of the microvasculature, we define the specialized profile of functional and proliferative pericytes (PCs) based on their transcriptomic programmes and spatial cellular context. This functional PC profile was also confirmed in adult human tissue datasets. The association of the key functional pericyte marker (FAM162B) with microvascular dysfunction was further validated in All of US (AoU) cohort by correlating carriers of loss-of-function variants of this gene with elevated risks of microvascular dysfunction-related disorders and decreased levels of eGFR. Finally, the ST signature we have identified was interrogated in the large clinical cohorts of UK Biobank and AoU. We determine its association with diabetic retinopathy and nephropathy to define critical effectors of diabetic microangiopathy and their link to cardiovascular risk.",
+"date": "2026-12-17",
+"version": 1,
+"source": "medRxiv",
+"category": "cardiovascular medicine",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370564v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"scRNA-seq",
 "spatial transcriptomic*"
 ]
 },
@@ -1267,7 +1342,7 @@
 {
 "doi": "10.21203/rs.3.rs-9149297/v1",
 "title": "Varicella-zoster virus VLT-ORF63 and ORF63 proteins regulate host chromatin through distinct mechanisms",
-"authors": "Ouwendijk W, Wiech A, Braspenning S, Guerra-Assuncao A, Mehraban T, Zaaraoui-Boutahar F, Sadaoka T, Demmers J, Verjans G.",
+"authors": "Wiech A, Braspenning S, Guerra-Assuncao A, Mehraban T, Zaaraoui-Boutahar F, Sadaoka T, Demmers J, Verjans G, Ouwendijk W.",
 "abstract": " Abstract    Varicella-zoster virus (VZV) establishes lifelong latency in sensory ganglia, but the molecular basis of latency and reactivation remains poorly understood. During latency, VZV transcription is restricted to the VZV latency-associated transcript (VLT) and VLT-ORF63 RNA, which encode the VLT protein (pVLT) and the fusion protein pVLT-ORF63. Here, we investigated the functions of pVLT, pVLT-ORF63 and pORF63. Biotin-proximity labelling revealed that pVLT‑ORF63 and pORF63 associated with chromatin-regulatory proteins, especially the SIN3A/HDAC co‑repressor complex, whereas pVLT showed few high‑confidence interactors. Consistent with these interactions, expression of pVLT-ORF63 and pORF63 led to a globally reduced H3K27 acetylation. However, only pORF63 increased SIN3A-dependent histone deacetylase activity, redistributed SIN3A and increased H3K4me3 at selected promoters, revealing functional divergence between the two VZV proteins. Together, these findings establish pVLT-ORF63 and pORF63 as chromatin modulators, with pORF63 likely regulating transcription during lytic infection and pVLT-ORF63 potentially shaping chromatin states associated with latency and reactivation. ",
 "date": "2026-12-15",
 "version": 1,
@@ -1680,30 +1755,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-11673810/v1",
-"title": "Tissue compartment selection alters longitudinal spatial proteomic contrasts in paired ductal carcinoma in situ and ipsilateral recurrence",
-"authors": "Mi¹ Q, Yang¹ J, Liu¹ J, Deng¹ Z, Ma Z.",
-"abstract": " Abstract    Background  Spatial proteomic comparisons of ductal carcinoma in situ (DCIS) and subsequent invasive lesions may depend on the histological regions sampled. We evaluated the sensitivity of longitudinal contrasts between non-invasive and invasive ipsilateral recurrences to recurrence-tissue compartment selection. Methods  We reanalysed public 53-protein GeoMx data from 35 paired primary DCIS and ipsilateral recurrence cases (20 in situ, 15 invasive). Baseline and recurrence-minus-index profiles were compared, followed by post-hoc fixed-patient ROI substitutions in nine invasive-recurrence patients with pure invasive regions and four with both DCIS and invasive regions. We performed multivariate dispersion diagnostics and paired, group-stratified patient bootstrapping. Results  Baseline and longitudinal profiles yielded recurrence-group R² values of 0.0283 and 0.1184 (ΔR²=0.0901); 13 longitudinal markers met false-discovery-rate correction. In the fixed 20 DR/nine IR set, pure-invasive ROI restriction reduced ΔR² from 0.0889 to 0.0676 (bootstrap attenuation 0.0213; 95% percentile interval, 0.0000–0.0484). In the fixed 20 DR/four IR set, substituting recurrence DCIS epithelium reduced ΔR² from 0.0669 to 0.0270 (attenuation 0.0400; interval, − 0.0360 to 0.1003). The original comparison showed no detected multivariate dispersion difference (PERMDISP P = 0.5603). Conclusions  Longitudinal contrasts changed when recurrence-ROI definitions changed within fixed patient sets, although the four-IR comparison was imprecise. Compartment-aware interpretation is needed before inferring tissue-independent invasive biology. ",
-"date": "2026-12-15",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11673810/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 4,
-"hits": [
-"spatial proteomic*"
-]
-},
-{
 "doi": "10.20944/preprints202612.1617.v1",
 "title": "The Genome’s Operations as Gated Decisions",
 "authors": "Rahman T.",
@@ -1752,6 +1803,30 @@
 "MERFISH",
 "Xenium",
 "single cell"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11673810/v1",
+"title": "Tissue compartment selection alters longitudinal spatial proteomic contrasts in paired ductal carcinoma in situ and ipsilateral recurrence",
+"authors": "Mi¹ Q, Yang¹ J, Liu¹ J, Deng¹ Z, Ma Z.",
+"abstract": " Abstract    Background  Spatial proteomic comparisons of ductal carcinoma in situ (DCIS) and subsequent invasive lesions may depend on the histological regions sampled. We evaluated the sensitivity of longitudinal contrasts between non-invasive and invasive ipsilateral recurrences to recurrence-tissue compartment selection. Methods  We reanalysed public 53-protein GeoMx data from 35 paired primary DCIS and ipsilateral recurrence cases (20 in situ, 15 invasive). Baseline and recurrence-minus-index profiles were compared, followed by post-hoc fixed-patient ROI substitutions in nine invasive-recurrence patients with pure invasive regions and four with both DCIS and invasive regions. We performed multivariate dispersion diagnostics and paired, group-stratified patient bootstrapping. Results  Baseline and longitudinal profiles yielded recurrence-group R² values of 0.0283 and 0.1184 (ΔR²=0.0901); 13 longitudinal markers met false-discovery-rate correction. In the fixed 20 DR/nine IR set, pure-invasive ROI restriction reduced ΔR² from 0.0889 to 0.0676 (bootstrap attenuation 0.0213; 95% percentile interval, 0.0000–0.0484). In the fixed 20 DR/four IR set, substituting recurrence DCIS epithelium reduced ΔR² from 0.0669 to 0.0270 (attenuation 0.0400; interval, − 0.0360 to 0.1003). The original comparison showed no detected multivariate dispersion difference (PERMDISP P = 0.5603). Conclusions  Longitudinal contrasts changed when recurrence-ROI definitions changed within fixed patient sets, although the four-IR comparison was imprecise. Compartment-aware interpretation is needed before inferring tissue-independent invasive biology. ",
+"date": "2026-12-15",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11673810/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"spatial proteomic*"
 ]
 },
 {
@@ -2124,30 +2199,6 @@
 ]
 },
 {
-"doi": "10.20944/preprints202612.1576.v1",
-"title": "Genetic Factors in the Development of Coordination Abilities in Children and Adolescents: A Systematic Review",
-"authors": "Lyakh VI, Aksenov MO.",
-"abstract": " Background:   /Objectives: Coordination abilities, the capacity to control movements precisely and to adapt them to changing conditions, determine how quickly children master sports techniques. This review assessed the contribution of genetic, epigenetic and biomarker factors to these abilities at ages 3–18 years.  Methods:  The protocol was registered in OSF Registries (https://osf.io/dp8sh). Pub-Med/MEDLINE, OpenAlex, five Web of Science indexes, Google Scholar, eLIBRARY.RU and the Rus-sian State Library catalog were searched up to 28 November 2026, supplemented by citation search-ing. Eligible studies assessed coordination with performance-based tests in healthy participants. Risk of bias was assessed with three design-specific tools, evidence was synthesized without me-ta-analysis, and certainty was rated with GRADE.  Results:  Seventy-one studies (93 reports, 1937–2026) were included: 36 twin or family, 29 molecular genetic, 3 epigenetic and 3 biomarker studies. Heritability was 0.40–0.83 for choice reaction time and, in the two largest twin studies, 0.38–0.60 for balance (“moderate certainty”), and 0.32–0.65 for agility and 0.42–0.72 for the speed and precision of hand movements (“low certainty”). Sibling resemblance was greatest in sister pairs, same-sex parent–child resemblance emerged at 15–18 years, and gross motor coordination depended largely on the shared family environment. Significant associations, each reported by a single study, were found for ACE, ACTN3, ADRB1, BDNF, COMT, CYP1A2, DAT1, IGF1, MTHFR and PPARD, whereas two ge-nome-wide association studies found no genome-wide significant variants.  Conclusions:  Children’s coordination abilities are partly heritable, and familial resemblance in them depends on sex and age. Genetic testing may be considered as an additional method within a comprehensive assessment for sport selection and orientation.",
-"date": "2026-12-15",
-"version": 1,
-"source": "Preprints.org",
-"category": "",
-"url": "https://doi.org/10.20944/preprints202612.1576.v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 2,
-"hits": [
-"epigenetic*"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-11606675/v1",
 "title": "SQLE-associated cholesterol metabolism in relation to prognosis and macrophage immune states in breast cancer",
 "authors": "Wang¹ M, Chang² Q, Li² Q, Zhao X.",
@@ -2170,6 +2221,30 @@
 "hits": [
 "single cell",
 "spatial transcriptomic*"
+]
+},
+{
+"doi": "10.20944/preprints202612.1576.v1",
+"title": "Genetic Factors in the Development of Coordination Abilities in Children and Adolescents: A Systematic Review",
+"authors": "Lyakh VI, Aksenov MO.",
+"abstract": " Background:   /Objectives: Coordination abilities, the capacity to control movements precisely and to adapt them to changing conditions, determine how quickly children master sports techniques. This review assessed the contribution of genetic, epigenetic and biomarker factors to these abilities at ages 3–18 years.  Methods:  The protocol was registered in OSF Registries (https://osf.io/dp8sh). Pub-Med/MEDLINE, OpenAlex, five Web of Science indexes, Google Scholar, eLIBRARY.RU and the Rus-sian State Library catalog were searched up to 28 November 2026, supplemented by citation search-ing. Eligible studies assessed coordination with performance-based tests in healthy participants. Risk of bias was assessed with three design-specific tools, evidence was synthesized without me-ta-analysis, and certainty was rated with GRADE.  Results:  Seventy-one studies (93 reports, 1937–2026) were included: 36 twin or family, 29 molecular genetic, 3 epigenetic and 3 biomarker studies. Heritability was 0.40–0.83 for choice reaction time and, in the two largest twin studies, 0.38–0.60 for balance (“moderate certainty”), and 0.32–0.65 for agility and 0.42–0.72 for the speed and precision of hand movements (“low certainty”). Sibling resemblance was greatest in sister pairs, same-sex parent–child resemblance emerged at 15–18 years, and gross motor coordination depended largely on the shared family environment. Significant associations, each reported by a single study, were found for ACE, ACTN3, ADRB1, BDNF, COMT, CYP1A2, DAT1, IGF1, MTHFR and PPARD, whereas two ge-nome-wide association studies found no genome-wide significant variants.  Conclusions:  Children’s coordination abilities are partly heritable, and familial resemblance in them depends on sex and age. Genetic testing may be considered as an additional method within a comprehensive assessment for sport selection and orientation.",
+"date": "2026-12-15",
+"version": 1,
+"source": "Preprints.org",
+"category": "",
+"url": "https://doi.org/10.20944/preprints202612.1576.v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 2,
+"hits": [
+"epigenetic*"
 ]
 },
 {
@@ -2633,30 +2708,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-11851042/v1",
-"title": "MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability",
-"authors": "Shekhar H, Deep A, Minocha S, Kumar S.",
-"abstract": " Abstract    Background  Spatial transcriptomics is now routine, but paired spatial metabolomics remains scarce. Existing integration tools need metabolites measured in the tissue of interest, and transcriptome-only methods estimate pathway flux rather than the ion signal that mass-spectrometry imaging (MSI) records. Results  MetaboCast is a Python package, with an R/Seurat interface, that learns from paired MSI and spatial transcriptomics and predicts metabolite ion maps for sections profiled by transcriptomics alone. For every ion it reports an uncertainty width and a reliability tier stating whether its accuracy has been shown within sections or on unseen tissue. In seven paired tumour sections it outperformed factorisation and pathway-feature baselines (median Spearman 0.34 versus at most 0.27), whereas flux-inference tools did not track measured ions. Its 90% uncertainty intervals covered 88% of spots on average when whole patients were held out. Transfer to unseen tumour sections was weak (median 0.045) but improved with histology features; in anatomically stereotyped brain sections it reached 0.10–0.32. Of the 2,086 ion channels in the shipped model, 310 are transfer-supported. Conclusions  MetaboCast turns transcriptome-only datasets into testable metabolite hypotheses ranked by per-ion reliability. ",
-"date": "2026-12-14",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11851042/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 5,
-"hits": [
-"spatial transcriptomic*"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-11931715/v1",
 "title": "Maternal and Paternal Adverse Childhood Experiences on Adolescent Epigenetic Age Acceleration",
 "authors": "Zhen-Duan J, Lussier AA, Wilson AE, Chavez AD, Merrill SM, Valentino K.",
@@ -2678,6 +2729,30 @@
 "score": 5,
 "hits": [
 "epigenetic*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11851042/v1",
+"title": "MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability",
+"authors": "Shekhar H, Deep A, Minocha S, Kumar S.",
+"abstract": " Abstract    Background  Spatial transcriptomics is now routine, but paired spatial metabolomics remains scarce. Existing integration tools need metabolites measured in the tissue of interest, and transcriptome-only methods estimate pathway flux rather than the ion signal that mass-spectrometry imaging (MSI) records. Results  MetaboCast is a Python package, with an R/Seurat interface, that learns from paired MSI and spatial transcriptomics and predicts metabolite ion maps for sections profiled by transcriptomics alone. For every ion it reports an uncertainty width and a reliability tier stating whether its accuracy has been shown within sections or on unseen tissue. In seven paired tumour sections it outperformed factorisation and pathway-feature baselines (median Spearman 0.34 versus at most 0.27), whereas flux-inference tools did not track measured ions. Its 90% uncertainty intervals covered 88% of spots on average when whole patients were held out. Transfer to unseen tumour sections was weak (median 0.045) but improved with histology features; in anatomically stereotyped brain sections it reached 0.10–0.32. Of the 2,086 ion channels in the shipped model, 310 are transfer-supported. Conclusions  MetaboCast turns transcriptome-only datasets into testable metabolite hypotheses ranked by per-ion reliability. ",
+"date": "2026-12-14",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11851042/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 5,
+"hits": [
+"spatial transcriptomic*"
 ]
 },
 {
@@ -4803,30 +4878,6 @@
 "epigenom*",
 "scATAC-seq",
 "single cell"
-]
-},
-{
-"doi": "10.64898/2026.12.08.26370006",
-"title": "Epigenomic restriction of the drug target FGFR4 in human heart muscle",
-"authors": "Dang, Q. M.; Nguyen, N. T.; Nguyen, H. N. T.; Tran, K. T.; Tran, T. H. T.; Nguyen, T. D.; Plasencia, R. M. A.; Thanh, T. N.; Nguyen, H. X.; Park, K. S.; Trevisan, M.; Nguyen, T. T.",
-"abstract": "Cardiac hypertrophy is a major complication of chronic kidney disease (CKD). Fibroblast growth factor 23 (FGF23) induces hypertrophy through fibroblast growth factor receptor 4 (FGFR4) in rodent models of CKD, motivating therapeutic targeting of this pathway. Whether FGFR4 is available to mediate this response in adult human cardiomyocytes remains unresolved. Here we show, by integrating transcriptomic and epigenomic profiles at bulk and single-cell resolution with cell-type-resolved proteomics, that FGFR4 expression is restricted in ventricular cardiomyocytes across human and mouse hearts, with no detectable FGFR4 protein in adult human cardiomyocytes. A conserved myogenic enhancer of FGFR4 remains methylated from pluripotency through cardiac development but becomes demethylated and accessible during skeletal myogenesis, a process to which FGFR4 contributes. In a prospective CKD patient cohort recruited without clinically recognised hypertrophy, circulating FGF23 concentrations show little association with ventricular mass, whereas parathyroid hormone concentrations are associated with greater ventricular wall thickness. Cardiomyocyte expression of its receptor, PTH1R, is higher in failing hearts, particularly with concomitant renal impairment and hypertrophy, whereas FGFR4 expression remains restricted. These findings question the generalisability of direct FGF23-FGFR4 signalling in human cardiomyocytes and highlight the value of human tissue atlases in evaluating the cellular and regulatory basis of therapeutic targets.",
-"date": "2026-12-10",
-"version": 1,
-"source": "medRxiv",
-"category": "cardiovascular medicine",
-"url": "https://www.medrxiv.org/content/10.64898/2026.12.08.26370006v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 4,
-"hits": [
-"epigenom*"
 ]
 },
 {
