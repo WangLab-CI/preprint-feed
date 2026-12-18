@@ -256,30 +256,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-12037945/v1",
-"title": "Spatial Transcriptomic Profiling Identifies Metabolic, Oxidative, and Neuroimmune Signatures of Tufted Astrocytes in Progressive Supranuclear Palsy",
-"authors": "Estrella LD, Li H, Vitale EG, Altig K, Oakley DH, Hyman BT, Das S, Bennett RE.",
-"abstract": " Abstract    Progressive supranuclear palsy (PSP) is a primary four-repeat tauopathy characterized by the accumulation of pathological tau in neurons and glia. Tufted astrocytes, the major neuropathological hallmark of PSP, are characterized by deposits of hyperphosphorylated tau protein and exhibit histological features distinct from those of reactive astrocytes. The molecular phenotype of tufted astrocytes, as well as their interaction with the cellular niche around them, remain poorly understood. Here, we used subcellular spatial transcriptomics combined with co-registered tau immunofluorescence to define the genetic, molecular, and spatial profile of tau-positive tufted astrocytes in postmortem PSP brains, and compared them to tau-negative astrocytes within the same tissues. Spatial transcriptomic analysis revealed that tau-positive astrocytes have unique gene expression signatures, with increased oxidative stress responses, altered metabolic pathways, and elevated neuroimmune signaling compared to tau-negative astrocytes. Niche analyses revealed increased microglial density and enrichment of an interferon-responsive microglial signature around tau-positive astrocytes. Histological validation demonstrated increased 4-hydroxynonenal immunoreactivity and evidence of mitochondrial network remodeling in tufted astrocytes, consistent with elevated lipid peroxidation and oxidative damage. The findings presented here provide new insight into the cellular mechanisms associated with astrocytic tau pathology and suggest that tufted astrocytes may actively participate in shaping the local pathological environment in PSP. ",
-"date": "2026-12-17",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12037945/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 5,
-"hits": [
-"spatial transcriptomic*"
-]
-},
-{
 "doi": "10.20944/preprints202612.1907.v1",
 "title": "Awakening Ancient Cellular Toolkits: Stress-Induced Epigenetic Reactivation and In Situ Polarity Inversion in Anthrobots",
 "authors": "Liu L.",
@@ -302,6 +278,30 @@
 "hits": [
 "chromatin",
 "epigenetic*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12037945/v1",
+"title": "Spatial Transcriptomic Profiling Identifies Metabolic, Oxidative, and Neuroimmune Signatures of Tufted Astrocytes in Progressive Supranuclear Palsy",
+"authors": "Estrella LD, Li H, Vitale EG, Altig K, Oakley DH, Hyman BT, Das S, Bennett RE.",
+"abstract": " Abstract    Progressive supranuclear palsy (PSP) is a primary four-repeat tauopathy characterized by the accumulation of pathological tau in neurons and glia. Tufted astrocytes, the major neuropathological hallmark of PSP, are characterized by deposits of hyperphosphorylated tau protein and exhibit histological features distinct from those of reactive astrocytes. The molecular phenotype of tufted astrocytes, as well as their interaction with the cellular niche around them, remain poorly understood. Here, we used subcellular spatial transcriptomics combined with co-registered tau immunofluorescence to define the genetic, molecular, and spatial profile of tau-positive tufted astrocytes in postmortem PSP brains, and compared them to tau-negative astrocytes within the same tissues. Spatial transcriptomic analysis revealed that tau-positive astrocytes have unique gene expression signatures, with increased oxidative stress responses, altered metabolic pathways, and elevated neuroimmune signaling compared to tau-negative astrocytes. Niche analyses revealed increased microglial density and enrichment of an interferon-responsive microglial signature around tau-positive astrocytes. Histological validation demonstrated increased 4-hydroxynonenal immunoreactivity and evidence of mitochondrial network remodeling in tufted astrocytes, consistent with elevated lipid peroxidation and oxidative damage. The findings presented here provide new insight into the cellular mechanisms associated with astrocytic tau pathology and suggest that tufted astrocytes may actively participate in shaping the local pathological environment in PSP. ",
+"date": "2026-12-17",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12037945/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 5,
+"hits": [
+"spatial transcriptomic*"
 ]
 },
 {
@@ -1866,30 +1866,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-9149297/v1",
-"title": "Varicella-zoster virus VLT-ORF63 and ORF63 proteins regulate host chromatin through distinct mechanisms",
-"authors": "Wiech A, Braspenning S, Guerra-Assuncao A, Mehraban T, Zaaraoui-Boutahar F, Sadaoka T, Demmers J, Verjans G, Ouwendijk W.",
-"abstract": " Abstract    Varicella-zoster virus (VZV) establishes lifelong latency in sensory ganglia, but the molecular basis of latency and reactivation remains poorly understood. During latency, VZV transcription is restricted to the VZV latency-associated transcript (VLT) and VLT-ORF63 RNA, which encode the VLT protein (pVLT) and the fusion protein pVLT-ORF63. Here, we investigated the functions of pVLT, pVLT-ORF63 and pORF63. Biotin-proximity labelling revealed that pVLT‑ORF63 and pORF63 associated with chromatin-regulatory proteins, especially the SIN3A/HDAC co‑repressor complex, whereas pVLT showed few high‑confidence interactors. Consistent with these interactions, expression of pVLT-ORF63 and pORF63 led to a globally reduced H3K27 acetylation. However, only pORF63 increased SIN3A-dependent histone deacetylase activity, redistributed SIN3A and increased H3K4me3 at selected promoters, revealing functional divergence between the two VZV proteins. Together, these findings establish pVLT-ORF63 and pORF63 as chromatin modulators, with pORF63 likely regulating transcription during lytic infection and pVLT-ORF63 potentially shaping chromatin states associated with latency and reactivation. ",
-"date": "2026-12-15",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-9149297/v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 6,
-"hits": [
-"chromatin"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-11285469/v1",
 "title": "Spatial transcriptomic profiling suggests endothelial–perivascular–stromal remodeling in port-wine stain lesions",
 "authors": "Mao¹ H, Huang² Y, Ding F, Chen B.",
@@ -1912,6 +1888,30 @@
 "hits": [
 "Visium",
 "spatial transcriptomic*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-9149297/v1",
+"title": "Varicella-zoster virus VLT-ORF63 and ORF63 proteins regulate host chromatin through distinct mechanisms",
+"authors": "Wiech A, Braspenning S, Guerra-Assuncao A, Mehraban T, Zaaraoui-Boutahar F, Sadaoka T, Demmers J, Verjans G, Ouwendijk W.",
+"abstract": " Abstract    Varicella-zoster virus (VZV) establishes lifelong latency in sensory ganglia, but the molecular basis of latency and reactivation remains poorly understood. During latency, VZV transcription is restricted to the VZV latency-associated transcript (VLT) and VLT-ORF63 RNA, which encode the VLT protein (pVLT) and the fusion protein pVLT-ORF63. Here, we investigated the functions of pVLT, pVLT-ORF63 and pORF63. Biotin-proximity labelling revealed that pVLT‑ORF63 and pORF63 associated with chromatin-regulatory proteins, especially the SIN3A/HDAC co‑repressor complex, whereas pVLT showed few high‑confidence interactors. Consistent with these interactions, expression of pVLT-ORF63 and pORF63 led to a globally reduced H3K27 acetylation. However, only pORF63 increased SIN3A-dependent histone deacetylase activity, redistributed SIN3A and increased H3K4me3 at selected promoters, revealing functional divergence between the two VZV proteins. Together, these findings establish pVLT-ORF63 and pORF63 as chromatin modulators, with pORF63 likely regulating transcription during lytic infection and pVLT-ORF63 potentially shaping chromatin states associated with latency and reactivation. ",
+"date": "2026-12-15",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-9149297/v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 6,
+"hits": [
+"chromatin"
 ]
 },
 {
@@ -2109,6 +2109,30 @@
 ]
 },
 {
+"doi": "10.21203/rs.3.rs-12092916/v1",
+"title": "MacrophageFramework: a multidimensional single-cell computational framework for context-aware profiling of macrophage identity, lineage and functional state",
+"authors": "Palma A.",
+"abstract": " Abstract    Macrophage heterogeneity is often summarized using discrete cell labels, although lineage-associated features and functional programs can coexist within populations. We developed MacrophageFramework, a single-cell, ontology-driven framework that independently identifies macrophages and quantitatively profiles their biological programs. A 36-gene ontology spanning seven lineage-associated and functional-state programs quantifies program intensity, cellular coverage, molecular coherence, and gene-level composition. This multidimensional representation enables comparisons across computationally distinct populations without forcing them into mutually exclusive categories. Across human and mouse single-cell transcriptomic datasets, including cross-tissue atlases, MacrophageFramework captured tissue- and disease-associated variation and distinguished populations with similar categorical annotations but different quantitative profiles. Comparisons with existing annotation approaches showed that its multidimensional profiles complement conventional discrete labels. In idiopathic pulmonary fibrosis, the framework identified selective differences in lipid-associated, ECM-remodeling, and inflammatory programs rather than a uniform shift across functional states. MacrophageFramework provides an interpretable quantitative framework for comparing macrophage populations across tissues, diseases, and datasets. ",
+"date": "2026-12-15",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12092916/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 5,
+"hits": [
+"single cell"
+]
+},
+{
 "doi": "10.21203/rs.3.rs-12124768/v1",
 "title": "Multimodal Deep Learning for Breast Cancer: A Systematic Review of Histopathological Imaging and Genomic Data Integration",
 "authors": "Imran A.",
@@ -2155,30 +2179,6 @@
 "score": 5,
 "hits": [
 "scRNA-seq",
-"single cell"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-12092916/v1",
-"title": "MacrophageFramework: a multidimensional single-cell computational framework for context-aware profiling of macrophage identity, lineage and functional state",
-"authors": "Palma A.",
-"abstract": " Abstract    Macrophage heterogeneity is often summarized using discrete cell labels, although lineage-associated features and functional programs can coexist within populations. We developed MacrophageFramework, a single-cell, ontology-driven framework that independently identifies macrophages and quantitatively profiles their biological programs. A 36-gene ontology spanning seven lineage-associated and functional-state programs quantifies program intensity, cellular coverage, molecular coherence, and gene-level composition. This multidimensional representation enables comparisons across computationally distinct populations without forcing them into mutually exclusive categories. Across human and mouse single-cell transcriptomic datasets, including cross-tissue atlases, MacrophageFramework captured tissue- and disease-associated variation and distinguished populations with similar categorical annotations but different quantitative profiles. Comparisons with existing annotation approaches showed that its multidimensional profiles complement conventional discrete labels. In idiopathic pulmonary fibrosis, the framework identified selective differences in lipid-associated, ECM-remodeling, and inflammatory programs rather than a uniform shift across functional states. MacrophageFramework provides an interpretable quantitative framework for comparing macrophage populations across tissues, diseases, and datasets. ",
-"date": "2026-12-15",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12092916/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 5,
-"hits": [
 "single cell"
 ]
 },
@@ -2306,30 +2306,6 @@
 ]
 },
 {
-"doi": "10.20944/preprints202612.1586.v1",
-"title": "Transcriptional Remodeling of Tumor Microenvironment Following Ad6-Based Oncolytic Virotherapy in Immunocompetent Syrian Hamster Model of Cholangiocarcinoma",
-"authors": "Maslov DE, Zabelina DS, Osipov ID, Kovner AV, Demina DS, Sennikova EV, Vasikhovskaia VA, Netesov SV.",
-"abstract": "The immunosuppressive tumor microenvironment of cholangiocarcinoma (CCA) provides a rationale for therapeutic strategies that combine direct tumor-cell killing with immune modulation, such as oncolytic adenovirus therapy. Building on our previous work, we compared human GM-CSF-expressing Ad6-d24-GM with wild-type Ad6 (Ad6-wt) and PBS controls in an immunocompetent Syrian hamster model of subcutaneous CCA to characterize shared and treatment-associated local responses over time. We used bulk RNA sequencing and immunohistochemistry to analyze tumors collected 7 and 14 days after the first injection. Treatment was associated with expression changes in 5,504 of 15,150 tested host genes (36%) across groups, with largely overlapping responses to both viruses. Direct gene-level differences between viruses were limited, whereas gene-set and pathway analyses indicated earlier immune-associated enrichment with Ad6-d24-GM at day 7 and later enrichment of comparable programs with Ad6-wt. Interferon and MHC class I antigen-presentation programs persisted, with later lymphoid and cytotoxic enrichment despite sharply reduced viral transcription at day 14. Immunohistochemistry showed more CD68-positive cells per field in both virus-treated groups than in PBS controls. Together, these findings indicate that both viruses induced a broadly similar pro-inflammatory response in CCA tumors. GM-CSF appeared to accelerate, rather than fundamentally reshape, the local immune response to oncolytic adenovirus.",
-"date": "2026-12-15",
-"version": 1,
-"source": "Preprints.org",
-"category": "",
-"url": "https://doi.org/10.20944/preprints202612.1586.v1",
-"topics": [
-"Cancer genomics"
-],
-"topics_short": [
-"Cancer"
-],
-"slugs": [
-"cancer-genomics"
-],
-"score": 4,
-"hits": [
-"tumo* microenvironment"
-]
-},
-{
 "doi": "10.20944/preprints202612.1617.v1",
 "title": "The Genome’s Operations as Gated Decisions",
 "authors": "Rahman T.",
@@ -2352,6 +2328,30 @@
 "hits": [
 "chromatin",
 "polycomb"
+]
+},
+{
+"doi": "10.20944/preprints202612.1586.v1",
+"title": "Transcriptional Remodeling of Tumor Microenvironment Following Ad6-Based Oncolytic Virotherapy in Immunocompetent Syrian Hamster Model of Cholangiocarcinoma",
+"authors": "Maslov DE, Zabelina DS, Osipov ID, Kovner AV, Demina DS, Sennikova EV, Vasikhovskaia VA, Netesov SV.",
+"abstract": "The immunosuppressive tumor microenvironment of cholangiocarcinoma (CCA) provides a rationale for therapeutic strategies that combine direct tumor-cell killing with immune modulation, such as oncolytic adenovirus therapy. Building on our previous work, we compared human GM-CSF-expressing Ad6-d24-GM with wild-type Ad6 (Ad6-wt) and PBS controls in an immunocompetent Syrian hamster model of subcutaneous CCA to characterize shared and treatment-associated local responses over time. We used bulk RNA sequencing and immunohistochemistry to analyze tumors collected 7 and 14 days after the first injection. Treatment was associated with expression changes in 5,504 of 15,150 tested host genes (36%) across groups, with largely overlapping responses to both viruses. Direct gene-level differences between viruses were limited, whereas gene-set and pathway analyses indicated earlier immune-associated enrichment with Ad6-d24-GM at day 7 and later enrichment of comparable programs with Ad6-wt. Interferon and MHC class I antigen-presentation programs persisted, with later lymphoid and cytotoxic enrichment despite sharply reduced viral transcription at day 14. Immunohistochemistry showed more CD68-positive cells per field in both virus-treated groups than in PBS controls. Together, these findings indicate that both viruses induced a broadly similar pro-inflammatory response in CCA tumors. GM-CSF appeared to accelerate, rather than fundamentally reshape, the local immune response to oncolytic adenovirus.",
+"date": "2026-12-15",
+"version": 1,
+"source": "Preprints.org",
+"category": "",
+"url": "https://doi.org/10.20944/preprints202612.1586.v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 4,
+"hits": [
+"tumo* microenvironment"
 ]
 },
 {
@@ -2532,7 +2532,7 @@
 "doi": "10.64898/2026.12.13.26370337",
 "title": "A Synthetic Data-Assisted Likelihood Approach for Genome-wide Association Studies with Missing Discrete and Continuous Phenotypes",
 "authors": "Wang, R.; Song, S.; Lin, X.",
-"abstract": "Biobank genome-wide association studies (GWAS) often face limited availability of high-value phenotypes, including multi-omics and imaging traits, measured in subsets of participants because of cost or logistical constraints. Machine learning (ML) and generative AI (GenAI) can generate synthetic phenotypes from cohort-wide predictors, potentially improving GWAS power. However, existing ML-assisted semi-supervised inference methods rely on different assumptions and are rarely compared within a unified framework. We unify a broad class of these methods within the augmented inverse probability weighting (AIPW) framework, revealing vulnerabilities to generative-model misspecification or covariate shift, or reliance on strong distributional assumptions such as normality. Motivated by these limitations and the prevalence of discrete phenotypes, including disease status and questionnaire responses, we propose Synthetic Phenotype-Assisted Likelihood (SynPAL) for discrete and continuous phenotypes. SynPAL generates synthetic phenotypes using ML/GenAI, calibrates and augments them, and performs likelihood-based inference using the augmented synthetic phenotypes. Under MCAR, SynPAL is robust to generative-model misspecification and guarantees nonnegative asymptotic efficiency gains. Under MAR, SynPAL remains valid under a correct augmented synthetic phenotype model. SynPAL can be efficiently computed by maximizing concave likelihood functions. Extensive simulations and UK Biobank GWAS applications across diverse phenotypes demonstrate improved statistical efficiency and robustness over existing methods.",
+"abstract": "Biobank genome-wide association studies (GWAS) often face limited availability of high-value phenotypes, including multi-omics and imaging traits, measured in sub-sets of participants because of cost or logistical constraints. Machine learning (ML) and generative AI (GenAI) can generate synthetic phenotypes from cohort-wide predictors, potentially improving GWAS power. However, existing ML-assisted semi-supervised inference methods rely on different assumptions and are rarely compared within a unified framework. We unify a broad class of these methods within the augmented inverse probability weighting (AIPW) framework, revealing vulnerabilities to generative-model misspecification or covariate shift, or reliance on strong distributional assumptions such as normality. Motivated by these limitations and the prevalence of discrete phenotypes, including disease status and questionnaire responses, we propose Synthetic Phenotype-Assisted Likelihood (SynPAL) for discrete and continuous phenotypes. SynPAL generates synthetic phenotypes using ML/GenAI, calibrates and augments them, and performs likelihood-based inference using the augmented synthetic phenotypes. Under MCAR, SynPAL is robust to generative-model misspecification and guarantees nonnegative asymptotic efficiency gains. Under MAR, Syn-PAL remains valid under a correct augmented synthetic phenotype model. SynPAL can be efficiently computed by maximizing concave likelihood functions. Extensive simulations and UK Biobank GWAS applications across diverse phenotypes demonstrate improved statistical efficiency and robustness over existing methods.",
 "date": "2026-12-15",
 "version": 1,
 "source": "medRxiv",
@@ -2775,30 +2775,6 @@
 ]
 },
 {
-"doi": "10.20944/preprints202612.1576.v1",
-"title": "Genetic Factors in the Development of Coordination Abilities in Children and Adolescents: A Systematic Review",
-"authors": "Lyakh VI, Aksenov MO.",
-"abstract": " Background:   /Objectives: Coordination abilities, the capacity to control movements precisely and to adapt them to changing conditions, determine how quickly children master sports techniques. This review assessed the contribution of genetic, epigenetic and biomarker factors to these abilities at ages 3–18 years.  Methods:  The protocol was registered in OSF Registries (https://osf.io/dp8sh). Pub-Med/MEDLINE, OpenAlex, five Web of Science indexes, Google Scholar, eLIBRARY.RU and the Rus-sian State Library catalog were searched up to 28 November 2026, supplemented by citation search-ing. Eligible studies assessed coordination with performance-based tests in healthy participants. Risk of bias was assessed with three design-specific tools, evidence was synthesized without me-ta-analysis, and certainty was rated with GRADE.  Results:  Seventy-one studies (93 reports, 1937–2026) were included: 36 twin or family, 29 molecular genetic, 3 epigenetic and 3 biomarker studies. Heritability was 0.40–0.83 for choice reaction time and, in the two largest twin studies, 0.38–0.60 for balance (“moderate certainty”), and 0.32–0.65 for agility and 0.42–0.72 for the speed and precision of hand movements (“low certainty”). Sibling resemblance was greatest in sister pairs, same-sex parent–child resemblance emerged at 15–18 years, and gross motor coordination depended largely on the shared family environment. Significant associations, each reported by a single study, were found for ACE, ACTN3, ADRB1, BDNF, COMT, CYP1A2, DAT1, IGF1, MTHFR and PPARD, whereas two ge-nome-wide association studies found no genome-wide significant variants.  Conclusions:  Children’s coordination abilities are partly heritable, and familial resemblance in them depends on sex and age. Genetic testing may be considered as an additional method within a comprehensive assessment for sport selection and orientation.",
-"date": "2026-12-15",
-"version": 1,
-"source": "Preprints.org",
-"category": "",
-"url": "https://doi.org/10.20944/preprints202612.1576.v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 2,
-"hits": [
-"epigenetic*"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-12078303/v1",
 "title": "Complex Structural Variants are Associated with Homologous Recombination Deficiency in Advanced Prostate Cancer",
 "authors": "Pel DMv, Assaad MA, Levine MF, Mora JDDL, Kozan EN, Driskill JH, Semaan A, Moyer J, Medina-Martínez JS, Molina AM, Elemento O, Sternberg CN, Tagawa ST, Nanus DM, Mosquera JM.",
@@ -2821,6 +2797,30 @@
 "hits": [
 "mutational signature*",
 "whole genome sequencing"
+]
+},
+{
+"doi": "10.20944/preprints202612.1576.v1",
+"title": "Genetic Factors in the Development of Coordination Abilities in Children and Adolescents: A Systematic Review",
+"authors": "Lyakh VI, Aksenov MO.",
+"abstract": " Background:   /Objectives: Coordination abilities, the capacity to control movements precisely and to adapt them to changing conditions, determine how quickly children master sports techniques. This review assessed the contribution of genetic, epigenetic and biomarker factors to these abilities at ages 3–18 years.  Methods:  The protocol was registered in OSF Registries (https://osf.io/dp8sh). Pub-Med/MEDLINE, OpenAlex, five Web of Science indexes, Google Scholar, eLIBRARY.RU and the Rus-sian State Library catalog were searched up to 28 November 2026, supplemented by citation search-ing. Eligible studies assessed coordination with performance-based tests in healthy participants. Risk of bias was assessed with three design-specific tools, evidence was synthesized without me-ta-analysis, and certainty was rated with GRADE.  Results:  Seventy-one studies (93 reports, 1937–2026) were included: 36 twin or family, 29 molecular genetic, 3 epigenetic and 3 biomarker studies. Heritability was 0.40–0.83 for choice reaction time and, in the two largest twin studies, 0.38–0.60 for balance (“moderate certainty”), and 0.32–0.65 for agility and 0.42–0.72 for the speed and precision of hand movements (“low certainty”). Sibling resemblance was greatest in sister pairs, same-sex parent–child resemblance emerged at 15–18 years, and gross motor coordination depended largely on the shared family environment. Significant associations, each reported by a single study, were found for ACE, ACTN3, ADRB1, BDNF, COMT, CYP1A2, DAT1, IGF1, MTHFR and PPARD, whereas two ge-nome-wide association studies found no genome-wide significant variants.  Conclusions:  Children’s coordination abilities are partly heritable, and familial resemblance in them depends on sex and age. Genetic testing may be considered as an additional method within a comprehensive assessment for sport selection and orientation.",
+"date": "2026-12-15",
+"version": 1,
+"source": "Preprints.org",
+"category": "",
+"url": "https://doi.org/10.20944/preprints202612.1576.v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 2,
+"hits": [
+"epigenetic*"
 ]
 },
 {
