@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/feed.xml</id>
-<updated>2026-12-19T20:06:37Z</updated>
+<updated>2026-12-19T23:18:38Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/feed.xml"/>
 <entry>
 <title>scVarSim enables nucleotide-resolution simulation of single-cell transcriptomes</title>
