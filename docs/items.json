@@ -334,6 +334,30 @@
 ]
 },
 {
+"doi": "10.21203/rs.3.rs-11967256/v1",
+"title": "A machine learning-informed saliva-derived microbiota–metabolite axis enables prognostic stratification in oral squamous cell carcinoma",
+"authors": "Wu M, Zhang Y, Feng Z, Wang Y, Zhang J, Zhu Y, Sun B, Chu Z, Zhang L, Xu F, Han W.",
+"abstract": " Abstract    Oral squamous cell carcinoma (OSCC) remains a major global health challenge, while current prognostic assessment relies largely on conventional clinical indicators that inadequately capture the molecular heterogeneity underlying OSCC progression. Herein, we investigated whether coordinated salivary microbiome and metabolome alterations could improve diagnostic and prognostic prediction in OSCC by comprehensively profiling saliva-derived microbial taxa and metabolic signatures from patients with OSCC and healthy controls, followed by integrative multi-omics analyses, explainable machine learning, and serial mediation analysis. Integrated characterization of the salivary microbiota–metabolite axis revealed coordinated microbial dysbiosis and metabolic reprogramming associated with OSCC development and progression, enabling the establishment of robust machine learning models for diagnostic classification and prognostic prediction. Serial mediation analysis further supported a hierarchical microbiota–metabolite–inflammation axis linking microbial dysbiosis, metabolic reprogramming, inflammatory mediators, and OSCC progression and prognostic outcomes. To facilitate clinical translation, the final diagnostic and prognostic models were deployed as an interactive web-based application for individualized prediction and risk assessment. Collectively, this study establishes a saliva-derived microbiota–metabolite framework for noninvasive diagnosis classification and prognostic stratification, providing a promising strategy for individualized diagnostic and prognostic assessment and precision clinical management of patients with OSCC. ",
+"date": "2026-12-18",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11967256/v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 5,
+"hits": [
+"machine learning"
+]
+},
+{
 "doi": "10.64898/2026.12.17.774695",
 "title": "A RORγt-dependent granzyme K+ state is the dominant source of IFN-γ in human type 1 immunity",
 "authors": "Guy, T. V.; Gadiraju, C. V.; Doyle, I.; Hui, A.; Ditoro, D.; Oriou, L.; Cakan, E.; Narang, A.; Vasant, A.; Alshamah, J.; Kreienberg, D.; Sligar, C.; Chen, H.; Ingram, N.; Bradhurst, P.; Sherman, A. C.; Walker, B. D.; Kaneko, N.; Baden, L. R.; Khanna, D.; Stone, J. H.; Perugino, C. A.; Mahajan, V. S.; Pillai, S.",
@@ -411,6 +435,30 @@
 ]
 },
 {
+"doi": "10.21203/rs.3.rs-11907749/v1",
+"title": "CAR-T-derived GITRL enhances in vivo antitumor efficacy against solid tumors by improving CAR-T fitness and remodeling the tumor microenvironment",
+"authors": "Negishi K, Miwa H, Maruyama K, Sukeno K, Isozaki Y, Saito K, Ishihara M, Seo N, Akahori Y, Matsuda I, Hirota S, Ohmi Y, Furukawa K, Furukawa K, Shiku H, Fujiwara H.",
+"abstract": " Abstract      To address the barriers within the tumor microenvironment (TME) that chimeric antigen receptor T-cell (CAR-T) therapy faces against solid tumors, we focused on the glucocorticoid-induced TNF receptor-related protein ligand (GITRL)-GITR costimulatory axis. We developed a novel disialoganglioside (GD2)-targeted CAR-T cell that produces GITRL and studied its efficacy on CAR-T cell-mediated antitumor activity and host immunity within the TME. We engineered CD45.1   +   mouse spleen cells with a GD2-targeted mCD28-mCD3ζ-mGITRL (m28z-GL) gene (m28z-GL CAR-T). Compared with control mCAR-T cells expressing m28z and mzG (mCD3ζ-intracytoplasmic portion of mGITR), m28z-GL CAR-T cells adapted to mitochondrial energy metabolism and enhanced memory T-cell formation and resistance to exhaustion, leading to sustained functional durability. This appeared to be related to the enhanced expression of RelB and upregulation of the NF-κB non-canonical activation in m28z-GL CAR-T cells upon target recognition. Predictably, m28z-GL CAR-T cells outperformed m28z CAR-T cells in terms of antitumor activity via prolonged   in vivo   persistence. Additionally, single-cell RNA sequencing analysis identified early changes in host regulatory T-cell (Treg) composition and   CD73   /   CD25   transcript levels within the TME. Together with the concomitant suppression of GD2-negative tumors and the subsequent decline in intra-tumoral Tregs, these findings suggest a contribution of host immunity. Finally, m28z-GL CAR-T cells did not exacerbate the cytokine release syndrome and exhibited excellent safety in systemic organs, including the central nervous system. These findings suggest that GD2-targeted 28z-GL CAR-T cells engineered to produce GITRL are a promising therapeutic option for refractory GD2-positive solid tumors.   ",
+"date": "2026-12-18",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11907749/v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 4,
+"hits": [
+"tumo* microenvironment"
+]
+},
+{
 "doi": "10.64898/2026.12.17.774866",
 "title": "Parallel pathways evict distinct RNAs from mitotic chromosomes to enable chromosome individualization",
 "authors": "Watanabe, R.; Alimenti, K.; Blower, M. D.",
@@ -456,6 +504,56 @@
 "score": 3,
 "hits": [
 "single cell"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12126546/v1",
+"title": "TET2 and DNMT3A mutant clonal hematopoiesis show opposing enhancer methylation signatures in systemic lupus erythematosus",
+"authors": "Oppong R, Nelson M, Nititham J, Torreggiani S, Horton M, Corty R, Taylor K, Blazer A, Dall'Era M, Ugarte-Gil MF, Somers E, Goodrich J, Yazdany J, Barcellos L, Bick A, Lanata C, Criswell L.",
+"abstract": " Abstract    Clonal hematopoiesis of indeterminate potential (CHIP) may link acquired hematopoietic mutations to immune and epigenetic dysregulation, but its molecular consequences in systemic lupus erythematosus (SLE) are poorly defined. Here, we characterized CHIP and genome-wide DNA methylation in 1,869 individuals with SLE. CHIP occurred in 10.2% and increased with age; after age adjustment, longer disease duration remained associated with “Any CHIP”, defined as the presence of ≥1 curated CHIP-associated mutation in any gene (OR per decade=1.20, P=0.026). TET2- and DNMT3A-mutant CHIP were associated with 53,910 and 19,305 differentially methylated positions (DMPs), respectively, dominated by TET2-associated hypermethylated and DNMT3A-associated hypomethylated signatures. These signatures preferentially affected 2,643 shared loci, including after accounting for genomic context and baseline methylation, yet 80.4% of shared DMPs changed in opposite directions. DNMT3A signatures scaled strongly with clone size, with 96.1% concordance with clone-size-associated DMPs. Across hematopoietic stem cells and four immune-cell contexts, dominant signatures predominantly localized to enhancer chromatin. Functional and sequence-based analyses implicated immune activation, hematopoiesis and distinct transcription-factor motif repertoires. Comparisons with published CHIP methylation signatures demonstrated strong directional concordance, supporting a conserved CHIP-associated component within SLE. Together, these findings link CHIP genotype and clone size to distinct, enhancer-centered methylation programs in SLE. ",
+"date": "2026-12-18",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12126546/v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 3,
+"hits": [
+"DNA methylation",
+"chromatin",
+"epigenetic*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12156068/v1",
+"title": "Flagging unseen brain tumor types in DNA methylation classifiers: an open benchmark",
+"authors": "Alshalan A.",
+"abstract": " Abstract    Background: Methylation-based classifiers have changed how CNS tumors are diagnosed, but they can only choose among the classes they were trained on. A tumor of a type the classifier has never seen still receives a known label, sometimes with high confidence. Methods for flagging such unknowns have so far been tested mostly on tumors from other tissues, which may be the easiest case.  Methods:  Using only public data, I trained a calibrated random forest modelled on the Heidelberg approach on GSE90496 (2,801 tumors, 91 classes). I then tested confidence-based and distance-based unknown-type scores in three settings: rare classes hidden from training, external validation on GSE109379, and an open-world test on three public cohorts containing 297 tumors of types absent from the reference. Reimplementations of two published detectors, 1D-SSA and OpenMax, were run on the same tumors.  Results:  Calibrated confidence reliably flagged unknowns that were far from every known class: 100% of non-CNS tumors (95% CI 98.5-100%) at 5.4% false alarms, and 26-27 of 27 tumors of a recently described pineal entity. It struggled with new types sitting next to a known class, where a Mahalanobis distance worked better (79% vs 49% of EP300::BCOR tumors with locally set thresholds; difference 31 points, 95% CI 5-53). 1D-SSA matched its published accuracy on non-CNS tumors (AUROC 0.958) but caught only 3% of EP300::BCOR tumors. Thresholds set on the reference cohort doubled their false-alarm rate externally, and 50-100 local cases were enough to correct this. Flagging a tumor when confidence was low or distance was high, with a separate threshold for each, was the only rule near the top on every cohort. Finally, a newly described type could be recognised from just two examples by nearest-neighbour matching, whereas retraining on a few examples made the new class the top label for many unrelated unknowns.  Conclusions:  Unknown-type detectors for methylation classifiers should be tested on new types that resemble known ones, not only on tumors from other tissues. All code and per-tumor results are openly available. ",
+"date": "2026-12-18",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12156068/v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 3,
+"hits": [
+"DNA methylation"
 ]
 },
 {
@@ -578,6 +676,30 @@
 "score": 2,
 "hits": [
 "single cell"
+]
+},
+{
+"doi": "10.32942/x2940s",
+"title": "From lab to ecosystems and back: linked experimental platforms for tree holobiont research – the PhytOakmeter example",
+"authors": "Bouffaud M, Dauphin B, Scarpa F, Zimmermann F, Becker A, Cesarz S, Eisenhauer N, Eisenring M, Goldmann K, Gossner M, Heidrich L, Jurburg S, Junker R, Kreuzwieser J, Lampei C, Peter M, Prada-Salcedo L, Rellstab C, Schreiber M, Werner C, Zeuss D, Buscot F, Herrmann (S, Tarkka M, Heer K, Opgenoorth L.",
+"abstract": "Oaks persist across broad environmental gradients through coordinated responses involving phenotypic plasticity, epigenetic acclimation, associated microbial communities, and evolutionary adaptation. Understanding these processes requires conducting experiments in a holobiont perspective and linking studies with ecologically realistic systems while preserving the relevant biological interactions and processes across experimental scales, or biological continuity, i.e., through a shared tree genotype, coordinated measurements, and explicit consideration of host-associated communities. Following this approach, we propose to establish linked experimental platforms on which mechanistic hypotheses can be tested and refined across scales. Hypotheses may arise from observations under realistic field conditions as well as from controlled experiments, and can then be tested at any other level of experimental complexity, without prescribing a fixed sequence. Using the PhytOakmeter Research Unit (DFG 5571) framework as an illustrative example, we compare five interconnected, complementary experimental platforms spanning microcosms, controlled Ecotron facilities, greenhouse experiments, experimental forests, and field releases. We argue that these platforms represent a gradient from low to high ecological complexity rather than alternative experimental approaches. Using a single clonal pedunculate oak (Quercus robur L.) genotype provides biological continuity and enables assessing the effects of e.g. microbial communities, environmental conditions and epigenetic processes on tree fitness while controlling for intraspecific variation. Coordinated multi-omics and ecophysiological measurements further ensure methodological comparability. Preserving sufficient experimental continuity enables mechanistic understanding that can be progressively evaluated under increasingly realistic conditions. Linking experimental platforms in this way connects causal inference with ecological relevance across multiple levels of ecological control and realism. We conclude that coordinated cross-scale experimentation provides a general framework for investigating tree holobiont function under environmental change. Although illustrated using PhytOakmeter, the principles of linked experimental platforms are broadly transferable to forest ecology in general and other complex ecological systems.",
+"date": "2026-12-18",
+"version": 1,
+"source": "EcoEvoRxiv",
+"category": "",
+"url": "https://doi.org/10.32942/x2940s",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 2,
+"hits": [
+"epigenetic*"
 ]
 },
 {
@@ -715,6 +837,30 @@
 ]
 },
 {
+"doi": "10.21203/rs.3.rs-11856656/v1",
+"title": "Rapid Antimicrobial Susceptibility Testing and Mechanism Discovery in ESKAPEE Pathogens through Interpretable Machine Learning",
+"authors": "Skoulakis A, Daniilidis K, Digenis S, Gkountinoudis C, Georgakopoulos-Soares I, Petinaki E, Hatzigeorgiou AG.",
+"abstract": " Abstract    The rapid identification of antimicrobial resistance (AMR) in ESKAPEE pathogens (Enterococcus faecium, Staphylococcus aureus, Klebsiella pneumoniae, Acinetobacter baumannii, Pseudomonas aeruginosa, Enterobacter spp. and Escherichia coli) is critical for effective sepsis management, yet traditional culture-based susceptibility testing (AST) often requires 48–72 hours. Here we present AMRpredictor, a robust, scalable and accurate framework for AMR prediction built on biologically informed machine learning and designed to serve both research and clinical needs. The model is trained on 18,916 curated genome assemblies with matched antimicrobial resistance phenotypes for 40 antibiotics. By engineering sequence features from resistance genes, core genes, ribosomal RNA and, crucially, upstream promoter regions, the machine learning model achieved accuracy and F1-score above 0.90 for the majority of pathogen–antibiotic combinations. To mitigate overfitting, we validated performance using a phylogenetically blocked (ANI-aware) framework, demonstrating robustness against genetic leakage. We translated this computational power into a clinical proof-of-concept using metagenomic whole blood sequencing analysis in 36 different patients with bloodstream infections of a tertiary hospital. Our pipeline delivered accurate resistance profiles within 24–48 hours, saving approximately 24 hours compared to standard AST. Beyond prediction, we introduce a SHAP-based interpretability layer that quantifies the contribution of non-coding regions, revealing that promoter architecture accounts for 20–30% of predictive importance. In rigorous head-to-head comparisons on held-out test sets, our approach consistently outperformed rule-based methods (ResFinder) and whole-genome learners (Kover), particularly for antibiotics driven by complex regulatory mechanisms or chromosomal mutations (e.g., fluoroquinolones, cephalosporins). We provide an open-access web platform (https://dianalab.e-ce.uth.gr/amrpredictor/) that predicts antimicrobial resistance phenotypes directly from user-submitted genomes and also features an in silico mutagenesis tool, allowing researchers to simulate genetic edits and uncover “cryptic” resistance determinants, such as specific promoter k-mers that activate silent resistance genes. This work establishes genomic machine learning as a dual-purpose engine for rapid diagnostics and the biological discovery of resistance mechanisms. ",
+"date": "2026-12-17",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11856656/v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 6,
+"hits": [
+"machine learning"
+]
+},
+{
 "doi": "10.21203/rs.3.rs-11759425/v1",
 "title": "Deep Learning-Based Genomic Prediction and SNP Attribution for Growth Traits in Guzerá Cattle",
 "authors": "Sena TM, Papa JP, Munari DP.",
@@ -737,30 +883,6 @@
 "hits": [
 "deep learning",
 "neural network*"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-11856656/v1",
-"title": "Rapid Antimicrobial Susceptibility Testing and Mechanism Discovery in ESKAPEE Pathogens through Interpretable Machine Learning",
-"authors": "Skoulakis A, Daniilidis K, Digenis S, Gkountinoudis C, Georgakopoulos-Soares I, Petinaki E, Hatzigeorgiou AG.",
-"abstract": " Abstract    The rapid identification of antimicrobial resistance (AMR) in ESKAPEE pathogens (Enterococcus faecium, Staphylococcus aureus, Klebsiella pneumoniae, Acinetobacter baumannii, Pseudomonas aeruginosa, Enterobacter spp. and Escherichia coli) is critical for effective sepsis management, yet traditional culture-based susceptibility testing (AST) often requires 48–72 hours. Here we present AMRpredictor, a robust, scalable and accurate framework for AMR prediction built on biologically informed machine learning and designed to serve both research and clinical needs. The model is trained on 18,916 curated genome assemblies with matched antimicrobial resistance phenotypes for 40 antibiotics. By engineering sequence features from resistance genes, core genes, ribosomal RNA and, crucially, upstream promoter regions, the machine learning model achieved accuracy and F1-score above 0.90 for the majority of pathogen–antibiotic combinations. To mitigate overfitting, we validated performance using a phylogenetically blocked (ANI-aware) framework, demonstrating robustness against genetic leakage. We translated this computational power into a clinical proof-of-concept using metagenomic whole blood sequencing analysis in 36 different patients with bloodstream infections of a tertiary hospital. Our pipeline delivered accurate resistance profiles within 24–48 hours, saving approximately 24 hours compared to standard AST. Beyond prediction, we introduce a SHAP-based interpretability layer that quantifies the contribution of non-coding regions, revealing that promoter architecture accounts for 20–30% of predictive importance. In rigorous head-to-head comparisons on held-out test sets, our approach consistently outperformed rule-based methods (ResFinder) and whole-genome learners (Kover), particularly for antibiotics driven by complex regulatory mechanisms or chromosomal mutations (e.g., fluoroquinolones, cephalosporins). We provide an open-access web platform (https://dianalab.e-ce.uth.gr/amrpredictor/) that predicts antimicrobial resistance phenotypes directly from user-submitted genomes and also features an in silico mutagenesis tool, allowing researchers to simulate genetic edits and uncover “cryptic” resistance determinants, such as specific promoter k-mers that activate silent resistance genes. This work establishes genomic machine learning as a dual-purpose engine for rapid diagnostics and the biological discovery of resistance mechanisms. ",
-"date": "2026-12-17",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11856656/v1",
-"topics": [
-"Computational & ML biology"
-],
-"topics_short": [
-"ML"
-],
-"slugs": [
-"computational-ml-biology"
-],
-"score": 6,
-"hits": [
-"machine learning"
 ]
 },
 {
@@ -1552,32 +1674,6 @@
 ]
 },
 {
-"doi": "10.64898/2026.12.14.770181",
-"title": "Uncovering neuronal diversity and the neurogenic potential of glia cells of the adult zebrafish enteric nervous system",
-"authors": "Heanue, T.; Fourli, E.; Shapiro, M.; Laddach, A. C.; McCallum, S.; Boeing, S.; Obata, Y.; Pachnis, V.",
-"abstract": "<strong>Background & Aims: </strong> Enteric nervous system (ENS) cell populations participating in constitutive adult neurogenesis from zebrafish ENS glia (EGCs) are incompletely defined. Characterising adult zebrafish ENS neurons and EGCs and comparing with larval zebrafish and adult mammalian ENS cells aims to bridge model system and human studies.\n\n<strong>Methods: </strong> Single-nuclei RNA-sequencing (snRNA-seq) of adult zebrafish ENS cells from Tg(-4725sox10:Cre;{beta}actin-LoxP-STOP-LoxP-hmgb1-mCherry) animals was performed. RNA in situ hybridization validated cell population markers, including in Gt(foxd3-mcherry)ct110aR transgene-expressing EGCs. EdU-labelling identified newborn neurons. snRNAseq data was combined/integrated with published single-cell RNA-seq (scRNA-seq) data from larval zebrafish and adult mouse/human ENS cells for age/species comparisons.\n\n<strong>Results: </strong> Adult ENS snRNA-seq identified distinct neuronal populations (cholinergic, nitrergic, serotonergic, neurotensinergic) with a defining transcription factor expression code (gata3, ebf1a, bnc2, id2b, respectively). Also identified were sox10+, Gt(foxd3-mcherry)ct110aR-expresing EGCs co-expressing novel markers scn4ab and itgb4, with subsets displaying profiles of proliferation (pcna/mcm5 expression) or neurogenesis (ascl1a/her4 expression). EdU-labelling shows major neuronal subtype generation during adulthood. Analysis of combined larval, juvenile and adult sn/scRNA-seq datasets revealed a neurogenic cell trajectory from ENS progenitors/EGCs (sox10/scn4ab expressing) to distinct neuronal subpopulations. Integration of adult zebrafish, mouse and human ENS sn/scRNA-seq datasets revealed highly similar nitrergic neurons, with other populations showing divergent neurochemical/transcription factor profiles, while EGCs share expression of SOX10, NOTCH1/2 and ITGB4 (not GFAP/S100B).\n\n<strong>Conclusions: </strong> Our study identified molecularly defined steps in the progression of zebrafish EGCs towards differentiation of the four major neuronal populations present in the adult ENS, reflecting a mechanistic continuum from larval neurogenesis. Our cross-species ENS comparative analysis highlighted similarities and differences, a step towards understanding differing neurogenic potentials of adult EGCs in zebrafish and mouse and uncovering the core logic of ENS circuitry.",
-"date": "2026-12-16",
-"version": 1,
-"source": "bioRxiv",
-"category": "neuroscience",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.14.770181v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 6,
-"hits": [
-"scRNA-seq",
-"single cell",
-"snRNA-seq"
-]
-},
-{
 "doi": "10.64898/2026.12.15.774124",
 "title": "MetaLM: A Specialized Large Language Model and Agentic System for Generating and Executing Metagenomic Pipelines",
 "authors": "AKOTENOU, G.; Lamrabi, Y.; El Allali, A.",
@@ -2088,30 +2184,6 @@
 "hits": [
 "single cell",
 "spatial transcriptomic*"
-]
-},
-{
-"doi": "10.64898/2026.12.15.774182",
-"title": "Tracking spatial dynamics in tumor-fibroblast spheroids: live confocal and fixed light-sheet 3D imaging",
-"authors": "Hapek, N.; Gerat, L. S.; Pal, V.; Piccinini, F.; Grexa, I.; Harmati, M.; Diosdi, A.; Horvath, P.",
-"abstract": "Three-dimensional (3D) co-culture spheroids provide a model for investigating cellular interactions and organisation in a complex microenvironment. Here, we present a microscopy dataset of 135 spheroids composed of HeLa Kyoto tumor cells and MRC-5 fibroblasts, combining high-throughput live-cell fluorescence imaging with light-sheet fluorescence microscopy. Live-cell imaging captures changes during spheroid development over time, while light-sheet fluorescence microscopy provides complementary 3D information on cellular morphology, position and spatial organisation at defined time points. The combination of the imaging modalities supports the investigation of cellular heterogeneity, spheroid morphology and the spatial relationships between different cell populations. The dataset also includes nuclear segmentation results, which may serve as a reference for benchmarking newly developed image analysis methods. It further provides a resource for quantitative analysis at spheroid and single-cell level, as well as for the development of image analysis methods (e.g., cell tracking) for 3D microscopy. Finally, the combined imaging approach may serve as a methodological reference for integrating high-throughput live-cell imaging with single-cell level 3D analysis in co-culture spheroid models.",
-"date": "2026-12-16",
-"version": 1,
-"source": "bioRxiv",
-"category": "cell biology",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774182v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 2,
-"hits": [
-"single cell"
 ]
 },
 {
@@ -4398,434 +4470,6 @@
 "score": 3,
 "hits": [
 "whole genome sequencing"
-]
-},
-{
-"doi": "10.64898/2026.12.10.773148",
-"title": "Data-driven guidelines for high-quality CUT&Tag experiments",
-"authors": "Tian, M.; Chen, Q.; Hu, S. S.; Zang, C.",
-"abstract": "Background/Objectives: Accurate genome-wide profiling of transcription factor binding and histone modifications is essential for studying chromatin and transcriptional regulation. CUT&Tag has emerged as a sensitive, low-input alternative to ChIP-seq, offering opportunities to investigate epigenetic landscapes. While CUT&Tag data have been increasingly generated by the community, comprehensive guidelines for optimal experimental design, quality control, and data analysis remain limited. Methods: Here, we analyzed public CUT&Tag and ChIP-seq datasets covering these target classes to evaluate how experimental and analytical strategies should be selected according to the target being profiled and the biological question being addressed. Results: We found that sequencing-depth requirements varied substantially across targets and analytical readouts. Promoter-associated chromatin features achieved substantial signal recovery at relatively modest sequencing depths, whereas broad histone modifications continued to benefit from deeper sequencing for signal enrichment, peak detection, and genomic coverage. For CTCF, deeper sequencing continued to recover motif-containing peaks even when FRiP showed little further increase. Although CUT&Tag and ChIP-seq identified substantially overlapping genomic regions, each assay detected distinct peak populations with differences in recurrence, motif enrichment, and genomic localization. Furthermore, cross-assay concordance depended on data representation: peak overlap was primarily associated with cell-type-specific chromatin landscapes, whereas quantitative signal intensity was strongly influenced by assay technology. Conclusions: Our findings provide guidance on choosing sequencing depth, quality metrics, and analysis strategies for CUT&Tag according to the target being profiled and the biological question being asked.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "genomics",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773148v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 15,
-"hits": [
-"CUT&Tag",
-"ChIP-seq",
-"chromatin",
-"epigenetic*",
-"histone modification*"
-]
-},
-{
-"doi": "10.64898/2026.12.10.772971",
-"title": "Transcriptional and epigenomic landscape of a CSC-enriched paclitaxel-resistant ER+ breast cancer cell line",
-"authors": "Truong, T. H.; Anderson, R.; Trousdell, M. C.; Hagan, K. M.; Temiz, N. A.; Antony, M. L.; Dewji, F. I.; Noble-Orcutt, K. E.; Ciccone, M.; Gillis, N. E.; Dwyer, A. R.; Sachs, Z.; Lange, C. A.; dos Santos, C. O.; Ostrander, J. H.",
-"abstract": "Background: Therapy resistance is a major clinical challenge in estrogen receptor-positive (ER+) breast cancer. Nuclear receptor (NR) coregulators PELP1 and SRC-3 exhibit nuclear and cytoplasmic functions that promote endocrine/chemotherapy resistance and breast cancer stem-like cell (CSC) phenotypes. We previously demonstrated that PELP1/SRC-3 cytoplasmic and nuclear complexes are enriched in therapy-resistant ER+ breast cancer. Here, we investigate how PELP1, SRC-3, ER, and progesterone receptor (PR) signaling cooperate to drive paclitaxel resistance (TaxR). Methods: We utilized a TaxR MCF7 model enriched for CSCs. The mouse mammary intraductal (MIND) model was used to assess tumor growth and metastasis. We integrated RNA-seq, ATAC-seq, and CUT&RUN (targeting PELP1, SRC-3, ER, and PR) to characterize the epigenomic landscape. Phenotypic validation was performed using tumorsphere assays and siRNA-mediated knockdown. Results: In vivo studies showed that TaxR MIND xenografts do not increase primary tumor burden, but do exhibit increased circulating tumor cells, indicative of higher metastatic potential. RNA-seq of TaxR CSC-enriched tumorspheres revealed upregulation of genes associated with paclitaxel resistance (e.g., ABC transporters, tubulins, Hippo signaling). Based on these genes, we identified a 20-gene signature associated with decreased recurrence-free and overall survival in clinical datasets using KM Plotter. Comparison with cytoplasmic PELP1 models identified 114 overlapping genes linked to NR signaling, inflammatory response, and epithelial-mesenchymal transition. CUT&RUN profiling identified enriched chromatin co-occupancy between PELP1 and SRC-3 in TaxR cells at selective regulatory regions. In contrast, mapping of PR occupancy defined a unique and non-overlapping genomic landscape, independent of PELP1/SRC-3, and enriched in a putative STAT1/3/5 DNA motif, suggesting an alternative transcriptional program linked to CSCs. RPPA and mass cytometry analysis confirmed upregulation of PR and STAT3 proteins in TaxR cells. Functional assays showed that both PR and STAT3 knockdown significantly inhibited tumorsphere formation, confirming their role in maintaining the CSC population. Conclusions: Our findings suggest that PELP1 and SRC-3, in coordination with reprogrammed PR and STAT3 signaling, drive the epigenetic landscape of therapy-resistant ER+ breast cancer. This study identifies a critical coregulator axis promoting CSC expansion. Targeting these vulnerabilities offers a potential strategy to overcome therapy resistance and prevent metastasis.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "cancer biology",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772971v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 9,
-"hits": [
-"ATAC-seq",
-"CUT&RUN",
-"chromatin",
-"epigenetic*",
-"epigenom*"
-]
-},
-{
-"doi": "10.64898/2026.12.07.771844",
-"title": "Analysis of Epigenetic Clock Performance in Populations with Different Ethnicity",
-"authors": "Kalyakulina, A.; Yusipov, I.; Maximov, V.; Ryabikov, A.; Ivanchenko, M.; Malyutina, S.",
-"abstract": "DNA methylation-based aging measures are increasingly used to assess biological aging, but their performance may vary across datasets and populations, potentially affecting between-group comparisons. We evaluated 61 DNA methylation-based aging measures using whole-blood data from 545 participants belonging to Caucasian and Yakutian groups from 3 regions of Russia. We assessed the availability of required CpG sites and sensitivity to CpG-site filtering. For age-estimating clocks, we also evaluated chronological age prediction using correlation, prediction error, and systematic bias. Eighteen measures showed moderate or significant differences between unfiltered and filtered data, indicating variable technical robustness. Age prediction performance varied across clocks, with some showing substantial systematic bias despite strong correlations with chronological age. Between-group comparisons revealed heterogeneous patterns rather than a uniform trend of accelerated or decelerated aging. Among age-estimating clocks, Han and RetroelementAgeV2 showed pronounced group differences and relative robustness to filtering. SystemsAge revealed differences across physiological systems, particularly the musculoskeletal and immune systems. Among measures not expressed in years, HypoClock showed the strongest between-group difference and was relatively robust to filtering. Correlation patterns also differed between groups, whereas dimensionality reduction showed no clear group separation. The results illustrate that performance and applicability should be evaluated before using epigenetic measures for cross-population comparisons. Model selection should account for both biological relevance and sensitivity to data processing.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "genetics",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771844v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 6,
-"hits": [
-"DNA methylation",
-"epigenetic*"
-]
-},
-{
-"doi": "10.64898/2026.12.10.772974",
-"title": "A single-cell transcriptomic atlas of head and neck squamous cell carcinoma with human papillomavirus quantification",
-"authors": "Rahit, K. M. T. H.; An, J.; Mansi, M.; Hyun, J.; Li, C. H.; Bose, P.",
-"abstract": "Single-cell RNA-sequencing data for Head and neck squamous cell carcinoma (HNSCC) are scattered across several independent studies, each processed with a different pipeline, reference and annotation scheme, which makes cross-study analysis difficult to reproduce. We processed 388 publicly available HNSCC whole-transcriptome FASTQs from 218 patients from 13 public studies through one uniform, version-controlled reproducible pipeline. We used a customized human papillomavirus (HPV) reference genome to process all samples. Because the cohort spans HPV-positive and -negative tumours and the pipeline aligned to a hybrid reference, the resource also carries a per-cell viral-load layer that human-only references lack. Together, we present here a HPV-quantified single-cell transcriptomic data resources that provides the HNSCC research community harmonized per-sample count matrices, reconciled author-reported metadata, and an integrated resulting atlas of 1,586,161 cells from 310 samples with batch-corrected embeddings and a tissue-matched cell-type annotation with detailed technical validation. To our knowledge, this is the largest uniformly processed HNSCC single-cell resource designed for reuse and extension.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "cancer biology",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772974v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 6,
-"hits": [
-"single cell"
-]
-},
-{
-"doi": "10.64898/2026.12.09.772709",
-"title": "Aging induces expression of the innate immune regulator Irak3 in striatal D1 and D2 medium spiny neurons of mice: a single-cell transcriptomic analysis",
-"authors": "guo, s.; Song, Q.; Bruijnzeel, A.",
-"abstract": "Aging impairs movement, motivation, reward-based learning, and cognitive flexibility in humans. These brain functions depend in part on the medium spiny neurons (MSNs) of the striatum. Single-cell atlases of the aging mouse brain have so far reported few age-associated changes in these neurons. We reanalyzed the largest published aging atlas (Allen Institute), which compares adult (2 months) and aged (18 months) mice, at the animal level. This approach complements cell-level testing and was used to identify neuronal changes that are robust, cell type-specific, and reproducible. Counts were aggregated by animal and cell type and tested with DESeq2. Specificity was assessed across 201 neuronal groups. Findings were evaluated in independent single-nucleus, bulk, and spatial transcriptomic datasets, and cells were mapped to an adult spatial atlas. D1 and D2 MSNs of the ventral striatum showed an extensive, shared aging signature (1,310 and 897 genes; 5 adult and 5 aged animals; 99% concordant). The top-ranked of 13 MSN-specific genes was Irak3, which encodes IRAK-M, a negative regulator of Toll-like receptor and interleukin-1 signaling in immune cells. Irak3 expression increased 9-fold in D1 and 5-fold in D2 MSNs. Aging generally changes the level of genes that are already expressed in adult neurons. In contrast, Irak3 was the only one of 32,285 genes that met stringent criteria for low expression in adult and high expression in aged animals in both MSN types. Among neurons, only MSN groups showed this pattern. The increase replicated in MSN nuclei, in bulk caudate putamen, where it was evident by 12 months, and in tissue sections from 24 mice of both sexes. Sensitivity analyses suggested that anatomical sampling and processing day were unlikely to explain the observed increase. Within aged animals, Oprm1-positive MSNs showed a smaller aging signature and lower Irak3 expression than matched Oprm1-negative MSNs. Aging induces Irak3 in striatal MSNs, but not in cortical, hippocampal, midbrain dopaminergic, or striatal cholinergic neurons. In conclusion, this study shows an age-associated induction of the innate immune regulator Irak3 in striatal D1 and D2 MSNs, and among neurons this increase was specific to MSNs. Furthermore, the smaller aging signature in Oprm1-positive MSNs suggests that aging affects subpopulations of MSNs differently.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "neuroscience",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772709v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 5,
-"hits": [
-"single cell",
-"spatial transcriptomic*"
-]
-},
-{
-"doi": "10.64898/2026.12.07.771990",
-"title": "Mechanistic evidence of nucleosome engagement in fusion-positive rhabdomyosarcoma",
-"authors": "Karunanayake, C.; Statmore, H.; Akbari, E.; Versosky, T. J.; Gao, Y.; Meng, Z.; Jamison, K. B.; Tallan, A.; Barr, F. G.; Poirier, M. G.; Tu, L.-C.; Stanton, B. Z.",
-"abstract": "Rhabdomyosarcoma (RMS) is a family of pediatric soft tissue cancers. Fusion-Positive RMS (FP-RMS) is an aggressive subtype frequently driven by an in-frame chimera between two master regulatory transcription factors (TFs); the DNA-binding domain of PAX3 is joined to the activator domain of FOXO1, forming PAX3::FOXO1. We sought to understand mechanisms of PAX3::FOXO1's chromatin invasion, given that this chimera arises from families of TFs that can target nucleosomes. We find that PAX3::FOXO1 can engage mononucleosomes as a pioneer, consistent with recognition of both open and closed chromatin. We integrate synthetic epigenetics, biophysics, and nucleosome spike-in proteomics to investigate pioneer activity of PAX3::FOXO1. Through DNA-Electrophoretic Mobility Shift Assays, we report new evidence of PAX3::FOXO1's targeting of nucleosome-free regions via high complexity conjoined homeodomain (HD) and paired domain (PD) composite DNA motifs. By preserving naturally occurring post-translational modifications (PTMs) that provide the cellular context, we uncover patterns of the fusion's PTMs and cooperative factors at the nucleosome interface. Our validation of these findings across multiple model systems, including purified PAX3::FOXO1, iteratively supports these nucleosome engagement mechanisms. Together, we provide new mechanistic insights into how PAX3::FOXO1 engages nucleosomes prior to increased chromatin accessibility.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "cancer biology",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771990v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 4,
-"hits": [
-"chromatin",
-"epigenetic*"
-]
-},
-{
-"doi": "10.64898/2026.12.10.772914",
-"title": "Distinct Developmental Activities of Mmp13 Cis-Regulatory Elements Reveal a Compact Bone-Associated Enhancer and a Broadly Active Distal Regulatory Region",
-"authors": "AlSalhi, S. I.; Alhashmi, M.; Liu, K.; Bou-Gharios, G.",
-"abstract": "Matrix metalloproteinase 13 (MMP13) contributes to extracellular matrix remodelling during skeletal development, particularly during chondrocyte maturation and endochondral ossification. Although distal regulatory elements associated with Mmp13 transcription have been characterised in cultured osteoblastic cells, their spatial activities during embryonic development remain largely unexplored. Here, we investigated the developmental regulatory landscape of the mouse Mmp13 locus by integrating evolutionary conservation, ENCODE histone modification profiles from E14.5 mouse limb tissue, and previously published RUNX2 occupancy data. The proximal promoter and distal regulatory regions located approximately 10, 19, 20 and 30 kb upstream of the transcription start site were examined using reporter assays in MC3T3-E1, NIH3T3 and SW1353 cells and HSP68-LacZ reporter constructs in E15.5 transient transgenic mouse embryos. The tested sequences exhibited distinct activities across cultured cell types and developing tissues. Progressive reduction of the -20 kb regulatory region from S to M and W preserved a predominantly bone-associated reporter expression pattern. Notably, the 383 bp W fragment retained characteristic skeletal reporter expression in all four independent transgenic embryos examined. In contrast, the newly characterised 307 bp -19 kb region D, associated with H3K4me1, H3K4me3 and H3K27ac signals in embryonic limb tissue and RUNX2 occupancy in osteoblastic cells, directed broader skeletal and non-skeletal reporter expression despite relatively low activity in vitro. The truncated -30 kb fragment, retaining only the more distal of two putative RUNX2-binding sites, exhibited substantial activity in cultured cells but limited skeletal reporter activity at E15.5. Together, these findings reveal distinct developmental regulatory properties among distal Mmp13 sequences, identify a compact bone-associated enhancer and highlight the importance of sequence composition and developmental context in determining spatial regulatory activity.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "developmental biology",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772914v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 4,
-"hits": [
-"cis-regulatory",
-"histone modification*"
-]
-},
-{
-"doi": "10.64898/2026.12.10.772900",
-"title": "STAG2-cohesin maintains enhancer coherence",
-"authors": "Chen, Y.; Xu, J. J.; Zhan, Y.; Alija, B.; Scoca, V.; Deng, R.; Stewart, E.; Sudunagunta, V.; Fernando, S.; Song, A.; Chatzis, K.; Sherlock, M.; Pantazi, J.; Ruje, L.; Mamayusupova, H.; Teif, V. B.; Pietras, E.; Koche, R.; Viny, A. D.",
-"abstract": "Enhancers are defined by multiple chromatin features, yet whether these function independently or collectively as a unified regulatory state remains unknown. Here, we identify enhancer coherence, a coordinated enhancer state linking chromatin accessibility, histone acetylation, and DNA methylation. Using integrated multiomic profiling across hematopoietic differentiation, we find that loss of the cohesin subunit STAG2 disrupts enhancer coherence despite limited effects on chromosome organization. Enhancer coherence is concentrated in primitive hematopoietic populations, organized into sequence-defined regulatory modules, and preferentially engages stem-cell transcriptional programs. One coherence module links enhancer organization to inflammatory signaling and is sensitive to STAG2 loss, resulting in attenuated IL-1-responsive transcriptional programs and suppression of IL1RAP- and IL18R1-associated networks in STAG2-mutant AML. Restoration of STAG2 re-establishes coherence-associated enhancer states. These findings identify enhancer coherence as a previously unrecognized layer of epigenomic regulation and reveal that cohesin preserves cell identity through maintenance of coordinated enhancer states.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "genomics",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772900v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 4,
-"hits": [
-"DNA methylation",
-"chromatin",
-"epigenom*"
-]
-},
-{
-"doi": "10.64898/2026.12.10.772077",
-"title": "Genotype-resolved single-cell transcriptomics reveals context-dependent effects of genetic variants",
-"authors": "Yang, H.; Chen, X.; Zhu, J.; Wu, W.; Sun, Y.; Gerwein, J.; Beaman, C.; Ye, Z.; Shen, Y.",
-"abstract": "Human genetic studies have identified a rapidly growing number of genes and genetic variants associated with human diseases and traits. Translating these genetic discoveries into biological mechanisms requires systematic functional characterization of the implicated variants. Variants within the same gene or regulatory element can exert heterogeneous and context-dependent effects, necessitating characterization of individual variants in biologically relevant cell types. Yet most functional studies interrogate relatively few variants or limited phenotypes, failing to capture the diverse consequences of genetic variation. Here, we developed Genotype-Resolved Individual-cell Transcriptomics (GRIT-seq), a scalable and cost-effective approach that enables genotype-resolved single-cell transcriptomic profiling with a standard droplet digital PCR (ddPCR) platform. By coupling GRIT-seq with prime editing, we directly linked individual genetic variants to their transcriptional consequences. Applying this approach to disease-associated coding and noncoding variants revealed variant-specific and cellular-context-dependent effects, including regulatory effects of schizophrenia-associated noncoding variants that emerged specifically upon neuronal differentiation. In addition, rare variants in SETD1A, a major schizophrenia risk gene, exhibited distinct effects on neuronal states and transcriptional programs, underscoring the importance of resolving variant effects individually. Together, these results establish GRIT-seq as an accessible and scalable framework for mapping genetic variation to cellular function, enabling systematic, context-resolved functional annotation of human genetic variation and helping bridge the gap between genetic discovery and biological mechanism.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "genomics",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772077v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 4,
-"hits": [
-"single cell"
-]
-},
-{
-"doi": "10.64898/2026.12.09.772618",
-"title": "Alignment-aware spatial inference of differential expression across tissue sections with MAISE",
-"authors": "Zhao, Q.; Greenwood, C. M. T.; Zhang, Q.",
-"abstract": "Spatial transcriptomics can localize where gene expression differs between biological conditions, but such comparisons require registering tissue sections to a common frame. Since alignment error arises from an estimated spatial transformation, it is correlated across neighboring locations and is not attenuated by local smoothing. Therefore, inference conditional on the aligned coordinates understates the standard error of a local condition effect, and the shortfall grows where that effect varies more rapidly across space. Here we present MAISE (Multi-section Alignment-aware Inference of Spatial Effects), a two-stage method that treats alignment error as Berkson measurement error and carries it into spatially resolved differential expression analysis. MAISE registers sections with a conditional variational autoencoder, returns a covariance for each aligned coordinate, and flags locations it cannot match in the other section. MAISE then fits a spatially varying coefficient model with covariates for condition, library size, cell-type composition and segmented cell volume, and reports a standard error that adds the alignment contribution to the sampling contribution. In simulations, the gene-level false discovery proportion is 0.601 when alignment error is ignored and close to the nominal 0.05 when it is propagated. We apply MAISE to MERFISH sections from a Ts65Dn model of Down syndrome and to Visium sections from a 5xFAD model of Alzheimer's disease. In the Ts65Dn comparison, all nine triplicated positive-control genes show positive disease-associated effects after covariate adjustment but not before, and interferon receptor and interferon-stimulated genes show their strongest increases near the subventricular zone.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "bioinformatics",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772618v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 4,
-"hits": [
-"MERFISH",
-"Visium",
-"spatial transcriptomic*",
-"spatially resolved"
-]
-},
-{
-"doi": "10.64898/2026.12.10.773013",
-"title": "Adaptive Resistance to EGFR Inhibition Reveals a SMARCA4 Dependency in Glioblastoma",
-"authors": "Zhao, H.; Chen, H.; Zhou, J.; Dashora, H.; Xiong, L.; Dutt, H.; Rahman, A.; Ngoc, T. M.; Shah, S.; Maclowry, L.; Pandi, R. R.; Huang, Z.; Bao, S.; Romigh, T.; Wang, N.; Coker, J.; Stauffer, S.; Yu, J.; Xie, L.",
-"abstract": "How cancer cells escape oncogene addiction and acquire new molecular dependencies during therapeutic adaptation remains poorly understood. In glioblastoma, EGFR amplification, frequently occuring on extrachromosomal DNA, promotes malignancy while paradoxically confers heightened sensitivity to EGFR inhibition. Prolonged EGFR inhibitor treatment produces resistant populations with rewired transcriptional and epigenetic states. Unbiased pharmacological screen followed by genetic perturbation identify a selective dependency on the SWI/SNF chromatin remodeler SMARCA4 in resistant cells. Acquired resistance is accompanied by extensive redistribution of SMARCA4 chromatin occupancy, while acute SMARCA4 degradation compromised accessibility at resistance-associated regulatory regions. Integrative genomic and functional analysis identify TCF4 as a resistance-associated transcription factor that converges with SMARCA4 at shared regulatory elements. Notably, SMARCA4 disruption preferentially impaired resistant cells, whereas combined EGFR and SMARCA4 targeting enhances therapeutic responses in treatment-naive cells. Together, these findings reveal how therapeutic adaptation reshapes cellular dependencies and identify an actionable chromatin remodeling vulnerability to improve therapeutic targeting.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "cancer biology",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773013v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 4,
-"hits": [
-"chromatin",
-"epigenetic*"
-]
-},
-{
-"doi": "10.64898/2026.12.07.771923",
-"title": "Single-Cell and Multi-Omics Analyses Reveals Cellular Basis of Monoterpene Indole Alkaloid Accumulation in Mitragyna speciosa",
-"authors": "Ransden, K. E.; Laforest, L. C.; Pereira, W. J.; Ramachandria, P.; Greenhalgh, C. J.; Dervinis, C.; Kanumuri, S. R. R.; Balmant, K. M.; Sharma, A.; Prentice, B. M.; McCurdy, C. R.; Nadakuduti, S. S.",
-"abstract": "Mitragyna speciosa (kratom), a Rubiaceae tree species, produces over 50 monoterpene indole alkaloids (MIAs) with pharmaceutical potential, including mitragynine, currently undergoing Phase I clinical evaluation for opioid use disorder. We constructed a high-quality, near telomere-to-telomere de novo genome assembly for M. speciosa, revealing a complex landscape of putative MIA biosynthetic hotspots across the genome and the evolutionary origins of an extended MIA biosynthetic gene cluster. We integrated targeted MIA profiling across six tissues with bulk RNA-seq and performed gene-MIA correlation analysis to associate gene expression patterns with metabolite accumulation profiles. Furthermore, we generated single-nuclei RNA-sequencing data from young leaves of M. speciosa to define the cellular organization of MIA biosynthesis. Cell-type-resolved expression profiles revealed spatial compartmentalization of MIA biosynthesis with seco-iridoid genes enriched in internal phloem-associated parenchyma cells, early MIA genes in the epidermis, and late MIA genes broadly expressed across both mesophyll and epidermal cells, contrasting with the idioblast-localized late-stage MIA biosynthesis observed in Catharanthus roseus. Matrix-assisted laser desorption/ionization (MALDI) imaging mass spectrometry resolved the spatial and temporal distribution of targeted MIAs in leaves and stems. Using high-dimensional weighted gene co-expression network analysis, we identified three transcriptional programs broadly associated with MIA biosynthesis. We also constructed an expanded gene regulatory network that uncovered candidate transcriptional regulators and previously uncharacterized genes linked to MIA metabolism. Metabolic fingerprinting revealed methoxylated upstream MIA precursors providing new insight into the biosynthetic origin of methoxylated MIAs. As a community resource, these multi-omic datasets have been integrated into a web application providing a unified framework for investigating the genetic and biochemical basis of MIA biosynthesis.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "plant biology",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771923v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 3,
-"hits": [
-"single cell"
-]
-},
-{
-"doi": "10.64898/2026.12.10.773033",
-"title": "Cell type-specific decoding of microenvironmental signaling in mammalian heart regeneration",
-"authors": "Miriyala, S.; Padilla, E. T.; Berg, K.; Yee, D. J.; Cui, M.",
-"abstract": "Regeneration requires coordinated responses across diverse cell types to restore tissue structure and function. Signaling networks are essential for cellular communication, yet how they are integrated within the injury microenvironment to produce coherent tissue-level repair remains poorly understood. Here, we show that regeneration is driven by cell type-specific decoding of a shared signaling environment. Using spatial transcriptomics, we identify the injury border zone as a signaling niche that coordinates repair in regenerating neonatal mouse hearts. To systematically interrogate these signals, we develop Single-Cell REgenerative Environmental Mapping by sequencing (SCREEM-seq), which combines multicellular perturbation with single-cell transcriptomic readouts. We find that many regeneration-associated ligands elicit broad transcriptional responses across cardiac cell populations but drive distinct, cell type-specific regenerative phenotypes. Notably, immune-derived factors, including Osm, IL-17a, and Ccl24, selectively promote cardiomyocyte proliferation, suppress fibroblast activation, and enhance endothelial angiogenesis, respectively. Combinatorial delivery of these signals enhances cardiac repair in non-regenerative hearts in vivo. Together, our findings demonstrate that tissue repair emerges from coordinated, multi-lineage responses to a shared signaling landscape and establish a framework for decoding microenvironmental control of regeneration.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "developmental biology",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773033v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 3,
-"hits": [
-"single cell",
-"spatial transcriptomic*"
-]
-},
-{
-"doi": "10.64898/2026.12.11.773359",
-"title": "Transposable elements alter the variability rather than the mean of adjacent gene expression in Drosophila",
-"authors": "Guo, R.; Shukla, H. G.; Lee, G. Y.",
-"abstract": "Transposable elements (TEs) are widespread genomic parasites whose activity is commonly suppressed by host-directed enrichment of repressive epigenetic marks. While this epigenetic silencing prevents TE replication, repressive marks at silenced TEs frequently spread into adjacent sequences, impairing host fitness across diverse organisms. Intriguingly, studies have found no consistent reduction in the expression level of genes near silenced TEs, raising the question of where the fitness cost of this inadvertent spreading of repressive marks originates. Because the spreading of the same repressive marks from constitutive heterochromatin is known to be stochastic and differs between cells, we hypothesized that this TE-mediated effect instead increases cell-to-cell variability in the expression (expression noise) of adjacent genes, thereby impairing host fitness. Using single-nucleus transcriptomic data from Drosophila adult tissues in the Fly Cell Atlas, we compared the expression mean and noise of genes near and far from TEs. Consistent with bulk-transcriptomic studies, TEs were not associated with reduced mean expression. In contrast, genes near TEs consistently showed higher expression noise across tissues and cell types. This effect was stronger for RNA-based TEs known to induce more extensive spreading of repressive marks, suggesting an epigenetic origin. Moreover, evolutionarily young TEs were associated with larger increases in the expression noise of neighboring genes, indicating selection against TE-mediated increases in expression noise. Together, our findings suggest that TE-associated epigenetic effects may destabilize nearby gene expression without reducing its mean, highlighting increased expression noise as an underappreciated consequence of TE insertions and a potential target of selection.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "genomics",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773359v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 3,
-"hits": [
-"epigenetic*"
-]
-},
-{
-"doi": "10.64898/2026.12.10.772937",
-"title": "Enhancer network remodeling sustains developmental transcriptional programs and reveals a CDK7 vulnerability in therapy resistant medulloblastoma.",
-"authors": "Smart, K.; Wang, D.; Liu, T.; Grandvallet-Contreras, J.; Phang, T.; Bompada, P.; Dahl, N.; Vibhakar, R.; veo, b.",
-"abstract": "Background. Acquired resistance limits the therapeutic potential of targeting replication stress in MYC-driven Group 3 medulloblastoma, yet the adaptive mechanisms that sustain resistant cells remain poorly understood. Methods. To examine the dependencies retained by cells that survive sustained therapeutic exposure by exploiting MYC-associated replication stress with the WEE1 inhibitor AZD1775. To define these mechanisms and associated vulnerabilities, we established models of resistance to AZD1775 and integrated transcriptomic and chromatin-contact profiling with analyses of recurrent patient tumors. Results. These analyses revealed reprogramming toward a progenitor_photoreceptor transcriptional state that overlaps with the expression program enriched in recurrent patient tumors. Despite broad preservation of CTCF-associated chromatin domain organization, H3K27ac HiChIP revealed remodeling of enhancer interactions and regulatory hubs associated with developmental gene programs. A genetic screen identified CDK7 as a therapeutic vulnerability candidate. CDK7 inhibition, in combination with AZD1775, suppressed cell growth and self-renewal and increased apoptosis. Treatment with the CDK7 inhibitor THZ1 minimized RNA polymerase II occupancy at distal regulatory elements, collapsing the resistant gene expression program. Conclusions. These findings demonstrate that WEE1 inhibitor resistance is associated with developmental reprogramming and enhancer remodeling within a conserved chromatin architecture, while retaining a therapeutically exploitable dependence on CDK7-regulated transcription.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "cancer biology",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772937v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 3,
-"hits": [
-"chromatin"
-]
-},
-{
-"doi": "10.64898/2026.12.08.772446",
-"title": "Compartmentalization of Epstein-Barr virus-associated immunity in multiple sclerosis",
-"authors": "Asiaee, A.; Kaskow, B.; Kermode, A. G.; Phillips, E. J.; Mallal, S. A.",
-"abstract": "Epstein-Barr virus infection precedes nearly all cases of multiple sclerosis, yet lifelong viral persistence rarely culminates in neurological disease. How the immune mechanisms governing viral containment relate to those underlying clinical relapse and intrathecal inflammation remains poorly understood. We integrated 10 publicly available human datasets encompassing population-scale immunogenetics and viral serology, longitudinal B-cell transcriptomes, paired blood and cerebrospinal fluid single-cell profiles, and T-cell receptor repertoires. Analyses accounted for sequencing-platform confounding, unequal repertoire sampling depth, and selection bias in antigen-stimulation assays. Across eight Epstein-Barr virus-to-multiple sclerosis biobank pairings, human leukocyte antigen (HLA) class I HLA-A associations with blood viral DNA and disease susceptibility were concordant, largely anchored by protective HLA-A*02:01. In contrast, the major disease-associated class II alleles HLA-DRB1*15:01 and HLA-DQB1*06:02 conferred susceptibility with little corresponding increase in circulating viral DNA. Across 22 class II alleles, viral DNA associations correlated positively with antibodies against lytic capsid antigens yet negatively with antibodies against latent Epstein-Barr nuclear antigen 1 (latent minus lytic correlation difference, -0.995; adjusted P = 0.0047). In longitudinal samples collected within 90 days before relapse, circulating B cells upregulated costimulatory and survival programs in 16 of 18 patients alongside increased classical class I gene expression. Single-cell blood B-cell analyses distinguished CD11c-high activated memory B cells enriched for costimulatory molecules from atypical B cells enriched for multiple sclerosis genetic susceptibility genes. Both patients and controls exhibited a GZMK- and CXCR6-associated T-cell surveillance program in cerebrospinal fluid. However, patients with multiple sclerosis or clinically isolated syndrome exhibited higher intrathecal CD4+ T-cell expression of B-cell-helping genes (ICOS, PDCD1, and CXCL13). In parallel, patient cerebrospinal fluid showed higher myeloid HLA class II expression alongside lower border-associated macrophage proportions. Depth-matched repertoire analysis identified intrathecal CD4+ clonal expansion relative to paired blood, while publicly documented Epstein-Barr virus-specific T-cell receptors matched only five of 3,198 cerebrospinal fluid CD8+ T cells. These findings support a compartmentalized model of Epstein-Barr virus-associated multiple sclerosis in which genetic determinants of viral containment are partly distinct from immune programs associated with relapse and intrathecal inflammation. Peripheral B-cell costimulation and intrathecal CD4+ helper and myeloid antigen-presentation programs emerge as candidate biomarkers for longitudinal disease monitoring and prospective mechanistic trials.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "immunology",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772446v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 2,
-"hits": [
-"single cell"
-]
-},
-{
-"doi": "10.64898/2026.12.08.772203",
-"title": "Spatial recompartmentalization of the post-septic liver primes early fibrogenic remodeling",
-"authors": "Liu, N.; Khatri, D.; Albadry, M.; Sommerfeld, O.; Dahmen, U.; Villacorta, L.; Benes, V.; Gassler, N.; Bauer, M.; Figge, M. T.; Donertas, H. M.; Press, A. T.",
-"abstract": "Background and aims: Sepsis can trigger persistent liver dysfunction beyond the acute infectious phase, but the spatial mechanisms linking inflammation to maladaptive hepatic remodeling remain poorly defined. We hypothesized that polymicrobial sepsis disrupts canonical hepatic zonation and promotes localized fibroinflammatory remodeling during post-septic recovery. Approach and results: Using Visium spatial transcriptomics, we profiled liver from mice 7 days after infection, when bacterial clearance had been achieved but histologic injury and early fibrotic remodeling persisted (sham n = 3, sepsis n = 5). Sepsis was associated with a marked collapse of central-to-portal transcriptional zonation, including broad suppression of metabolic, homeostatic, and xenobiotic programs. Spatial deconvolution and co-expression analysis revealed pericentral hepatocyte depletion together with expansion of Kupffer cells, hepatic stellate cells, and other non-parenchymal populations. Pathways and ligand-receptor analyses showed a shift away from homeostatic and regenerative signaling, including attenuation of endothelial- and niche-derived Wnt interactions, toward inflammatory and pro-fibrotic communication networks enriched for Spp1-, TGF-{beta}-, and matrix-associated signaling. These changes localized to distinct periportal and pericentral remodeling niches, indicating coordinated spatial rewiring of the post-septic liver microenvironment. Conclusions: Polymicrobial sepsis persistently reprograms the hepatic lobule after microbiologic clearance, displacing normal metabolic zonation with spatially organized inflammatory and fibrogenic signaling states. These findings provide a spatial framework for post-septic liver remodeling and identify candidate intercellular pathways that may contribute to maladaptive hepatic repair.",
-"date": "2026-12-12",
-"version": 1,
-"source": "bioRxiv",
-"category": "molecular biology",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772203v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 2,
-"hits": [
-"Visium",
-"spatial transcriptomic*"
 ]
 }
 ]
