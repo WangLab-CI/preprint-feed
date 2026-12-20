@@ -1,5 +1,208 @@
 [
 {
+"doi": "10.64898/2026.12.13.773755",
+"title": "A learnable generalization of pseudobulking for single-cell RNA-seq",
+"authors": "Untalan, M. Z. G.; Ding, J.; Vasconcellos Vargas, D.",
+"abstract": "Single-cell RNA sequencing (scRNA-seq) profiles describe the transcriptomic states of individual cells. Comparing these states reveals differences in transcriptional programs, which shows how cells behave, become diseased, recover and respond to their environment. However, these profiles are noisy, so profile denoising and pseudobulking are routinely used to make them more reliable. Here we present a new way of denoising profiles that combines these approaches: a model-based approach to pseudobulking that uses multiple observations to construct a higher-quality profile. This approach achieves the quality of many-cell pseudobulks from a fraction of the cells. It also gives generally better results in pathway enrichment and differential expression analyses at low cell and donor counts. Our results demonstrate a new kind of model that combines single-profile denoising with multi-profile pseudobulking.",
+"date": "2026-12-20",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773755v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 5,
+"hits": [
+"scRNA-seq",
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.18.775034",
+"title": "CORE-QTL: A Statistical Framework for Single-cell Co-expression QTL Mapping",
+"authors": "Liu, Y.; Zhang, J.; Su, C.",
+"abstract": "Increasing evidence suggests that genetic variants identified through genome-wide association studies (GWAS) influence disease risk by altering gene networks in specific cell types. Single-cell RNA-seq (scRNA-seq) enables co-expression quantitative trait loci (co-eQTL) analysis to identify such effects, but these analyses are challenged by the high technical noise, strong within-individual correlations, and the extreme computational demands from genome-wide testing. Here, we present CORE-QTL, a flexible statistical framework that identifies genetic effects on gene co-expression using a latent-variable model estimated with generalized estimating equations. This method accommodates technical noise and within-individual correlations, and is computationally efficient for genome-wide applications. In evaluations based on real data, CORE-QTL demonstrates better Type I error control and increased statistical power compared to existing methods, while maintaining low computational cost. Applied to scRNA-seq brain data from an Alzheimer's disease (AD) cohort, CORE-QTL provides new evidence for microglia-specific regulatory mechanisms underlying multiple AD GWAS variants. Notably, rs72824905 may influence intracellular calcium signaling, while rs4985556 may influence JAK/STAT signaling through regulation of IL-34 abundance in microglia.",
+"date": "2026-12-19",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775034v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 6,
+"hits": [
+"scRNA-seq",
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.12.772323",
+"title": "Spatial transcriptomics and hormone reporter imaging characterize adventitious root primordia in poplar",
+"authors": "Zhang, R.; Lu, X.; Chen, X.; Liu, J.; Minner, A.; Freeman, N. A.; Singh, A.; Petla, B. P.; Subramanian, S.; Mukhtar, S. M.; Liang, H.",
+"abstract": "Adventitious rooting enables vegetative propagation of poplar, yet how hormone responses and gene expression are organized within developing root primordia remains unclear. We used two-photon imaging to localize auxin and cytokinin reporter signals in Populus x euramericana 'Ogy'. In separate material, we used Stereo-seq to profile two stem sections, one at primordium formation and one at root emergence. The reporter signals partially overlapped in an imaged primordium, with the cytokinin-responsive signal extending farther toward its margin. Hormone-response scores varied within primordia, and cytokinin-response scores were below the section mean across most of the primordium at the formation stage. In both sections, 299 genes had higher expression and 254 had lower expression in primordia than in the remaining stem tissue. Loci annotated as SCARECROW, HCT and RSS3-like also met enrichment criteria in both sections when the cambial zone alone served as the reference. In each section, a larger proportion of bins showed S-like or G2/M-like transcriptional evidence inside the primordium than outside it. Among the auxin, cytokinin and abscisic acid response scores, the cytokinin score showed the strongest positive correlation with primordium pseudotime in each section. Pseudotime was also strongly associated with detection depth. In a separate assay, fluridone reduced rooting by an average of 19.22 percentage points relative to water controls across four repeats. These findings identify spatial differences in hormone responses and prioritize genes for functional studies of adventitious rooting in poplar.",
+"date": "2026-12-19",
+"version": 1,
+"source": "bioRxiv",
+"category": "plant biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.12.772323v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"Stereo-seq",
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.64898/2026.12.16.774533",
+"title": "Macrophage-fibroblast oncofetal hubs shape an immunosuppressive microenvironment in high-risk neuroblastoma",
+"authors": "Villar, J.; De la Calle FABREGAT, C.; ELSHAER, F.; GARDET, M.; MOREIRA, M.; Li, Z.; MADRANGE, L.; GONCALVES, L.; MAISONNEUVE, L.; CORNUOT, C.; KLOECKNER, B.; MARTIN, F.; MULDER, K.; PIRE, A.; GUERIN, F.; MUSSINI, C.; Berrebi, D.; SILVIN, A.; KHNEISSER, P.; Chan, J. K.; VALTEAU, D.; BERLANGA, P.; MINARD, V.; PASQUALINI, C.; GINHOUX, F.",
+"abstract": "Neuroblastoma is an embryonal pediatric malignancy characterized by marked clinical heterogeneity and an immunologically cold tumor microenvironment. Although macrophages and cancer-associated fibroblasts (CAFs) have been implicated in disease progression, the cellular and molecular interactions underlying their organization remain poorly understood. Here, we integrate single-cell RNA sequencing, spatial transcriptomics, multiplex immunofluorescence and functional assays to characterize the stromal and myeloid landscape of neuroblastoma in relation to fetal adrenal development. We uncover a previously unrecognized spatial segregation of macrophage subsets within the adrenal tumor microenvironment and identify a stromal niche formed by C1q-expressing monocyte-derived macrophages and POSTN+ CAFs displaying oncofetal features, that is markedly expanded in high-risk patients. Cell communication analyses identify CSF-1 and TIMP1 as candidate mediators of fibroblast to macrophage signaling, supported by their expression and spatial organization in tumor tissues. We further identify tumor-derived developmental ligands potentially involved in stromal reprogramming and demonstrate that neuroblastoma secretome induces POSTN+ CAF-associated transcriptional program. Finally, increased estimated POSTN+ CAF abundance is independently associated with poor event-free survival in an independent neuroblastoma cohort. Together, our findings suggest that neuroblastoma co-opts developmental programs to establish macrophage-fibroblast niches associated with aggressive disease.",
+"date": "2026-12-19",
+"version": 1,
+"source": "bioRxiv",
+"category": "immunology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774533v1",
+"topics": [
+"Cancer genomics",
+"Single-cell & spatial"
+],
+"topics_short": [
+"Cancer",
+"Single-cell"
+],
+"slugs": [
+"cancer-genomics",
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"single cell",
+"spatial transcriptomic*",
+"tumo* microenvironment"
+]
+},
+{
+"doi": "10.64898/2026.12.13.772483",
+"title": "Mechanistically distinct chromatinopathies converge on hypomethylated regulatory elements",
+"authors": "Sevinc, K.",
+"abstract": "Chromatinopathies are neurodevelopmental syndromes caused by pathogenic variants in genes that write, erase, read or remodel chromatin. Each has been characterised through a DNA-methylation episignature built to discriminate it from the others, so whether they also share a common methylation state, and at which class of regulatory element, has not been tested directly in patients. I reprocessed seven public cohorts from raw intensities through one pipeline, assembling 360,650 probes across 324 samples, and compared four syndromes with same-study controls. Convergence proved narrow and strictly one-directional: 242 probes were hypomethylated in at least three of four syndromes and four in all four, while none was hypermethylated in three or more; across 1,000 permutations at most seven did. The signature was absent in idiopathic autism from the same cohort, yet partially present in 16p11.2 deletion, a non-chromatin copy-number disorder that also causes overgrowth. Convergent probes were enriched 2.94-fold in the poised promoter state of embryonic stem cells and depleted at active promoters, with no partially-methylated-domain sequence context. In an isogenic embryonic stem cell panel the same probes moved down under DNMT3A and NSD1 loss of function and up under DNMT3A gain of function. In three chromatinopathies that took no part in defining the set; ADNP syndrome, Kabuki syndrome and KMT2B-related dystonia, the last two assayed by bisulfite sequencing an adjustment-robust 45-probe core separated cases from controls in the predicted hypomethylated direction, while the permissive 242-probe set did not. Both probe sets and genome-wide summary statistics are provided.",
+"date": "2026-12-19",
+"version": 1,
+"source": "bioRxiv",
+"category": "genomics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.13.772483v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 3,
+"hits": [
+"DNA methylation",
+"chromatin"
+]
+},
+{
+"doi": "10.64898/2026.12.17.774758",
+"title": "Chromosomal instability and genomic evolution in gastrointestinal stromal tumors",
+"authors": "Gomez-Peregrina, D.; Aguirre-Carrillo, J. A.; Arbones, M.; Sobczuk, P.; Guscott, M. A.; Kremlyakova, Y.; Conchillo, L.; Romandini, D.; Rosell, J.; Garcia-Valverde, A.; Bauer, S.; Colombo, C.; Dufresne, A.; Rutkowski, P.; Schoffski, P.; Boye, K.; Gut, M.; Parra, G.; Morgan, C. C.; Valverde, C.; Castro-Boix, S.; Landolfi, S.; Mayor-Ruiz, C.; Stephan-Otto Attolini, C.; Fletcher, J. A.; Martinez-Jimenez, F.; Cortes-Ciriano, I.; Espejo Valle-Inclan, J.; Pillay, N.; McClelland, S. E.; Serrano, C.",
+"abstract": "Chromosomal instability (CIN) fuels cancer evolution, but its role in oncogene-driven tumors with relatively simple genomes remains poorly understood. Gastrointestinal stromal tumor (GIST) is defined by KIT or PDGFRA dependency, low mutational burden and relatively simple karyotypes. In a clinically annotated multi-omic cohort of 148 biopsies spanning the entire spectrum of GIST clinical evolution, we uncovered pervasive chromosomal alterations associated with impaired patient outcomes. Initial near-diploid tumors accumulated loss of heterozygosity (LOH) prior to whole genome duplication (WGD), which was followed by additional numerical and structural alterations, including chromothripsis, while preserving pre-WGD LOH architecture, resulting in a distinctive loss-dominant cytogenetic model of tumor progression. Single-cell clonal evolution experiments and mitotic phenotyping demonstrated ongoing CIN and rapid karyotypic diversification, while paired biopsies suggested CIN-mediated evolution under tyrosine kinase inhibitor exposure in a subset of cases. Together, these findings establish CIN as a complementary evolutionary force alongside KIT/PDGFRA dependence.",
+"date": "2026-12-19",
+"version": 1,
+"source": "bioRxiv",
+"category": "cancer biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774758v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 2,
+"hits": [
+"cancer evolution",
+"clonal evolution"
+]
+},
+{
+"doi": "10.64898/2026.12.12.773536",
+"title": "PCTE-Bench provides an experimental reference for evaluating plant cell-type annotations.",
+"authors": "Yawar, K. A.; Yang, X.; Martin, S.; Li, M.; Abraham, P. E.; Weston, D. J.; Tuskan, G. A.",
+"abstract": "Interpreting a plant single-cell gene expression atlas requires assigning cell-type identities to its cells. Computational annotation methods are often evaluated by comparing their predicted cell-type labels with existing annotations from the same atlases used to develop or train them. Reusing these atlases for evaluation can introduce circularity, inflating apparent accuracy without establishing whether the predicted identities are biologically correct. Decades of wet-lab experiments, including RNA in-situ hybridization, promoter-reporter fusions, protein fusions, and immunolocalization, provide an independent reference, but these results are dispersed across thousands of papers. To address this issue, we developed PCTE-Bench, a versioned reference of 4,077 experimental evidence records covering 1,418 genes from 979 open-access papers. Each record links the observation to a genome identifier, one or more Plant Ontology terms, and the source paper. We used PCTE-Bench to evaluate 192 annotations of 12 root single-cell or single-nucleus datasets. Across six Arabidopsis datasets, pretrained plant annotators, classical label transfer, marker-based annotation, and published cell-type labels showed similar agreement with the reference. Agreement was higher for known cell-type marker genes than for other genes (mean agreement scores of 0.81 vs. 0.55 on a 0-1 rank scale, where 0.5 is expected by chance), and for in-situ hybridization evidence than for promoter-reporter evidence. PCTE-Bench provides a framework for evaluating cell-type annotations against independent experimental evidence, complementing benchmarks based on existing atlas labels. These comparisons may inform the development of predictive cellular models and cell biodesign.",
+"date": "2026-12-19",
+"version": 1,
+"source": "bioRxiv",
+"category": "plant biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773536v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.18.774921",
+"title": "The molecular underpinnings of a novel phagocyte in the nudibranch Berghia stephanieae (A. Valdes, 2005)",
+"authors": "Lopez-Anido, R. N.; de Oliveira Saad, L.; McGibbon, C.; Attenborough, T.; Rawlinson, K. A.; Reddien, P. W.; Goodheart, J. A.",
+"abstract": "Cellular diversification drives the diversity of life, yet we are only beginning to understand how new cell types arise. Cnidophages are novel cells found in nudibranch sea slugs that steal cnidarian stinging organelles (nematocysts). The ability to specifically engulf nematocysts suggests that cnidophages are modified phagocytes (cells specialized for phagocytosis). However, little is known about how cnidophages carry out their novel function or their transcriptomic similarity to other more conserved phagocytes, such as digestive cells and circulating immune cells. Using single-cell RNA sequencing and spatial transcriptomics in the nudibranch Berghia stephanieae, we reveal the transcriptome of cnidophages and show that they are most similar to a subpopulation of digestive phagocytes. Cnidophages significantly overexpressed two pattern recognition receptors (Mrc1 and vWFC) and multiple solute transporters that are likely used to identify and maintain nematocysts. We also found that digestive phagocytes, including ones most similar to cnidophages, express numerous genes related to innate immunity, suggesting an immune function beyond digestion. Lastly, we identified proliferating cell populations that may give rise to both cnidophages and digestive phagocytes. These results demonstrate how phagocyte diversification can lead to the evolution of novel biology and expands our knowledge of how cells acquire new functions.",
+"date": "2026-12-19",
+"version": 1,
+"source": "bioRxiv",
+"category": "evolutionary biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774921v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"single cell",
+"spatial transcriptomic*"
+]
+},
+{
 "doi": "10.64898/2026.12.15.774305",
 "title": "scVarSim enables nucleotide-resolution simulation of single-cell transcriptomes",
 "authors": "Wang, W.; Yamamoto, R.; Li, J. J.; Xiao, X.",
