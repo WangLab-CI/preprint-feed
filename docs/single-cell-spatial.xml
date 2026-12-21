@@ -2,8 +2,29 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Single-cell &amp; spatial</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/single-cell-spatial.xml</id>
-<updated>2026-12-21T05:45:25Z</updated>
+<updated>2026-12-21T17:58:10Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/single-cell-spatial.xml"/>
+<entry>
+<title>Evidence-based reconstruction of cells and tissue domains from Visium HD resolves a tumour-specific signalling niche</title>
+<id>https://doi.org/10.64898/2026.12.12.773614</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.12.773614v1"/>
+<updated>2026-12-21T00:00:00Z</updated>
+<published>2026-12-21T00:00:00Z</published>
+<author><name>Islam, S</name></author>
+<category term="Single-cell &amp; spatial"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Single-cell &amp;amp; spatial&lt;/b&gt; — bioRxiv · bioinformatics&lt;/p&gt;&lt;p&gt;Islam, S&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: CODEX, Visium&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Background. Visium HD measures expression in 2 m bins, but cells rebuilt from them capture only a few hundred genes. How to rebuild and pool cells before inferring transcription factor (TF) activity, tissue domains or cell-cell communication is usually left to untested defaults. Methods. We developed hdbench, an open framework for whole Visium HD slides. It rebuilds cells from bins and pools them into spatial or expression-aware (SuperSpot) metaspots. It then scores each configuration against orthogonal references: pathology, immunofluorescence, CODEX and 7,052 hand-drawn nuclei. Read thinning isolates the effect of sequencing depth, and spatial-block bootstrap and permutation tests measure uncertainty. The benchmark spans five slides from three tissues and two laboratories, with a matched normal colon as control. Results. Pooling improved tissue-region prediction on every slide (+3 to +9 percentage points (pp) of balanced accuracy) and agreement with protein (PAX5-CD20, {rho} 0.35 to 0.43; CDX2-pan-cytokeratin, {rho} 0.43 to 0.55). Its cost in cell-type resolution scaled with depth: read thinning roughly halved the cost of {gamma} = 5 pooling (-8.6 to -3.7 pp in P5; -5.9 to -3.0 pp in P2). Expression-aware metaspots beat spatial pooling in 35 of 36 colorectal comparisons and raised BANKSY agreement with the pathologist from an NMI (normalised mutual information) of 0.63 to 0.76. For cell reconstruction, a StarDist threshold of 0.1-0.3 matched hand-drawn nuclei better than the Bin2cell default (F1 0.61 vs 0.49), and expanding StarDist nuclei by 4 m gave the most informative cells. Using a matched normal colon as control, hdbench resolved a tumour-specific SPP1[-&amp;amp;gt;]CD44 signal at the tumour edge (permutation p [&amp;amp;le;] 0.04). Conclusions. hdbench turns Visium HD processing choices into reference-backed decisions: expression-aware metaspots with pooling matched to sequencing depth, a StarDist threshold of 0.1-0.3 and 4 m nuclear expansion give the most faithful cells, domains and signalling maps, and new methods can be tested against the same references.&lt;/p&gt;</summary>
+</entry>
+<entry>
+<title>Uncertainty-calibrated single-cell surface proteomics prevents false discoveries and uncovers post-transcriptional uncoupling</title>
+<id>https://doi.org/10.64898/2026.12.13.773636</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.13.773636v1"/>
+<updated>2026-12-21T00:00:00Z</updated>
+<published>2026-12-21T00:00:00Z</published>
+<author><name>Jia, X</name></author>
+<category term="Single-cell &amp; spatial"/>
+<category term="Computational &amp; ML biology"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Single-cell &amp;amp; spatial · Computational &amp;amp; ML biology&lt;/b&gt; — bioRxiv · bioinformatics&lt;/p&gt;&lt;p&gt;Jia, X&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: foundation model*, single cell&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Cell-surface proteins govern immune recognition, tissue compartmentalization, and checkpoint signaling, yet most single-cell and spatial atlases profile only RNA. Deploying foundation models across tissues exposes three failures: pretrained translators collapse across platforms, frozen embeddings trail local regressions, and uncertified predictions inflate differential-protein false-discovery rates to 19%-35%. We introduce Simplex-Conformal ({Delta}-Conformal) calibration, a model-agnostic framework uniting an ambient-dimension-free minimax risk bound over per-antibody convex combinations with shift-adaptive conformal risk control. Across eight human cohorts (428,091 cells and pixels) and nine foundation models spanning four paradigms, simplex calibration improves 92.2% of transfers and cuts affine-aligned translator error by up to 61%. Under transcript sparsity, unlabeled manifold denoising captures nearly all cognate zero-shot signal, paired cis-chromatin buffers dropout, and protein-sequence attention adds only a modest cognate-absent floor. Under tissue, activation, and cross-site shifts, zero-label likelihood-ratio reweighting separates repairable covariate shift from staining drift, closed by ten target anchors or online updates without refitting. Across 3,736 human CRISPR perturbations, all architectures hit a shared biological ceiling, enabling conformal residuals (3.3-5.1x PR-AUC over single-gene RNA-ADT comparisons) to isolate CMTM6, IL2RA, and MED12 uncoupling while regime-matched gating suppresses false discoveries.&lt;/p&gt;</summary>
+</entry>
 <entry>
 <title>A learnable generalization of pseudobulking for single-cell RNA-seq</title>
 <id>https://doi.org/10.64898/2026.12.13.773755</id>

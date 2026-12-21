@@ -1,5 +1,164 @@
 [
 {
+"doi": "10.64898/2026.12.12.773614",
+"title": "Evidence-based reconstruction of cells and tissue domains from Visium HD resolves a tumour-specific signalling niche",
+"authors": "Islam, S.",
+"abstract": "Background. Visium HD measures expression in 2 m bins, but cells rebuilt from them capture only a few hundred genes. How to rebuild and pool cells before inferring transcription factor (TF) activity, tissue domains or cell-cell communication is usually left to untested defaults. Methods. We developed hdbench, an open framework for whole Visium HD slides. It rebuilds cells from bins and pools them into spatial or expression-aware (SuperSpot) metaspots. It then scores each configuration against orthogonal references: pathology, immunofluorescence, CODEX and 7,052 hand-drawn nuclei. Read thinning isolates the effect of sequencing depth, and spatial-block bootstrap and permutation tests measure uncertainty. The benchmark spans five slides from three tissues and two laboratories, with a matched normal colon as control. Results. Pooling improved tissue-region prediction on every slide (+3 to +9 percentage points (pp) of balanced accuracy) and agreement with protein (PAX5-CD20, {rho} 0.35 to 0.43; CDX2-pan-cytokeratin, {rho} 0.43 to 0.55). Its cost in cell-type resolution scaled with depth: read thinning roughly halved the cost of {gamma} = 5 pooling (-8.6 to -3.7 pp in P5; -5.9 to -3.0 pp in P2). Expression-aware metaspots beat spatial pooling in 35 of 36 colorectal comparisons and raised BANKSY agreement with the pathologist from an NMI (normalised mutual information) of 0.63 to 0.76. For cell reconstruction, a StarDist threshold of 0.1-0.3 matched hand-drawn nuclei better than the Bin2cell default (F1 0.61 vs 0.49), and expanding StarDist nuclei by 4 m gave the most informative cells. Using a matched normal colon as control, hdbench resolved a tumour-specific SPP1[-&gt;]CD44 signal at the tumour edge (permutation p [&le;] 0.04). Conclusions. hdbench turns Visium HD processing choices into reference-backed decisions: expression-aware metaspots with pooling matched to sequencing depth, a StarDist threshold of 0.1-0.3 and 4 m nuclear expansion give the most faithful cells, domains and signalling maps, and new methods can be tested against the same references.",
+"date": "2026-12-21",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773614v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 7,
+"hits": [
+"CODEX",
+"Visium"
+]
+},
+{
+"doi": "10.64898/2026.12.13.773636",
+"title": "Uncertainty-calibrated single-cell surface proteomics prevents false discoveries and uncovers post-transcriptional uncoupling",
+"authors": "Jia, X.",
+"abstract": "Cell-surface proteins govern immune recognition, tissue compartmentalization, and checkpoint signaling, yet most single-cell and spatial atlases profile only RNA. Deploying foundation models across tissues exposes three failures: pretrained translators collapse across platforms, frozen embeddings trail local regressions, and uncertified predictions inflate differential-protein false-discovery rates to 19%-35%. We introduce Simplex-Conformal ({Delta}-Conformal) calibration, a model-agnostic framework uniting an ambient-dimension-free minimax risk bound over per-antibody convex combinations with shift-adaptive conformal risk control. Across eight human cohorts (428,091 cells and pixels) and nine foundation models spanning four paradigms, simplex calibration improves 92.2% of transfers and cuts affine-aligned translator error by up to 61%. Under transcript sparsity, unlabeled manifold denoising captures nearly all cognate zero-shot signal, paired cis-chromatin buffers dropout, and protein-sequence attention adds only a modest cognate-absent floor. Under tissue, activation, and cross-site shifts, zero-label likelihood-ratio reweighting separates repairable covariate shift from staining drift, closed by ten target anchors or online updates without refitting. Across 3,736 human CRISPR perturbations, all architectures hit a shared biological ceiling, enabling conformal residuals (3.3-5.1x PR-AUC over single-gene RNA-ADT comparisons) to isolate CMTM6, IL2RA, and MED12 uncoupling while regime-matched gating suppresses false discoveries.",
+"date": "2026-12-21",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773636v1",
+"topics": [
+"Single-cell & spatial",
+"Computational & ML biology"
+],
+"topics_short": [
+"Single-cell",
+"ML"
+],
+"slugs": [
+"single-cell-spatial",
+"computational-ml-biology"
+],
+"score": 6,
+"hits": [
+"foundation model*",
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.13.773641",
+"title": "SenSeeQ reveals the heterogeneity of cellular senescence via cell-type-specific machine learning",
+"authors": "Krizhanovsky, V.; Akiva, H.",
+"abstract": "Cellular senescence contributes to aging and age-related disease, supports tissue regeneration, and suppresses tumorigenesis. However, accurate identification of senescent cells in complex tissues remains challenging due to the heterogeneity of their molecular signatures. Existing approaches often rely on predefined senescence-associated gene signatures, limiting their ability to capture context-dependent senescence states. Here, we introduce SenSeeQ, a machine learning-based computational framework for identifying and characterizing cell-type-specific senescence signatures in single-cell and single-nucleus RNA sequencing datasets. SenSeeQ integrates biologically informed senescence scoring with support vector machine-based feature selection and classification to derive predictive molecular signatures within individual cell populations. Applying SenSeeQ to human lung and brain transcriptomic datasets reveal substantial heterogeneity of senescence-associated transcriptional signatures, with limited overlap in predictive features across cell types. Our analyses identify cell types that contribute to the senescence-associated cellular burden in lung diseases and in Alzheimer's disease in humans and in mouse models. Together, our findings reveal the cell-type-dependent nature of senotypes and demonstrate the potential of SenSeeQ to dissect the molecular heterogeneity of cellular senescence across tissues and disease contexts.",
+"date": "2026-12-21",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773641v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 4,
+"hits": [
+"machine learning"
+]
+},
+{
+"doi": "10.64898/2026.12.17.26370733",
+"title": "Fragmentomics of plasma microbial cell-free DNA supports pathogen detection during antibiotic therapy and postoperative monitoring in infective endocarditis",
+"authors": "Freiburger, S.; Enslinger, N.; Madzgalla, S.; Spott, R.; Krause, M.; Freitag, Z.; Hagel, S.; Gloeckner, S.; Makarewicz, O.; Loeffler, B.; Doenst, T.; Pletz, M.; Brandt, C.; Banz, M.",
+"abstract": "Infective endocarditis is a life-threatening infection frequently requiring surgical intervention. Accurate pathogen identification and effective source control are essential for clinical management. However, antibiotic pretreatment substantially reduces the diagnostic yield of conventional cultures, while postoperative inflammatory responses complicate the assessment of surgical source control. Here, we extended our previously published open-source workflow for nanopore-based sequencing of plasma microbial cell-free DNA (mcfDNA) by integrating taxonomic read assignment with fragmentomic analysis to improve discrimination between pathogen-derived and microbial background DNA. In ten patients undergoing valve surgery, plasma sequencing detected the causative pathogen in eight patients, including seven with negative concurrent blood cultures. All eight detections were concordant with microbiological findings from intraoperative specimens. Pathogen-derived mcfDNA was shorter than both host-derived cfDNA and DNA of the skin commensal Cutibacterium acnes. Terminal CC motifs were enriched in pathogen- and host-derived cfDNA but not in C. acnes DNA. Within four to five days after surgery, pathogen-derived mcfDNA became undetectable in six of seven patients with available follow-up samples. Persistent detection in the remaining patient was associated with an additional extracardiac infectious focus. These findings highlight the potential of fragmentomics-enhanced plasma mcfDNA sequencing for pathogen detection during antibiotic therapy and postoperative infection monitoring. Prospective validation is warranted to establish its utility in assessing surgical source control and guiding individualised antibiotic treatment duration.",
+"date": "2026-12-21",
+"version": 1,
+"source": "medRxiv",
+"category": "infectious diseases",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370733v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 4,
+"hits": [
+"cell-free DNA"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12126157/v1",
+"title": "Predicting Overall Survival in Breast Cancer from Somatic Mutation Profiles and Clinical Features: A Machine Learning Analysis of 964 Tumors from The Cancer Genome Atlas",
+"authors": "Tamadon A.",
+"abstract": " Abstract       Background.   Somatic mutations are routinely profiled in breast cancer, and machine learning is increasingly proposed for prognostic modeling. Whether a simple binary mutation profile adds prognostic information beyond standard clinical features, however, remains uncertain. This study tested that question directly in The Cancer Genome Atlas (TCGA) breast cancer cohort.   Methods.   Clinical and somatic mutation data for the TCGA breast invasive carcinoma cohort (brca_tcga, Firehose Legacy) were obtained through the cBioPortal application programming interface on 15 December 2026. Of 982 sequenced samples from 977 patients, 964 patients with overall survival (OS) data were analyzed; 138 deaths occurred. Thirty candidate genes were examined, and genes mutated in at least 2% of tumors (19 genes), a TP53 truncating-mutation indicator, and log-transformed total mutation count formed the mutation feature set. Clinical features were age, stage, and estrogen receptor (ER), progesterone receptor (PR), and human epidermal growth factor receptor 2 (HER2) status. Cox proportional hazards models and random survival forests (RSF) were compared for three feature sets (clinical only, mutations only, and clinical plus mutations) using stratified five-fold cross-validation and a held-out 75/25 split, with concordance index (C-index) as the primary metric.   Results.   Five-year OS was 81.5% and 10-year OS was 57.1%. PIK3CA (32.5%) and TP53 (30.7%) were the most frequently mutated genes. TP53-mutant tumors had lower five-year OS than TP53 wild-type tumors (75.9% versus 84.0%), but the difference was not statistically significant (log-rank p = 0.159). In multivariable Cox regression, only age (hazard ratio [HR] 1.040 per year) and stage (HR 2.21 per stage) were significant; no mutation feature was. In cross-validation, clinical features alone achieved a C-index of 0.743 ± 0.041 (Cox) and 0.747 ± 0.048 (RSF), mutations alone achieved only 0.542 ± 0.054 and 0.547 ± 0.048, and combining both feature sets did not improve performance (0.725 ± 0.038 and 0.722 ± 0.057, respectively).   Conclusions.   In this cohort, binary somatic mutation features carried little prognostic signal for overall survival on their own and did not improve prediction beyond age, stage, and receptor status. Claims that mutation-based machine learning improves breast cancer prognostication should be required to demonstrate incremental value over clinical features in properly validated comparisons.   ",
+"date": "2026-12-20",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12126157/v1",
+"topics": [
+"Cancer genomics",
+"Computational & ML biology"
+],
+"topics_short": [
+"Cancer",
+"ML"
+],
+"slugs": [
+"cancer-genomics",
+"computational-ml-biology"
+],
+"score": 15,
+"hits": [
+"cancer genom*",
+"machine learning",
+"somatic mutation*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12152301/v1",
+"title": "Predicting TP53 Mutation Status from Gene Expression Profiles: A Machine Learning Analysis of 974 Breast Tumors from The Cancer Genome Atlas",
+"authors": "Tamadon A.",
+"abstract": " Abstract      Background.   TP53   is the most frequently mutated gene in breast cancer, and its mutation status carries biological and prognostic information. Because mutant p53 alters the transcription of many target genes, the expression profile of a tumor may itself reveal whether   TP53   is mutated. This study asked how accurately   TP53   mutation status can be predicted from gene expression alone, which genes carry the signal, and whether the prediction survives within clinically defined subgroups. Methods.  Somatic mutation, RNA sequencing (RNA Seq V2 RSEM), and clinical data for The Cancer Genome Atlas breast invasive carcinoma cohort (brca_tcga) were obtained through the cBioPortal application programming interface on 17 December 2026. Of 982 sequenced samples, 974 patients had both mutation and expression data. Expression of a curated panel of 81 genes —   TP53   itself, canonical p53 transcriptional targets, proliferation and cell-cycle genes, and breast subtype markers — was log2-transformed. Tumors were split into a stratified training set (n = 779) and a held-out test set (n = 195). Logistic regression, random forest, and gradient boosting models were compared with repeated stratified cross-validation on the training set and evaluated once on the test set, with bootstrap confidence intervals. Scaling was performed inside the modelling pipeline, hyper-parameters were fixed in advance, and classification thresholds were chosen from cross-validated training predictions only. Out-of-fold predictions on the full cohort were used for subgroup description. Results.   TP53   was mutated in 299 of 974 tumors (30.7%); mutation frequency was 19.0% in estrogen-receptor (ER)-positive and 71.8% in ER-negative tumors.   TP53   mRNA expression alone did not predict mutation (test area under the receiver operating characteristic curve [AUC] 0.498, 95% confidence interval [CI] 0.392–0.605). In contrast, the 81-gene panel predicted mutation well: test AUC 0.942 (95% CI 0.903–0.973) for logistic regression, 0.938 (0.902–0.969) for random forest, and 0.947 (0.914–0.976) for gradient boosting, with cross-validated training AUCs of 0.924, 0.899, and 0.910, respectively. At thresholds chosen from training data, logistic regression achieved 93.3% sensitivity and 85.9% specificity on the test set. ER status alone gave a test AUC of 0.778. Seventy-four of 81 panel genes differed significantly between mutated and wild-type tumors: proliferation genes (for example   CDC20   ,   MYBL2   ,   TTK   ,   PLK1   ) were higher and luminal markers (   ESR1   ,   GATA3   ,   SCUBE2   ,   NAT1   ) and p53 targets (   CDKN1A   ,   MDM2   ,   BBC3   ,   XPC   ,   BTG2   ) were lower in mutated tumors. Prediction was strong in ER-positive tumors (out-of-fold AUC 0.934) but much weaker in ER-negative tumors (0.685) and triple-negative tumors (0.612), showing that much of the signal reflects subtype and proliferation rather than   TP53   mutation itself. Conclusions.  A curated expression panel predicts   TP53   mutation status in breast cancer with high overall accuracy, but   TP53   expression itself is uninformative and prediction is weak exactly where mutation is most common, in ER-negative and triple-negative disease. Expression-based prediction therefore cannot replace DNA sequencing; it is best understood as a readout of the proliferative, non-luminal state that accompanies   TP53   mutation.   ",
+"date": "2026-12-20",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12152301/v1",
+"topics": [
+"Cancer genomics",
+"Computational & ML biology"
+],
+"topics_short": [
+"Cancer",
+"ML"
+],
+"slugs": [
+"cancer-genomics",
+"computational-ml-biology"
+],
+"score": 8,
+"hits": [
+"cancer genom*",
+"machine learning",
+"somatic mutation*"
+]
+},
+{
 "doi": "10.64898/2026.12.13.773755",
 "title": "A learnable generalization of pseudobulking for single-cell RNA-seq",
 "authors": "Untalan, M. Z. G.; Ding, J.; Vasconcellos Vargas, D.",
@@ -22,6 +181,80 @@
 "hits": [
 "scRNA-seq",
 "single cell"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12105535/v1",
+"title": "Frequency and Spectrum of KRAS and TP53 Mutations in Lung Cancer: A Comparative Analysis of 230 Lung Adenocarcinomas and 178 Lung Squamous Cell Carcinomas from The Cancer Genome Atlas",
+"authors": "Tamadon A.",
+"abstract": " Abstract    Lung adenocarcinoma (LUAD) and lung squamous cell carcinoma (LUSC) are the two major subtypes of non-small-cell lung cancer, but their driver mutation landscapes differ sharply. We compared the frequency and spectrum of KRAS and TP53 mutations between the two histologies using publicly available data from The Cancer Genome Atlas (TCGA), accessed through cBioPortal on 14 December 2026. Of 586 LUAD and 511 LUSC samples, 230 and 178 tumors, respectively, had sequencing data (408 tumors in total). KRAS was mutated in 32.6% of LUAD tumors (75/230) but in only 1.1% of LUSC tumors (2/178; odds ratio 42.6, FDR  ",
+"date": "2026-12-20",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12105535/v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 5,
+"hits": [
+"cancer genom*",
+"driver mutation*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12149030/v1",
+"title": "BRAF versus RAS Mutations in Papillary Thyroid Cancer: Association with Lymph Node Metastasis, Extrathyroidal Extension, and Tumor Stage in 402 Tumors from The Cancer Genome Atlas",
+"authors": "Tamadon A.",
+"abstract": " Abstract      Background.  Papillary thyroid cancer (PTC) is usually driven by mutually exclusive alterations in the MAPK pathway, most commonly   BRAF   V600E or a   RAS   mutation. Whether these two driver classes mark different severity at diagnosis in a single uniformly sequenced cohort, and whether any difference survives adjustment for histological subtype, remains a practical question for interpreting tumor sequencing reports. This study compared   BRAF   -mutated,   RAS   -mutated, and neither-mutated tumors in The Cancer Genome Atlas (TCGA) thyroid carcinoma cohort. Methods.  Clinical and somatic mutation data for the TCGA thyroid carcinoma study (thca_tcga, Firehose Legacy) were obtained through the cBioPortal application programming interface on 17 December 2026. Of 405 sequenced samples, 402 patients were analyzed. Tumors were classified as   BRAF   -only (n = 240),   RAS   -only (   NRAS   ,   HRAS   , or   KRAS   ; n = 51), both (n = 1, excluded from the primary comparison), or neither (n = 110). Associations with lymph-node metastasis, extrathyroidal extension (ETE), pathological T stage, and AJCC stage were tested with Fisher exact tests and multivariable logistic regression adjusting for age, sex, and follicular-variant histology. Disease-free survival (DFS) and overall survival (OS) were compared with Kaplan–Meier curves, log-rank tests, and Cox models.   TERT   promoter mutations are not recorded in this mutation profile and could not be analyzed; only two coding   TERT   mutations were present. Results.  Median age was 46 years and 74.1% of patients were female.   BRAF   was mutated in 241 patients (60.0%), almost always V600E (236 patients);   NRAS   in 34 (8.5%),   HRAS   in 14 (3.5%), and   KRAS   in 4 (1.0%), giving 52   RAS   -mutated patients (12.9%). Histology differed sharply by driver:   BRAF   tumors were mostly classical (80.4%) or tall cell (11.7%), whereas   RAS   tumors were mostly follicular variant (58.8%). Compared with   RAS   tumors,   BRAF   tumors more often had lymph-node metastasis (54.8% versus 21.3%; odds ratio [OR] 4.48, 95% confidence interval [CI] 2.12–9.47, p = 2.5 × 10⁻⁵), ETE (39.1% versus 14.9%; OR 3.68, 95% CI 1.58–8.56, p = 0.0013), and pT3/pT4 stage (43.9% versus 21.6%; OR 2.85, 95% CI 1.39–5.82, p = 0.0028). After adjustment for age, sex, and follicular histology, the nodal association remained clear (OR 3.15, 95% CI 1.37–7.22, p = 0.007), as did pT3/pT4 (OR 2.88, p = 0.013), while ETE became borderline (OR 2.52, 95% CI 0.97–6.56, p = 0.057). AJCC stage III/IV was more frequent in   BRAF   tumors but not significantly so (37.7% versus 23.5%; OR 1.96, p = 0.075), largely because stage in the editions used is strongly age-dependent. Tumors with neither mutation were intermediate for nodal metastasis (43.6%). DFS did not differ between   BRAF   and   RAS   tumors (28 versus 5 events; log-rank p = 0.99; hazard ratio [HR] 1.01, 95% CI 0.39–2.62), although both groups had more DFS events than the neither group, which had only 2 events. OS rested on 14 deaths in total and showed no difference (BRAF versus RAS log-rank p = 0.89). Conclusions.  In this TCGA cohort,   BRAF   -mutated papillary thyroid cancers presented with substantially more lymph-node metastasis, extrathyroidal extension, and advanced T stage than   RAS   -mutated cancers, and the nodal difference was not explained by age, sex, or follicular histology. The driver class did not, however, distinguish disease-free or overall survival between   BRAF   and   RAS   tumors during the available follow-up.   BRAF   versus   RAS   status thus describes severity at presentation more clearly than it predicts outcome.   ",
+"date": "2026-12-20",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12149030/v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 5,
+"hits": [
+"cancer genom*",
+"somatic mutation*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11977405/v1",
+"title": "Small extracellular vesicles-based liquid biopsy enables sensitive detection of IDH1 mutation in glioma",
+"authors": "He Y, Kumar A, Singh S, Kim S, Su Y, Almousa S, Herpai D, Fansler A, Hsu F, Graner M, Strowd R, Debinski W, Lesser G, Deep G.",
+"abstract": " Abstract      The mutation status of isocitrate dehydrogenase 1 (IDH1) is critical for the classification and prognosis of adult-type diffuse gliomas. Traditionally, IDH1 mutations are identified through tissue biopsy, an invasive procedure that may not fully capture tumor heterogeneity or temporal molecular alterations and cannot be performed repeatedly. Small extracellular vesicles (sEV), which can cross the blood-brain barrier and carry DNA from their cells of origin, offer a minimally invasive alternative for accessing genetic alterations in tumor. Here, we evaluated the feasibility of sEV-derived DNA for the detection of IDH1 mutations as a novel liquid biopsy approach. We first established an sEV-based IDH1 mutation detection assay using multiple glioma cell lines, including A-172, T98G, U-251 MG, LN-229, SW1088, DBTRG-05MG, BT54, U-87 MG   WT   , and U-87 MG   Mut   , confirming that sEV-DNA genotypes matched the known mutation status of each cell line. This assay was further validated in human serum spiked with glioma cell-derived sEV, demonstrating a proportional increase in target gene copies with increasing sEV input. Additional validation was performed using xenograft animal model and plasma samples from glioma patients. Our study detected both wild type and R132H mutant IDH1 copies in sEV derived from tumor tissues, and plasma sEV from tumor-bearing mice accurately reflected tumor genotypes. Notably, IDH1 mutation status was determined with 100% accuracy in plasma sEV from glioma patients. These findings support the potential of sEV-DNA-based assays as a supplementary tool for the non-invasive diagnosis and molecular characterization of adult-type diffuse gliomas.   ",
+"date": "2026-12-20",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11977405/v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 4,
+"hits": [
+"liquid biops*"
 ]
 },
 {
