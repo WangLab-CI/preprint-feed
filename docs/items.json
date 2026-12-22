@@ -249,6 +249,31 @@
 ]
 },
 {
+"doi": "10.64898/2026.12.18.775362",
+"title": "Train-C: multiplexed and combinatorial profiling of transcription factor-associated chromatin contacts",
+"authors": "Su, Y.; Wu, X.; Noble, W. S.; Eisenman, R. N.",
+"abstract": "Transcription factors regulate gene expression through interactions with DNA regulatory elements and cofactors within chromatin. Protein-directed chromosome conformation capture typically profiles one target per experiment, limiting analysis of transcription factor networks whose members share genomic targets and interaction partners. Here we describe Train-C (Transcription factor Indexing Capture of chromatin conformation), which uses antibody-conjugated oligonucleotides as both factor-specific indices and bridging linkers for proximity ligation. A single reaction generates factor-resolved contact maps and identifies pairs of factors detected in the same ligation product. In unperturbed K562 cells, Train-C yielded reproducible maps for CTCF, MAX, MYC, and MGA. CTCF contacts agreed with published ChIA-PET data. CTCF loop anchors were enriched for the CTCF motif, whereas MAX, MYC, and MGA anchors shared a canonical E-box motif. Despite extensive regional overlap of MYC and MGA peaks in ChIP-seq, Train-C readily captured each factor with MAX but rarely captured MYC and MGA together. This expected pattern of MAX partnerships supported the specificity of paired capture. Compared with a basic-region mutant (4RA), wild-type MGA suppressed K562 proliferation more strongly and was associated with more MAX-MGA and fewer MYC-MAX loops at the MYC locus. Local CTCF contact patterns were similar in both conditions. Train-C combines multiplexed contact mapping with combinatorial factor capture to examine the composition of factor-associated contacts and their responses to perturbation.",
+"date": "2026-12-21",
+"version": 1,
+"source": "bioRxiv",
+"category": "genomics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775362v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 6,
+"hits": [
+"ChIP-seq",
+"chromatin"
+]
+},
+{
 "doi": "10.64898/2026.12.17.26370148",
 "title": "Phase II clinical trial of relatlimab and nivolumab in metastatic uveal melanoma: Patient outcomes and T cell dynamics at single-cell resolution",
 "authors": "Dollar, J. J.; Decatur, C. L.; Hernandez-Aya, L.; Feun, L.; King, J.; Huuhtanen, J.; Salazar, S.; Cetta, N. C.; Cruz, A.; Durante, M. A.; Bisbal-Loubriel, E.; Estevez, C.; Reis, I. M.; Mustjoki, S.; Correa, Z. M.; Harbour, J. W.; Lutzky, J.",
@@ -270,6 +295,30 @@
 "score": 6,
 "hits": [
 "single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.15.773676",
+"title": "GeneStructor: Application of protein structural modelling and machine learning for refining gene structures",
+"authors": "Sharma, E.; Mesdaghi, S.; Hirozane-Kishikawa, T.; Kawahara, Y.; Itoh, T.; Rothwell, A.; Johnson, E. J.; Sadanandom, A.; Rigden, D. J.; Jones, A. R.",
+"abstract": "Accurate prediction of gene structure within genomes has progressed incrementally through the incorporation of multiple signals, including DNA motifs, protein orthology, and transcriptomics evidence. State-of-the-art automated gene finding software is still error prone, particularly in terms of picking the most likely gene model out of a panel of predicted alternatives at a given locus. Protein structures are well conserved across kingdoms and with the advent of AI-driven structure modelling at scale, offers the opportunity for a new angle on gene finding. Here, we use the protein structure plausibility and its evolutionary conservation (folded structure & structure search) alongside sequence derived metrics and machine learning to create a framework called GeneStructor to rank isoforms arising at a gene locus. GeneStructor uses a machine learning classifier trained on AlphaFold-derived protein structure and protein sequence-based metrics of manually curated and validated genes in Asian rice (Oryza sativa L.). Despite several groups performing both automated and manual annotation of the rice genome, there remains in widespread circulation many different (and incorrect) gene models at any given locus from different sources. We show two implementations of GeneStructor, first using AlphaFold 2 on core rice genes (conserved in the rice pan-genome) and a faster method using Protenix-Mini on over 110k non-redundant proteins covering all possible gene loci. We demonstrate through alignment with experimentally determined protein structures, how better ranked isoforms have more accurate gene structure that would have been missed by a focus only on transcriptomic data. The top ranked gene models will be updated as AI-assisted curation in the next Rice Annotation Project Database (RAP-DB) release, thus demonstrating the utility of the method for improving genome curation activities.",
+"date": "2026-12-21",
+"version": 1,
+"source": "bioRxiv",
+"category": "genomics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773676v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 5,
+"hits": [
+"machine learning"
 ]
 },
 {
@@ -394,6 +443,79 @@
 ]
 },
 {
+"doi": "10.64898/2026.12.19.774663",
+"title": "Spatial sequestration of colonic HIV reservoirs from CD8+ T cells fueled by self-sustained immune circuitry and tertiary lymphoid structure formation",
+"authors": "Prigann, J.; Boffelli, D.; Dietl, A.; Ralser, A.; Grzelak, L.; Rodriguez, A.; Naik, A.; Roan, N. R.; Pelka, K.; Klein, O. D.; Somsouk, M.; Ott, M.",
+"abstract": "In people with HIV (PWH), the gut is a major viral reservoir and the site of chronic immune activation, often linked to impaired gut health and inflammation-induced comorbidities. However, how HIV infection continues to drive chronic immune activation, epithelial dysfunction and viral persistence despite decades of antiretroviral therapy (ART) remains unknown. To address this, we performed single-cell RNA sequencing and single cell-resolved spatial transcriptomics on gut biopsies from people with ART-controlled HIV and uninfected controls. Our results demonstrate persistent inflammatory signaling along the intestinal tract driven by IFN-{gamma} and TNF, and accompanied by CD8+ T cell accumulation. In the small intestine, CD8+ T cells infiltrate existing gut-associated lymphoid tissue at local CXCR3 ligand-enriched sites, promoting a feed-forward loop of immune cell recruitment. In the large intestine, where organized lymphoid structures are largely absent, subepithelial CXCR3 ligand expression is associated with CD8+ T cell infiltration into epithelial stem cell niches and correlate with IFN-{gamma}-induced stress signatures in adjacent colonocytes. Notably, the colonic mucosa of PWH contains tertiary lymphoid structures (TLS) spanning multiple maturation stages, from unstructured lymphocyte aggregates to mature lymphoid structures with distinct T and B cell zones defined by CCL19/CCL21 and CXCL13 gradients and active germinal centers. TLS remodel the surrounding tissue microenvironment, with adjacent crypts exhibiting aberrant regenerative gene signatures and irregular morphology consistent with chronic stem cell damage. Furthermore, rare HIV-p24+ cells within TLS are spatially separated from CD8+ T cells, suggesting that TLS may serve as sanctuary sites for HIV persistence in the gut. Together, these findings reveal unique site-specific remodeling of intestinal immune niches and identify colonic TLS as hubs linking chronic inflammation, epithelial dysfunction, and HIV persistence during ART.",
+"date": "2026-12-21",
+"version": 1,
+"source": "bioRxiv",
+"category": "immunology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.19.774663v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 3,
+"hits": [
+"single cell",
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.64898/2026.12.14.774017",
+"title": "Progenitor fibroblast dysregulation in the skin in systemic sclerosis",
+"authors": "Gniadecki, R.; Hennessey, D.; Osman, M.",
+"abstract": "Abstract Background. Systemic sclerosis (SSc) is a progressive, life-limiting fibrotic disease in which dermal fibroblasts play a central pathogenic role. Although differentiated myofibroblasts are conventionally viewed as the primary effectors, the upstream mechanisms driving persistent stromal dysregulation remain unclear. Methods. We integrated single-cell transcriptomes of human dermal fibroblasts across SSc, hypertrophic scar, keloid, and normal skin alongside bulk and sorted CD90+ SSc fibroblast cohorts (n = 93 donors), quantifying transcriptional polarity, per-cell RNA output, gene-length-dependent transcriptional decline (GLTD), genomic feature enrichment, and lineage architecture across universal multipotent fibroblast progenitors (UMF) and differentiated myofibroblasts. Results. Unlike scar and keloid, which showed upregulation-dominant transcriptomes and nearly doubled per-cell transcript content, SSc fibroblasts exhibited downregulation of core transcriptional regulators and uncompensated contraction of mature long transcripts independent of intronic reads, RNA dilution, or somatic mutations. Across SSc donors, long-gene loss correlated with lower KMT2C expression and was coupled to the HUSH surveillance module (TRIM28 and MPHOSPH8). These changes tracked with intronic LINE-1 density while sparing GC-rich, R-loop-prone, and super-enhancer loci. Within the dermal lineage, chromatin-regulator depletion and transcript-length contraction were confined to apical UMF progenitors and undetectable at q < 0.05 in differentiated myofibroblasts, whereas composite pseudosenescence expanded toward the differentiated pole across cohorts. Conclusions. SSc fibroblasts are characterized by a hierarchically polarized stromal lesion in which chromatin dysregulation, HUSH-coupled intronic LINE-1 vulnerability, and long-gene transcriptional decline reside in UMF progenitors, while pseudosenescence accumulates in differentiated myofibroblasts, positioning progenitor chromatin maintenance at the origin of SSc fibrosis.",
+"date": "2026-12-21",
+"version": 1,
+"source": "bioRxiv",
+"category": "molecular biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.14.774017v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 3,
+"hits": [
+"chromatin"
+]
+},
+{
+"doi": "10.64898/2026.12.17.774231",
+"title": "BAF mobility tunes nuclear mechanics to enable confined invasion in glioblastoma",
+"authors": "Peeters, S.; Kim, H.; Joy-Immediato, M. A.; Mehta, R.; Timmer, R.; Decuypere, I.; Ergot, L.; Oksvold, C. P.; Verschuuren, M.; De Beuckeleer, S.; De Cock, L.; Wadephul-Emden, N. A.; Nuyttens, T.; Odegard-Fougner, O.; Terriac, E.; De Waele, J.; Piel, M.; Etienne-Manneville, S.; De Smet, F.; Hu, H.; Gabriele, S.; De Vos, W. H.; Campsteijn, C.",
+"abstract": "Invasive glioblastoma (GBM) cells traverse a mechanically challenging microenvironment, shaped by elevated intracranial and intratumoural pressure, peritumoural oedema, and confinement within a dense extracellular matrix. How these constraints influence invasion and how cells adapt to them remains unclear. Here, we show that GBM cell nuclei experience pervasive mechanical stress, manifested by nuclear dysmorphia and frequent loss of nuclear envelope (NE) integrity. Using proximity proteomics, we identified an NE-associated mechano-regulatory hub selectively enriched in invasive GBM cells, comprising lamin A/C, Leucine-Rich Repeat-Containing protein 59 (LRRC59), and Vaccinia-Related Kinases (VRK). Functional analyses revealed that these factors converge on barrier-to-autointegration factor (BAF), a critical chromatin-NE tether and first responder to NE ruptures. Beyond its established role in NE repair, we found that dynamic regulation of BAF at the NE emerged as a broader mechano-adaptation required for GBM cell line invasion. Both excessive stabilization and hypermobility of BAF impaired invasion, and selective perturbation of BAF mobility increased nuclear stiffness, compromised nuclear deformability, and promoted overall chromatin compaction. Together, our findings establish that precise control of BAF dynamics at the NE-chromatin interface is essential for the transient elastic nuclear deformations that enable confined migration and reveal nuclear mechano-resilience as a selective vulnerability that could be exploited to curb GBM invasiveness.",
+"date": "2026-12-21",
+"version": 1,
+"source": "bioRxiv",
+"category": "cell biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774231v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 3,
+"hits": [
+"chromatin"
+]
+},
+{
 "doi": "10.64898/2026.12.14.773931",
 "title": "Multiomic profiling reveals an aging-like molecular state during killifish diapause II",
 "authors": "Voronov, D.; Akkus, S.; Gravili, I.; Paul, D.; Cellerino, A.",
@@ -464,6 +586,55 @@
 "score": 2,
 "hits": [
 "epigenetic*"
+]
+},
+{
+"doi": "10.64898/2026.12.17.774903",
+"title": "Glial transcriptomic clock associations with chronological age and Alzheimer's pathology in late life",
+"authors": "THUMAR, K. P.; MATHYS, H.",
+"abstract": "Transcriptomic aging clocks built from single-nucleus RNA sequencing (snRNA-seq) make it possible to study aging in individual brain cell types, and their age gaps have been reported to be larger in Alzheimer's disease (AD). How the scores of these clocks relate to chronological age and to AD pathology within late-life cohorts, where most AD brain tissue is collected, remains incompletely characterized. We applied published clocks for astrocytes, microglia, oligodendrocytes, and oligodendrocyte precursor cells (OPCs), using the published model weights without retraining, to dorsolateral prefrontal cortex snRNA-seq from two late-life cohorts, ROSMAP (358-422 donors per cell type) and SEA-AD (79-80 donors), and from an independent adult cohort (Ling et al.; 69-93 donors without schizophrenia, aged 33-93 years). Among older donors without pathologic AD, pooled correlations between clock-predicted and chronological age were close to zero (Spearman rho 0.00 to 0.09). Across adulthood in the independent cohort, all four clocks tracked chronological age (rho 0.63-0.70). In the 70-90-year age window that could be compared with ROSMAP, correlations were close to zero in both datasets, and the estimated change in age slope after age 70 was negative for all four clocks but not statistically significant. In the late-life cohorts, age-adjusted clock scores were associated with AD pathology, with estimates in the same direction in both cohorts (pooled: +0.64 to +1.00 years per Braak stage; +1.78 to +3.28 years with pathologic AD). After adjustment for TDP-43 and Lewy body pathology, pooled estimates retained 84-98% of their size; after excluding donors with these co-pathologies, Braak-stage associations were retained, whereas pathologic-AD estimates for astrocytes and oligodendrocytes were reduced by more than half. A small number of genes, including FKBP5, contributed to both the age association across adulthood and the Braak-stage association in late life. Glial clock scores were associated with AD pathology in late life, while chronological-age correlations among older donors without pathologic AD were close to zero; the extent to which aging and AD share the underlying expression changes remains open.",
+"date": "2026-12-21",
+"version": 1,
+"source": "bioRxiv",
+"category": "neuroscience",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774903v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"snRNA-seq"
+]
+},
+{
+"doi": "10.64898/2026.12.18.773123",
+"title": "BRAFV600E-driven ERK activation induces reversible sarcomere disruption and H3K27ac redistribution in neonatal cardiomyocytes",
+"authors": "Ueda, K.; Inoue, H.; Yang, R.; Okamoto, C.; Kioka, H.; Tsukamoto, O.; Matsuoka, K.; Takashima, S.; Kato, H.",
+"abstract": "Adult cardiomyocytes sustain lifelong contraction despite limited proliferative capacity. Growth signals in these cells generally induce hypertrophy rather than cell division, raising the question of how sustained oncogenic MAPK signaling affects their contractile apparatus and its regulatory state. We expressed BRAFV600E in neonatal rat cardiomyocytes to examine this response. BRAFV600E profoundly disrupted sarcomere organization and induced an elongated cellular morphology. Transcriptome-wide analysis revealed decreased expression of sarcomere-associated genes, consistent with the observed structural changes. MEK inhibition initiated after the phenotype emerged promoted sarcomere reorganization and attenuated the downregulation of sarcomere-associated genes. H3K27ac profiling by CUT&Tag revealed selective gains and losses at regulatory regions. Regions losing H3K27ac were enriched for MEF2 motifs and overlapped published mouse cardiomyocyte MEF2 binding sites associated with cardiac genes, whereas regions gaining H3K27ac were enriched for AP-1 motifs. Together, these findings link oncogenic MAPK signaling to a reversible disruption of cardiomyocyte sarcomere organization, accompanied by changes in gene expression and regulatory chromatin.",
+"date": "2026-12-21",
+"version": 1,
+"source": "bioRxiv",
+"category": "cell biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.773123v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 2,
+"hits": [
+"CUT&Tag",
+"chromatin"
 ]
 },
 {
@@ -1979,31 +2150,6 @@
 "hits": [
 "single cell",
 "spatial transcriptomic*"
-]
-},
-{
-"doi": "10.64898/2026.12.15.774078",
-"title": "A CSF myeloid population mirrors CD204high brain microglia-like cells and orchestrates neuroimmune dysregulation in treated HIV",
-"authors": "Filippidis, P.; Lu, C.; Pang, A.; Orlinick, B.; Bichmann, L.; Mehta, S.; Das, B.; Zigackova, D.; Singareddy, N.; Machiavello Roman, F.; Palmatier, M.; Xu, X.; Cyktor, J. C.; Spudich, S.; Kleinstein, S. H.; Rubin, L. H.; Corley, M. J.; Farhadian, S.",
-"abstract": "Central nervous system (CNS) myeloid cells, including microglia and border-associated macrophages, orchestrate infection responses and drive chronic inflammation underlying neuroinflammatory and neurodegenerative diseases, yet cannot be sampled in living people. Cerebrospinal fluid (CSF) microglia-like cells (MGLs) offer a window into this compartment, but their ontogeny, infection status, and clinical relevance are unknown. Here, we analyzed CSF and post-mortem brain myeloid cells from people with HIV, a chronic viral infection associated with persistent CNS myeloid activation despite suppressive antiretroviral therapy (ART). We integrate single-cell multiomics with targeted HIV DNA quantification, CSF proteomics, and cognitive phenotyping. We show that CSF MGLs mirror a CD204high monocyte-derived brain myeloid population rather than embryonic parenchymal microglia, with a chromatin landscape poised for barrier surveillance. Although permissive during viremia, CSF CD204+ MGLs lacked detectable HIV DNA under ART, yet displayed coordinated transcriptional and epigenetic upregulation of chemoattractant and inflammatory programs, including a CCL2+ CD204+ subset, and orchestrate CSF immune cross talk and signaling rewiring. Crucially, higher CCL4 expression in transitioning CSF CCL2- MGLs correlates with processing speed and executive function. These findings establish CSF MGLs as an accessible mechanistic window into CNS border immunity and a potential therapeutic target in HIV-related brain injury on suppressive ART.",
-"date": "2026-12-17",
-"version": 1,
-"source": "bioRxiv",
-"category": "systems biology",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774078v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 2,
-"hits": [
-"chromatin",
-"epigenetic*"
 ]
 },
 {
