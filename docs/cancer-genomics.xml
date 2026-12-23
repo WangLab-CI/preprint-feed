@@ -2,8 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Cancer genomics</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/cancer-genomics.xml</id>
-<updated>2026-12-23T11:32:50Z</updated>
+<updated>2026-12-23T19:03:03Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/cancer-genomics.xml"/>
+<entry>
+<title>An ultra-low input, ultra-high sensitivity tumor-informed WGS-based minimal residual disease assay for solid tumors</title>
+<id>https://doi.org/10.64898/2026.12.21.26370687</id>
+<link href="https://www.medrxiv.org/content/10.64898/2026.12.21.26370687v1"/>
+<updated>2026-12-23T00:00:00Z</updated>
+<published>2026-12-23T00:00:00Z</published>
+<author><name>Lou, M; Ho, E; Saelee, S. L; Garcia-Montoya, G et al.</name></author>
+<category term="Cancer genomics"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Cancer genomics&lt;/b&gt; — medRxiv · oncology&lt;/p&gt;&lt;p&gt;Lou, M; Ho, E; Saelee, S. L; Garcia-Montoya, G et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: cell-free DNA, circulating tumo* DNA, ctDNA, liquid biops*, whole genome sequencing&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Detecting minute quantities of residual cancer, particularly sparse circulating tumor DNA (ctDNA) fragments for minimal residual disease (MRD) presents a significant challenge. A tumor-informed somatic single nucleotide variant tracking MRD assay, leveraging the extensive genomic information provided by whole genome sequencing (WGS), allows for the high-resolution detection of such residual cancer following definitive treatment. Here we demonstrate the capability to accurately identify MRD using only 2 ng of cell-free DNA (cfDNA) down to a tumor fraction of 10-5 - equivalent to detecting a single ctDNA fragment within a background of 100,000 normal DNA fragments in plasma. In 55 neat cancer plasma samples, the assay achieved an overall sensitivity of 93% (51/55, 95% CI: 82.4-98.0%) at ~95% specificity. Using an in vitro plasma-in-plasma dilution series, the assay maintained sensitivities of 70% (CRC) and 54% (lung) at a tumor fraction of 0.001%, at specificities of 95% and 97%, respectively. This sensitivity has been validated by 40x WGS analysis of colorectal cancer and non-small cell lung cancer patients, utilizing what is, to our knowledge, the largest in vitro, plasma-in-plasma dilution data set created to mimic real-world cancer sample complexity. Our results highlight the potential of this methodology as a noninvasive liquid biopsy technique for cancer detection and monitoring.&lt;/p&gt;</summary>
+</entry>
 <entry>
 <title>Prevalence of EGFR, KRAS, ALK and ROS1 Alterations in Iranian Non-Small Cell Lung Cancer: A Systematic Review and Meta-Analysis Benchmarked Against The Cancer Genome Atlas</title>
 <id>https://doi.org/10.21203/rs.3.rs-12199598/v1</id>
