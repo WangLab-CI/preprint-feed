@@ -2,8 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Epigenetics &amp; chromatin</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/epigenetics-chromatin.xml</id>
-<updated>2026-12-23T00:35:31Z</updated>
+<updated>2026-12-23T11:32:50Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/epigenetics-chromatin.xml"/>
+<entry>
+<title>The neonatal buccal epigenome as an informative molecular lens into preterm brain injury</title>
+<id>https://doi.org/10.21203/rs.3.rs-11581673/v1</id>
+<link href="https://doi.org/10.21203/rs.3.rs-11581673/v1"/>
+<updated>2026-12-22T00:00:00Z</updated>
+<published>2026-12-22T00:00:00Z</published>
+<author><name>Kobor M, Konwar C, Edwards K, Zhuang B et al.</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin&lt;/b&gt; — Research Square&lt;/p&gt;&lt;p&gt;Kobor M, Konwar C, Edwards K, Zhuang B et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: DNA methylation, epigenetic*, epigenom*, methylome&lt;/i&gt;&lt;/p&gt;&lt;p&gt; Abstract    Background  White matter injury (WMI) is a prevalent brain injury in preterm infants. Although MRI can identify WMI early in life, mechanisms underlying WMI heterogeneity remain unclear. DNA methylation (DNAme), an epigenetic mark responsive to environmental exposures, may capture molecular variation relevant to WMI. Methods  We prospectively recruited infants born very preterm at 3 Canadian neonatal intensive care units from 2015 to 2019. The discovery cohort comprised 95 infants with neonatal and term-equivalent age (TEA) buccal samples. A non-overlapping subset of 46 infants from the same cohort provided additional samples at 36 months. Results  Among 95 infants, WMI volume was associated with neonatal DNAme at 32 individual CpGs and 2 co-methylated regions (FDR   0.03). At TEA, 25 of 34 loci had the same direction of effect as in the neonatal period, and effect sizes were correlated with neonatal effect sizes but smaller. In the validation subset, neonatal effect sizes were concordant with those at TEA but concordance was no longer significant at 36 months. Lower DNAme at 4 WMI-associated loci was linked to higher odds of culture-positive infection. While higher WMI volume was associated with poorer motor outcomes, no significant mediation through WMI-associated DNAme loci was observed. Conclusion  WMI-associated DNAme patterns are detectable in the neonatal methylome and persist to TEA. Overlap between WMI- and infection-associated DNAme signals may reflect a shared epigenetic record of the neonatal inflammatory milieu. The buccal epigenome may offer a noninvasive window into the molecular correlates of WMI. &lt;/p&gt;</summary>
+</entry>
 <entry>
 <title>The bovine blood epigenome provides complementary information to the genome for predicting complex traits</title>
 <id>https://doi.org/10.64898/2026.12.16.774480</id>
@@ -23,6 +33,26 @@
 <author><name>Banerjee, S; Umar, S</name></author>
 <category term="Epigenetics &amp; chromatin"/>
 <summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin&lt;/b&gt; — bioRxiv · physiology&lt;/p&gt;&lt;p&gt;Banerjee, S; Umar, S&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: DNA methylation, epigenetic*, methylome&lt;/i&gt;&lt;/p&gt;&lt;p&gt;The DNA methylation landscape of right ventricular (RV) failure in pulmonary hypertension (PH) remains poorly characterized. Reduced representation bisulfite sequencing was performed on RV tissue from male Sprague-Dawley rats with monocrotaline (MCT)- or Sugen/hypoxia (SuHx)-induced PH and controls (n = 3/group). Both models exhibited elevated RV systolic pressure, RV hypertrophy, and reduced RV fractional area change. Differential methylation analysis revealed widespread, bidirectional remodeling with model-specific patterns. Differentially methylated regions predominantly mapped to intergenic and intronic sequences, accounting for 74% in each model. Integration with published RV transcriptomes from separate cohorts identified locus-specific methylation changes accompanying altered expression of genes associated with endothelial-to-mesenchymal transition, fibroblast activation, fibrosis, and extracellular matrix remodeling. These findings identify shared features and model-specific patterns of RV methylome remodeling in experimental PH-associated RV failure. Although bulk-tissue profiling and independent-cohort integration preclude cell-specific or causal inference, this study provides candidate loci for functional investigation of epigenetic mechanisms underlying maladaptive RV remodeling.&lt;/p&gt;</summary>
+</entry>
+<entry>
+<title>DNA methylation clocks as endpoints in gerotherapeutic clinical trials: A systematic review</title>
+<id>https://doi.org/10.21203/rs.3.rs-12102722/v1</id>
+<link href="https://doi.org/10.21203/rs.3.rs-12102722/v1"/>
+<updated>2026-12-22T00:00:00Z</updated>
+<published>2026-12-22T00:00:00Z</published>
+<author><name>Barros D, Daneshpour A, Tay JH, Sharma P et al.</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin&lt;/b&gt; — Research Square&lt;/p&gt;&lt;p&gt;Barros D, Daneshpour A, Tay JH, Sharma P et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: DNA methylation&lt;/i&gt;&lt;/p&gt;&lt;p&gt; Abstract    DNA methylation (DNAm) clocks estimate biological age to predict health outcomes, but their responsiveness to gerointerventions remains unclear. This systematic review synthesised DNAm clock changes after gerointerventions. Fifty-four articles were identified from six databases, including 29 randomised controlled trials (RCT) (n=4221 participants) and 27 uncontrolled trials (n=909 participants). First-generation clocks were the most cited, while second-generation, pace‑of‑ageing, and principal component‑based clocks were more responsive to gerointerventions. In RCT, drug interventions (e.g., antiretroviral therapy, metformin, semaglutide, bezisterim) reduced DNAmAge in disease populations. Plasma-based and extracorporeal interventions reduced DNAmAge transiently in the general population. Gerointerventions with supplements gave mixed findings, with higher‑dose vitamin D, nucleotides, and multivitamin-minerals reducing DNAmAge, while B‑vitamin and multicomponent formulations showed inconsistent effects. Lifestyle interventions, alone or multimodal, consistently reduced DNAmAge in healthy individuals. In uncontrolled trials, beneficial changes were also reported following lifestyle and multimodal interventions in healthy populations, whereas findings were mixed for other intervention types. Standardised clock selection and rigorous population definition are essential to validate DNAm clocks as surrogate endpoints in gerointervention trials. &lt;/p&gt;</summary>
+</entry>
+<entry>
+<title>Granulosa-cell chromatin aging concentrates menopause-timing heritability and nominates genome-maintenance candidate genes</title>
+<id>https://doi.org/10.21203/rs.3.rs-12186995/v1</id>
+<link href="https://doi.org/10.21203/rs.3.rs-12186995/v1"/>
+<updated>2026-12-22T00:00:00Z</updated>
+<published>2026-12-22T00:00:00Z</published>
+<author><name>Huang L</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin&lt;/b&gt; — Research Square&lt;/p&gt;&lt;p&gt;Huang L&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: chromatin&lt;/i&gt;&lt;/p&gt;&lt;p&gt; Abstract    Female reproductive lifespan is set long before menopause, yet how genetic risk maps to ovarian cell types remains unresolved. We integrate pan-tissue sex-by-age multi-omics (mouse scATAC-seq across 22 tissues; human GTEx RNA) with genetic dissection of age at natural menopause (ANM). Granulosa open chromatin shows significant ANM heritability enrichment (53×, p = 0.014, total-share test; conditional coefficient beyond baseline-LD z = + 0.69, p = 0.49; per-animal pseudobulk 95×, p = 0.005); the aging-DAR subfraction nominally concentrates it (12.3% of heritability, 873×) but not in a power-matched per-animal recompute (105×, p = 0.49), so we report this as provisional. A pre-specified five-channel evidence hierarchy (TWAS, coloc.abf, SMR/HEIDI, multi-SNP SMR, coloc.susie) with a TWAS preprocessing-route sensitivity nominates Tier-1 POLG and NBR1 and Tier-2 UIMC1 and PRIM1. PRIM1 nominally colocalizes with serum AMH (PP4 = 0.857); a testis × male-infertility control is null, consistent with ovary-biased action. &lt;/p&gt;</summary>
 </entry>
 <entry>
 <title>PeakSig: a web server for genomic interval enrichment and locus-level regulatory annotation</title>
