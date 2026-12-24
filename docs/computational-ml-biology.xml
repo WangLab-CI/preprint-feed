@@ -2,8 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Computational &amp; ML biology</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/computational-ml-biology.xml</id>
-<updated>2026-12-24T00:34:01Z</updated>
+<updated>2026-12-24T11:33:36Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/computational-ml-biology.xml"/>
+<entry>
+<title>Large Language Models in Genomics: A Systematic Review and Evaluation-Reporting Audit of the Evidence Base</title>
+<id>https://doi.org/10.21203/rs.3.rs-12202707/v1</id>
+<link href="https://doi.org/10.21203/rs.3.rs-12202707/v1"/>
+<updated>2026-12-23T00:00:00Z</updated>
+<published>2026-12-23T00:00:00Z</published>
+<author><name>Joshi D</name></author>
+<category term="Computational &amp; ML biology"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Computational &amp;amp; ML biology&lt;/b&gt; — Research Square&lt;/p&gt;&lt;p&gt;Joshi D&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: language model*&lt;/i&gt;&lt;/p&gt;&lt;p&gt; Abstract       Objective.   Large language models (LLMs) are applied across genomics, but whether the evaluations behind published claims are credibly reported is unchecked. We mapped LLM uses in genomics and audited how often studies report credible-evaluation safeguards: leakage controls, non-trivial baselines, held-out designs, input-reliance checks, repeatability, code and data availability, and clinical validation.   Methods.   We searched Europe PMC and arXiv (15 November 2026; 2023–present), screening 2,550 records. Under a strict scope, 406 studies were full-text-coded against a structured rubric. Coding was verified in three stages: blinded human dual coding of an 84-study subset with adjudication, a quote-existence pass, and independent dual-pass consolidation of all 406 studies by an LLM (dataset v1.2).   Results.   Leakage controls were reported by 32.0% of studies (130/406), a non-trivial baseline by 56.4%, a held-out design by 41.1% (20.2% under a strict external/time-split-only rule), an input-reliance check by 27.8%, repeatability by 25.9%, and code and data both public for 57.4%. Exactly 1 study (0.2%) reported prospective clinical validation. The mean reporting count was 2.35 of 6 (1.94 under the strict variant). Reporting showed no consistent improvement by year and trailed on design items in clinical question-answering/reporting. The items do not form a single dimension: design items correlate (leakage × held-out φ = 0.50); transparency is essentially independent of them. A post hoc validation corpus (46 Scopus-unique studies; 40 proceedings; 54.5% retrieved; single-pass coded) showed lower point estimates (mean 1.65).   Conclusion.   Evaluation reporting in this literature is weak in measurable ways: most safeguards are reported by a minority of studies, outside the design cluster, they are independent, and almost none of the evidence is clinically prospective. All rates are conditional on the stated rubric; the minority status of most safeguards is robust to stricter variants, while the held-out rate is rule-sensitive (reported under alternative rules). An eight-item evaluation-reporting checklist is proposed.   &lt;/p&gt;</summary>
+</entry>
 <entry>
 <title>PathoTracer integrates pathogen genomics and machine learning for strategic deployment of bacterial blight resistance genes in rice</title>
 <id>https://doi.org/10.21203/rs.3.rs-12191078/v1</id>

@@ -2,8 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Epigenetics &amp; chromatin</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/epigenetics-chromatin.xml</id>
-<updated>2026-12-24T00:34:01Z</updated>
+<updated>2026-12-24T11:33:36Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/epigenetics-chromatin.xml"/>
+<entry>
+<title>Somatic structural variation-mediated cis-regulatory alterations across 9,736 cancer whole genomes</title>
+<id>https://doi.org/10.21203/rs.3.rs-9998866/v1</id>
+<link href="https://doi.org/10.21203/rs.3.rs-9998866/v1"/>
+<updated>2026-12-23T00:00:00Z</updated>
+<published>2026-12-23T00:00:00Z</published>
+<author><name>Creighton C, Zhang Y, Chen F</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<category term="Cancer genomics"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin · Cancer genomics&lt;/b&gt; — Research Square&lt;/p&gt;&lt;p&gt;Creighton C, Zhang Y, Chen F&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: DNA methylation, cancer genom*, cis-regulatory, whole genome sequencing&lt;/i&gt;&lt;/p&gt;&lt;p&gt; Abstract    Somatic Structural Variants (SVs) greatly shape the cancer genome and transcriptome. Across an expanded cohort of 9736 tumors with Whole Genome Sequencing combined with RNA sequencing or DNA methylation data, we systematically cataloged and explored gene-level somatic SV-mediated cis-regulatory alterations, independent of DNA copy number. Over four times as many significant genes were identified in our cohort as in previous efforts involving much smaller cohorts. Genes over-expressed with SVs included those with oncogenic functions, essential for cell growth, or involving metabolism, while genes under-expressed with SVs included tumor suppressor genes. Mechanisms of cis-regulatory alteration included translocation or deletion of enhancers and altered DNA methylation of CpG Islands or enhancers. After accounting for other genomic alteration classes, SV-altered cis-regulation or gene disruption extended the cases somatically altered for PI3K/Akt/mTOR and Receptor Tyrosine Kinase pathways by an additional 7% and 36%, respectively. Somatic SVs considerably expand the landscape of somatically deregulated genes. &lt;/p&gt;</summary>
+</entry>
+<entry>
+<title>Trisomy 21 impairs B-lineage transcription factor-enhancer priming in fetal haematopoiesis</title>
+<id>https://doi.org/10.21203/rs.3.rs-12201908/v1</id>
+<link href="https://doi.org/10.21203/rs.3.rs-12201908/v1"/>
+<updated>2026-12-23T00:00:00Z</updated>
+<published>2026-12-23T00:00:00Z</published>
+<author><name>Tsaniras SC</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin&lt;/b&gt; — Research Square&lt;/p&gt;&lt;p&gt;Tsaniras SC&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: ATAC-seq, chromatin&lt;/i&gt;&lt;/p&gt;&lt;p&gt; Abstract    Trisomy 21 is associated with impaired fetal B lymphopoiesis, but the regulatory basis of this defect remains unclear. Here, I reanalyse paired single-cell RNA-seq and ATAC-seq data from human fetal haematopoiesis to define how trisomy 21 alters early B-lineage specification. Donor-aware transcriptomic, chromatin, pseudotime, motif, enhancer–gene and eRegulon analyses show that trisomy 21 progenitors fail to acquire an upstream B-lineage regulatory state. This defect is marked by reduced EBF1/PAX5/TCF3/IRF8 motif activity, attenuated opening of B-gene-linked enhancers and weaker B-lineage transcriptional output. These findings identify impaired B-lineage motif–enhancer priming as a chromatin-level mechanism contributing to defective fetal B-cell development in Down syndrome. &lt;/p&gt;</summary>
+</entry>
+<entry>
+<title>Clonal Evolution and Lineage Plasticity in Relapsed/Refractory Multiple Myeloma: Mechanistic Insights and Therapeutic Strategies</title>
+<id>https://doi.org/10.20944/preprints202612.2394.v1</id>
+<link href="https://doi.org/10.20944/preprints202612.2394.v1"/>
+<updated>2026-12-22T00:00:00Z</updated>
+<published>2026-12-22T00:00:00Z</published>
+<author><name>Izuegbuna O</name></author>
+<category term="Cancer genomics"/>
+<category term="Epigenetics &amp; chromatin"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Cancer genomics · Epigenetics &amp;amp; chromatin&lt;/b&gt; — Preprints.org&lt;/p&gt;&lt;p&gt;Izuegbuna O&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: chromatin, clonal evolution, driver mutation*, epigenetic*, liquid biops*&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Despite quadruplet induction, autologous stem cell transplantation, and T-cell redirection against B-cell maturation antigen (BCMA) and G protein-coupled receptor class C group 5 member D (GPRC5D), relapse remains the prevailing trajectory in multiple myeloma. Therapeutic failure was long explained through a purely neo-Darwinian lens of somatic genetic selection, yet longitudinal multi-omics has revealed that a substantial fraction of patients relapse with pan-refractory disease without any new driver mutation. This review synthesises the genetic and non-genetic mechanisms that jointly drive relapsed/refractory disease. It first outlines the transcriptional circuitry that enforces terminal plasma cell identity, emphasising that the ancestral B-lymphoid programme is silenced chromatin-structurally rather than deleted and therefore remains available for reactivation. It then examines the Darwinian clonal architectures, the spatial compartmentalisation of focal lesions, and the mutational processes that accelerate subclonal diversification: therapy-induced signatures, APOBEC-mediated deamination, and telomere crisis. Against this background, it details how dedifferentiation and lineage plasticity confer simultaneous cross-class resistance by attenuation of the IRE1α–XBP1s axis which neutralises proteasome inhibitors, decouples MYC from IKZF1/IKZF3 degradation, and epigenetic silencing, extinguishing CD38, BCMA and GPRC5D without structural gene loss. It analyses how chimeric antigen receptor (CAR) T-cell persistence and continuous bispecific dosing impose divergent selective regimens that generate distinct patterns of antigen escape and T-cell exhaustion, with direct implications for sequencing. Finally, it appraises emerging strategies: potent cereblon E3 ligase modulators, epigenetic re-sensitisation, trispecific engagers, dual-antigen CAR constructs, γ-secretase inhibition, and liquid-biopsy-guided adaptation, arguing that plasticity must be intercepted early rather than reversed late.&lt;/p&gt;</summary>
+</entry>
 <entry>
 <title>The neonatal buccal epigenome as an informative molecular lens into preterm brain injury</title>
 <id>https://doi.org/10.21203/rs.3.rs-11581673/v1</id>
@@ -13,6 +45,17 @@
 <author><name>Kobor M, Konwar C, Edwards K, Zhuang B et al.</name></author>
 <category term="Epigenetics &amp; chromatin"/>
 <summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin&lt;/b&gt; — Research Square&lt;/p&gt;&lt;p&gt;Kobor M, Konwar C, Edwards K, Zhuang B et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: DNA methylation, epigenetic*, epigenom*, methylome&lt;/i&gt;&lt;/p&gt;&lt;p&gt; Abstract    Background  White matter injury (WMI) is a prevalent brain injury in preterm infants. Although MRI can identify WMI early in life, mechanisms underlying WMI heterogeneity remain unclear. DNA methylation (DNAme), an epigenetic mark responsive to environmental exposures, may capture molecular variation relevant to WMI. Methods  We prospectively recruited infants born very preterm at 3 Canadian neonatal intensive care units from 2015 to 2019. The discovery cohort comprised 95 infants with neonatal and term-equivalent age (TEA) buccal samples. A non-overlapping subset of 46 infants from the same cohort provided additional samples at 36 months. Results  Among 95 infants, WMI volume was associated with neonatal DNAme at 32 individual CpGs and 2 co-methylated regions (FDR   0.03). At TEA, 25 of 34 loci had the same direction of effect as in the neonatal period, and effect sizes were correlated with neonatal effect sizes but smaller. In the validation subset, neonatal effect sizes were concordant with those at TEA but concordance was no longer significant at 36 months. Lower DNAme at 4 WMI-associated loci was linked to higher odds of culture-positive infection. While higher WMI volume was associated with poorer motor outcomes, no significant mediation through WMI-associated DNAme loci was observed. Conclusion  WMI-associated DNAme patterns are detectable in the neonatal methylome and persist to TEA. Overlap between WMI- and infection-associated DNAme signals may reflect a shared epigenetic record of the neonatal inflammatory milieu. The buccal epigenome may offer a noninvasive window into the molecular correlates of WMI. &lt;/p&gt;</summary>
+</entry>
+<entry>
+<title>DNA Methylation and Long Non-Coding RNA Signatures Linking Environmental Exposures to Non-Hodgkin Lymphoma: A Narrative Review and Proposed ItGxE–InterLymph Study Design</title>
+<id>https://doi.org/10.20944/preprints202612.2416.v1</id>
+<link href="https://doi.org/10.20944/preprints202612.2416.v1"/>
+<updated>2026-12-22T00:00:00Z</updated>
+<published>2026-12-22T00:00:00Z</published>
+<author><name>Utili A, Piro S, Russo V, Papini I et al.</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<category term="Cancer genomics"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin · Cancer genomics&lt;/b&gt; — Preprints.org&lt;/p&gt;&lt;p&gt;Utili A, Piro S, Russo V, Papini I et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: DNA methylation, cell-free DNA, liquid biops*&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Non-Hodgkin lymphoma (NHL) includes heterogeneous lymphoid malignancies where delayed diagnosis compromises survival, yet reliable non-invasive tools for early detection and prognostic stratification remain scarce. This narrative review synthesizes current molecular evidence linking major occupational and environmental exposures, such as chemical solvents, formaldehyde, pesticides, and heavy metals, to aberrant DNA/histone methylation and long non-coding RNA (lncRNA) dysregulation, and analyzes their relevance to lymphomagenesis and NHL liquid biopsy. Across different classes, exposures converge on global DNA hypomethylation (LINE-1 and Alu), promoter hypermethylation of tumor-suppressor and DNA-repair genes (p15, p16/CDKN2A, and ERCC3), and cancer-associated lncRNA alterations, including DNMT1-mediated LINC00173 silencing in benzene-exposed workers and lymphoma cohorts, alongside heavy-metal- and pesticide-responsive transcripts (MALAT1, HOTAIR, MEG3, H19, ABHD11-AS1, and Nrf2-linked axes). On the other hand, NHL studies indicate that peripheral blood leukocyte and cell-free DNA methylation signatures (135-CpG PAX5/HOX risk scores, p16, SHP1, AHRR, and LINE-1) together with subtype-specific circulating lncRNAs (HOTAIR, SNHG15, ROR1-AS1, MALAT1, and MINCR) can discriminate cases from controls and predict NHL risk and survival. Building on these results, we outline a proposed study design: a translational case–control study within the Florence (ISPRO) biobank of the multicenter ItGxE–InterLymph study (100 NHL patients and 60 healthy population controls) integrating leukocyte pyrosequencing, plasma exosomal lncRNA RT-qPCR, clinical follow-up, and lifetime occupational histories to establish a multi-biomarker panel for early NHL detection and personalized management.&lt;/p&gt;</summary>
 </entry>
 <entry>
 <title>The bovine blood epigenome provides complementary information to the genome for predicting complex traits</title>

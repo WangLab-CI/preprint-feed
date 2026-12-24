@@ -1,5 +1,60 @@
 [
 {
+"doi": "10.21203/rs.3.rs-9998866/v1",
+"title": "Somatic structural variation-mediated cis-regulatory alterations across 9,736 cancer whole genomes",
+"authors": "Creighton C, Zhang Y, Chen F.",
+"abstract": " Abstract    Somatic Structural Variants (SVs) greatly shape the cancer genome and transcriptome. Across an expanded cohort of 9736 tumors with Whole Genome Sequencing combined with RNA sequencing or DNA methylation data, we systematically cataloged and explored gene-level somatic SV-mediated cis-regulatory alterations, independent of DNA copy number. Over four times as many significant genes were identified in our cohort as in previous efforts involving much smaller cohorts. Genes over-expressed with SVs included those with oncogenic functions, essential for cell growth, or involving metabolism, while genes under-expressed with SVs included tumor suppressor genes. Mechanisms of cis-regulatory alteration included translocation or deletion of enhancers and altered DNA methylation of CpG Islands or enhancers. After accounting for other genomic alteration classes, SV-altered cis-regulation or gene disruption extended the cases somatically altered for PI3K/Akt/mTOR and Receptor Tyrosine Kinase pathways by an additional 7% and 36%, respectively. Somatic SVs considerably expand the landscape of somatically deregulated genes. ",
+"date": "2026-12-23",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-9998866/v1",
+"topics": [
+"Epigenetics & chromatin",
+"Cancer genomics"
+],
+"topics_short": [
+"Epigenetics",
+"Cancer"
+],
+"slugs": [
+"epigenetics-chromatin",
+"cancer-genomics"
+],
+"score": 9,
+"hits": [
+"DNA methylation",
+"cancer genom*",
+"cis-regulatory",
+"whole genome sequencing"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12117537/v1",
+"title": "The Role of MMP12-Mediated MAPK Signaling in the Therapeutic Effects of WenTongGanPi Decoction on Ulcerative Colitis: A Study Integrating Single-Cell Transcriptomics, Network Pharmacology, and Animal Experiments",
+"authors": "hu x, li y, liu a, wang l, xia j, liu c, liu y.",
+"abstract": " Abstract    Ulcerative colitis (UC) is a chronic, relapsing inflammatory bowel disease with limited therapeutic options. WenTongGanPi Decoction (WTGPD) has shown intestinal barrier-protective effects in diarrhea-predominant irritable bowel syndrome (IBS-D), but its effects on UC and the underlying mechanisms remain unclear. In this study, the chemical constituents of WTGPD were characterized by UPLC-Q-Exactive-MS, and network pharmacology was used to identify candidate active constituents and UC-associated targets. Single-cell RNA sequencing (scRNA-seq) data were further analyzed to characterize cell composition and gene expression profiles, assess intercellular communication, and explore changes in gene regulatory networks via in silico knockout. In a DSS-induced colitis model in BALB/c mice, the therapeutic effects of WTGPD were evaluated using DAI, colon length, histopathology, AB-PAS staining, and immunofluorescence of tight junction proteins; the expression of IL-1β, TNF-α, IL-6, MMP12, and MAPK-related proteins was examined by RT-qPCR and Western blotting. Network pharmacology identified 13 candidate active constituents and 185 shared targets, with KEGG analysis showing significant enrichment of the MAPK signaling pathway. Single-cell analysis revealed elevated MMP12 expression in macrophages from patients with UC, and in silico MMP12 knockout caused more extensive perturbations of the gene regulatory network, with differentially expressed genes enriched in the MAPK pathway. In vivo, WTGPD attenuated the increase in DAI and colon shortening in DSS-treated mice, alleviated histopathological damage, and restored goblet cell numbers and the expression of tight junction proteins (Claudin-1, ZO-1, and Occludin). WTGPD also reduced the mRNA levels of IL-1β, TNF-α, and IL-6, as well as MMP12 protein expression and the phosphorylation of p38, JNK, and ERK. Collectively, WTGPD alleviates DSS-induced colitis and protects the intestinal mucosal barrier in mice, associated with reduced MMP12 expression and decreased p38, JNK, and ERK phosphorylation, suggesting the involvement of an MMP12-associated MAPK regulatory network. ",
+"date": "2026-12-23",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12117537/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 6,
+"hits": [
+"scRNA-seq",
+"single cell"
+]
+},
+{
 "doi": "10.64898/2026.12.21.26370687",
 "title": "An ultra-low input, ultra-high sensitivity tumor-informed WGS-based minimal residual disease assay for solid tumors",
 "authors": "Lou, M.; Ho, E.; Saelee, S. L.; Garcia-Montoya, G.; Kaur, H.; Ngo, S.; Snyder, J.; Graf Grachet, N.; Asgharian, H.; Harwood, M.; Wang, Y.; Kukricar, M.; Sahraeian, S. M.; Wong, P. M.; Lakshmanan, L. N.; Qi, T.; Odinokov, D.; Lau, Y. T.; Hsia, A. G. H.; Yean, P. P. S.; Yi, A. T. X.; Hnin, N. Y. P.; Wang, L. Y.; Tan, G. T.; Tan, A.; Yap, Y. S.; Tan, D.; Tan, I.; Mohiyuddin, M.; Penkler, J.-A.; Skanderup, A.; Utiramerur, S.; Kumar, D.",
@@ -52,6 +107,159 @@
 ]
 },
 {
+"doi": "10.21203/rs.3.rs-11640466/v1",
+"title": "Non-invasive prenatal screening using cell-free DNA in pregnancies with low first-trimester serum markers: a multicenter retrospective cohort study",
+"authors": "Hsoumi F, Lopez M, Curis E, Laguillier-Morizot C, Launay E, Gabriel P, Panissard C, Barthelemy M, Heddar A, Sroussi J, Dommergues M, Picone O, Vivanti A, Valentin M, Bouchghoul H, Ceccaldi PF, Rosefort A, Carbillon L, Tsatsaris V, Rosenblatt J, Jouannic JM, Salomon L, Dupont JM, Guibourdenche J, Khattabi LE.",
+"abstract": " Abstract    Background  Cell-free DNA-based non-invasive prenatal screening has improved screening for common trisomies, but its cost often restricts it to pregnancies above a combined-risk threshold. Low first-trimester maternal serum markers (pregnancy-associated plasma protein A and free β-human chorionic gonadotropin) are associated with an increased risk of trisomy, yet no guideline addresses cell-free DNA screening in this situation. We evaluated its performance in this setting. Methods  In this multicenter retrospective cohort study in two French university hospital laboratories (2017–2020), we included singleton pregnancies screened because pregnancy-associated plasma protein A and/or free β-human chorionic gonadotropin was ≤ 0.3 multiples of the median. The reference group comprised moderate-to-high-risk pregnancies with both markers between 0.31 and 4.99 multiples of the median, matched for maternal and gestational age. The primary outcome was screening performance for trisomies 21, 18 and 13. Secondary outcomes were the distribution of trisomies, test failures, and pregnancy outcomes. Groups were compared using mixed-effects models accounting for matching, or Fisher’s exact test. Results  Of 534 eligible pregnancies, 347 had a known outcome and were compared with 782 reference pregnancies. The screen-positive rate was higher in the study group (4.32% vs 1.53%, p  ",
+"date": "2026-12-23",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11640466/v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 5,
+"hits": [
+"cell-free DNA"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11812006/v1",
+"title": "Integrated bulk and single-cell transcriptomic analyses identify a ferro-aging-related three- gene signature and exploratory immune associations in papillary thyroid carcinoma",
+"authors": "Shanlin H, Liang Z, Xiaoyu L.",
+"abstract": " Abstract    Ferro-aging denotes a chronic, sublethal iron–lipid dysregulation state distinct from acute ferroptosis, unexamined in papillary thyroid carcinoma (PTC). GSE33630 served as discovery; GSE58545 (different platform) and GSE29265 (tumor–normal pairs) as independent cohorts. Differentially expressed genes were intersected with 95 published ferro-aging genes; hub genes were the intersection of LASSO, SVM-RFE and random-forest selections. Models were evaluated by within-cohort cross-validation; a locked discovery-fitted model was transported, with subject-level folds, bootstrap intervals and decile calibration. Comparisons included the 16-gene thyroid differentiation score (TDS), a 16-combination benchmark, clinical annotations, GSVA immune scores, single-cell expression and TG/PAX8 comparator knockouts. Fourteen ferro-aging genes were differentially expressed, and DPP4, NOX4 and NR1D1 were selected by all three algorithms. Within-cohort AUCs were 0.951 (95% CI 0.885–0.998), 0.963 (0.889–1.000) and 0.950 (0.850–1.000): expected for tumor versus non-tumorous thyroid, not indeterminate-nodule diagnosis. The locked model gave AUCs of 0.979 (in-sample), 1.000 (complete separation) and 0.950, but Brier scores rose to 0.034, 0.510 and 0.407, with expected calibration errors of 0.126, 0.538 and 0.441; ranking transported, probabilities did not. AUCs did not differ significantly from TDS (DeLong p = 0.25–0.69; no equivalence test), and within-cohort Brier was 43% and 41% lower in the independent cohorts. Gene-level overlap with neighboring stress programs was low (Jaccard 0.018–0.043), although the ssGSEA score correlated with senescence (rho = 0.803). DPP4 localized to thyrocytes, but TG and PAX8 knockouts shared 96 and 89 of its top-100 perturbed genes. The signature is hypothesis-generating; ferro-aging activation and DPP4-specific differentiation control are not demonstrated. ",
+"date": "2026-12-23",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11812006/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12202707/v1",
+"title": "Large Language Models in Genomics: A Systematic Review and Evaluation-Reporting Audit of the Evidence Base",
+"authors": "Joshi D.",
+"abstract": " Abstract       Objective.   Large language models (LLMs) are applied across genomics, but whether the evaluations behind published claims are credibly reported is unchecked. We mapped LLM uses in genomics and audited how often studies report credible-evaluation safeguards: leakage controls, non-trivial baselines, held-out designs, input-reliance checks, repeatability, code and data availability, and clinical validation.   Methods.   We searched Europe PMC and arXiv (15 November 2026; 2023–present), screening 2,550 records. Under a strict scope, 406 studies were full-text-coded against a structured rubric. Coding was verified in three stages: blinded human dual coding of an 84-study subset with adjudication, a quote-existence pass, and independent dual-pass consolidation of all 406 studies by an LLM (dataset v1.2).   Results.   Leakage controls were reported by 32.0% of studies (130/406), a non-trivial baseline by 56.4%, a held-out design by 41.1% (20.2% under a strict external/time-split-only rule), an input-reliance check by 27.8%, repeatability by 25.9%, and code and data both public for 57.4%. Exactly 1 study (0.2%) reported prospective clinical validation. The mean reporting count was 2.35 of 6 (1.94 under the strict variant). Reporting showed no consistent improvement by year and trailed on design items in clinical question-answering/reporting. The items do not form a single dimension: design items correlate (leakage × held-out φ = 0.50); transparency is essentially independent of them. A post hoc validation corpus (46 Scopus-unique studies; 40 proceedings; 54.5% retrieved; single-pass coded) showed lower point estimates (mean 1.65).   Conclusion.   Evaluation reporting in this literature is weak in measurable ways: most safeguards are reported by a minority of studies, outside the design cluster, they are independent, and almost none of the evidence is clinically prospective. All rates are conditional on the stated rubric; the minority status of most safeguards is robust to stricter variants, while the held-out rate is rule-sensitive (reported under alternative rules). An eight-item evaluation-reporting checklist is proposed.   ",
+"date": "2026-12-23",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12202707/v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 4,
+"hits": [
+"language model*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12053422/v1",
+"title": "Integrative Profiling of the Frizzled Gene Family Prioritizes FZD6 as a Prognostic and Tumor-Promoting Candidate in Glioma",
+"authors": "Zhao Y, Song Y, Xuan H, Sun N, Ma W, Yu D, Yan Y, Sun Z, Chen Z, Cai J, Yuan Y.",
+"abstract": " Abstract    Background  FZD6 has been implicated in glioblastoma biology, but its clinical associations, cellular distribution, and functional effects have not been examined together across glioma cohorts and experimental models. We assessed FZD6 in the context of the Frizzled family and tested its contribution to glioblastoma phenotypes. Methods  FZD1–FZD10 were profiled in The Cancer Genome Atlas (TCGA) glioma cohort, and FZD6-associated clinical findings were evaluated in the Chinese Glioma Genome Atlas (CGGA) mRNAseq_325 cohort. Single-cell and spatial transcriptomic data were used to examine FZD6 distribution. FZD6 was perturbed in LN229 and patient-derived HG7 cells, followed by proliferation and migration assays and an orthotopic xenograft experiment. CHIR99021 and XAV939 rescue experiments assessed the contribution of Wnt/β-catenin-associated signaling. Results  FZD6 was prioritized from the family comparison based on its associations with higher grade, adverse molecular features, and shorter overall survival. The survival association was reproduced in CGGA; standardized FZD6 expression remained associated with survival after covariate adjustment (HR = 1.42, 95% CI 1.14–1.76; P = 0.0018). Single-cell and spatial analyses showed that FZD6 transcripts were heterogeneously distributed. FZD6 knockdown reduced glioma-cell proliferation and migration and suppressed orthotopic tumor growth, whereas overexpression produced effects in the opposite direction. CHIR99021 and XAV939 partially reversed cellular effects associated with FZD6 perturbation. Conclusions  Across patient cohorts and experimental models, FZD6 expression was associated with adverse glioma features, and FZD6 perturbation altered glioblastoma-cell behavior and orthotopic tumor growth. Rescue experiments implicate Wnt/β-catenin-associated signaling in the cellular effects observed in these models. ",
+"date": "2026-12-23",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12053422/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 3,
+"hits": [
+"single cell",
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12201908/v1",
+"title": "Trisomy 21 impairs B-lineage transcription factor-enhancer priming in fetal haematopoiesis",
+"authors": "Tsaniras SC.",
+"abstract": " Abstract    Trisomy 21 is associated with impaired fetal B lymphopoiesis, but the regulatory basis of this defect remains unclear. Here, I reanalyse paired single-cell RNA-seq and ATAC-seq data from human fetal haematopoiesis to define how trisomy 21 alters early B-lineage specification. Donor-aware transcriptomic, chromatin, pseudotime, motif, enhancer–gene and eRegulon analyses show that trisomy 21 progenitors fail to acquire an upstream B-lineage regulatory state. This defect is marked by reduced EBF1/PAX5/TCF3/IRF8 motif activity, attenuated opening of B-gene-linked enhancers and weaker B-lineage transcriptional output. These findings identify impaired B-lineage motif–enhancer priming as a chromatin-level mechanism contributing to defective fetal B-cell development in Down syndrome. ",
+"date": "2026-12-23",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12201908/v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 3,
+"hits": [
+"ATAC-seq",
+"chromatin"
+]
+},
+{
+"doi": "10.20944/preprints202612.2394.v1",
+"title": "Clonal Evolution and Lineage Plasticity in Relapsed/Refractory Multiple Myeloma: Mechanistic Insights and Therapeutic Strategies",
+"authors": "Izuegbuna O.",
+"abstract": "Despite quadruplet induction, autologous stem cell transplantation, and T-cell redirection against B-cell maturation antigen (BCMA) and G protein-coupled receptor class C group 5 member D (GPRC5D), relapse remains the prevailing trajectory in multiple myeloma. Therapeutic failure was long explained through a purely neo-Darwinian lens of somatic genetic selection, yet longitudinal multi-omics has revealed that a substantial fraction of patients relapse with pan-refractory disease without any new driver mutation. This review synthesises the genetic and non-genetic mechanisms that jointly drive relapsed/refractory disease. It first outlines the transcriptional circuitry that enforces terminal plasma cell identity, emphasising that the ancestral B-lymphoid programme is silenced chromatin-structurally rather than deleted and therefore remains available for reactivation. It then examines the Darwinian clonal architectures, the spatial compartmentalisation of focal lesions, and the mutational processes that accelerate subclonal diversification: therapy-induced signatures, APOBEC-mediated deamination, and telomere crisis. Against this background, it details how dedifferentiation and lineage plasticity confer simultaneous cross-class resistance by attenuation of the IRE1α–XBP1s axis which neutralises proteasome inhibitors, decouples MYC from IKZF1/IKZF3 degradation, and epigenetic silencing, extinguishing CD38, BCMA and GPRC5D without structural gene loss. It analyses how chimeric antigen receptor (CAR) T-cell persistence and continuous bispecific dosing impose divergent selective regimens that generate distinct patterns of antigen escape and T-cell exhaustion, with direct implications for sequencing. Finally, it appraises emerging strategies: potent cereblon E3 ligase modulators, epigenetic re-sensitisation, trispecific engagers, dual-antigen CAR constructs, γ-secretase inhibition, and liquid-biopsy-guided adaptation, arguing that plasticity must be intercepted early rather than reversed late.",
+"date": "2026-12-22",
+"version": 1,
+"source": "Preprints.org",
+"category": "",
+"url": "https://doi.org/10.20944/preprints202612.2394.v1",
+"topics": [
+"Cancer genomics",
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Cancer",
+"Epigenetics"
+],
+"slugs": [
+"cancer-genomics",
+"epigenetics-chromatin"
+],
+"score": 8,
+"hits": [
+"chromatin",
+"clonal evolution",
+"driver mutation*",
+"epigenetic*",
+"liquid biops*"
+]
+},
+{
 "doi": "10.21203/rs.3.rs-11581673/v1",
 "title": "The neonatal buccal epigenome as an informative molecular lens into preterm brain injury",
 "authors": "Kobor M, Konwar C, Edwards K, Zhuang B, Selvanathan T, Au-Young S, Guo T, Chau V, Chau C, MacIsaac JJL, Grunau R, Miller S.",
@@ -76,6 +284,35 @@
 "epigenetic*",
 "epigenom*",
 "methylome"
+]
+},
+{
+"doi": "10.20944/preprints202612.2416.v1",
+"title": "DNA Methylation and Long Non-Coding RNA Signatures Linking Environmental Exposures to Non-Hodgkin Lymphoma: A Narrative Review and Proposed ItGxE–InterLymph Study Design",
+"authors": "Utili A, Piro S, Russo V, Papini I, Bisanzi S, Sani C, Polvani S, Pacifici M, Cocco P, Miligi L, Peluso M.",
+"abstract": "Non-Hodgkin lymphoma (NHL) includes heterogeneous lymphoid malignancies where delayed diagnosis compromises survival, yet reliable non-invasive tools for early detection and prognostic stratification remain scarce. This narrative review synthesizes current molecular evidence linking major occupational and environmental exposures, such as chemical solvents, formaldehyde, pesticides, and heavy metals, to aberrant DNA/histone methylation and long non-coding RNA (lncRNA) dysregulation, and analyzes their relevance to lymphomagenesis and NHL liquid biopsy. Across different classes, exposures converge on global DNA hypomethylation (LINE-1 and Alu), promoter hypermethylation of tumor-suppressor and DNA-repair genes (p15, p16/CDKN2A, and ERCC3), and cancer-associated lncRNA alterations, including DNMT1-mediated LINC00173 silencing in benzene-exposed workers and lymphoma cohorts, alongside heavy-metal- and pesticide-responsive transcripts (MALAT1, HOTAIR, MEG3, H19, ABHD11-AS1, and Nrf2-linked axes). On the other hand, NHL studies indicate that peripheral blood leukocyte and cell-free DNA methylation signatures (135-CpG PAX5/HOX risk scores, p16, SHP1, AHRR, and LINE-1) together with subtype-specific circulating lncRNAs (HOTAIR, SNHG15, ROR1-AS1, MALAT1, and MINCR) can discriminate cases from controls and predict NHL risk and survival. Building on these results, we outline a proposed study design: a translational case–control study within the Florence (ISPRO) biobank of the multicenter ItGxE–InterLymph study (100 NHL patients and 60 healthy population controls) integrating leukocyte pyrosequencing, plasma exosomal lncRNA RT-qPCR, clinical follow-up, and lifetime occupational histories to establish a multi-biomarker panel for early NHL detection and personalized management.",
+"date": "2026-12-22",
+"version": 1,
+"source": "Preprints.org",
+"category": "",
+"url": "https://doi.org/10.20944/preprints202612.2416.v1",
+"topics": [
+"Epigenetics & chromatin",
+"Cancer genomics"
+],
+"topics_short": [
+"Epigenetics",
+"Cancer"
+],
+"slugs": [
+"epigenetics-chromatin",
+"cancer-genomics"
+],
+"score": 6,
+"hits": [
+"DNA methylation",
+"cell-free DNA",
+"liquid biops*"
 ]
 },
 {
@@ -250,30 +487,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-12186995/v1",
-"title": "Granulosa-cell chromatin aging concentrates menopause-timing heritability and nominates genome-maintenance candidate genes",
-"authors": "Huang L.",
-"abstract": " Abstract    Female reproductive lifespan is set long before menopause, yet how genetic risk maps to ovarian cell types remains unresolved. We integrate pan-tissue sex-by-age multi-omics (mouse scATAC-seq across 22 tissues; human GTEx RNA) with genetic dissection of age at natural menopause (ANM). Granulosa open chromatin shows significant ANM heritability enrichment (53×, p = 0.014, total-share test; conditional coefficient beyond baseline-LD z = + 0.69, p = 0.49; per-animal pseudobulk 95×, p = 0.005); the aging-DAR subfraction nominally concentrates it (12.3% of heritability, 873×) but not in a power-matched per-animal recompute (105×, p = 0.49), so we report this as provisional. A pre-specified five-channel evidence hierarchy (TWAS, coloc.abf, SMR/HEIDI, multi-SNP SMR, coloc.susie) with a TWAS preprocessing-route sensitivity nominates Tier-1 POLG and NBR1 and Tier-2 UIMC1 and PRIM1. PRIM1 nominally colocalizes with serum AMH (PP4 = 0.857); a testis × male-infertility control is null, consistent with ovary-biased action. ",
-"date": "2026-12-22",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12186995/v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 4,
-"hits": [
-"chromatin"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-12037572/v1",
 "title": "Single-cell analysis of human bone metastases reveals osteoclast–macrophage immune circuits targetable through CTSK, CSF1R and CD74",
 "authors": "liu g, ma h, zhao x.",
@@ -295,6 +508,30 @@
 "score": 4,
 "hits": [
 "single cell"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12186995/v1",
+"title": "Granulosa-cell chromatin aging concentrates menopause-timing heritability and nominates genome-maintenance candidate genes",
+"authors": "Huang L.",
+"abstract": " Abstract    Female reproductive lifespan is set long before menopause, yet how genetic risk maps to ovarian cell types remains unresolved. We integrate pan-tissue sex-by-age multi-omics (mouse scATAC-seq across 22 tissues; human GTEx RNA) with genetic dissection of age at natural menopause (ANM). Granulosa open chromatin shows significant ANM heritability enrichment (53×, p = 0.014, total-share test; conditional coefficient beyond baseline-LD z = + 0.69, p = 0.49; per-animal pseudobulk 95×, p = 0.005); the aging-DAR subfraction nominally concentrates it (12.3% of heritability, 873×) but not in a power-matched per-animal recompute (105×, p = 0.49), so we report this as provisional. A pre-specified five-channel evidence hierarchy (TWAS, coloc.abf, SMR/HEIDI, multi-SNP SMR, coloc.susie) with a TWAS preprocessing-route sensitivity nominates Tier-1 POLG and NBR1 and Tier-2 UIMC1 and PRIM1. PRIM1 nominally colocalizes with serum AMH (PP4 = 0.857); a testis × male-infertility control is null, consistent with ovary-biased action. ",
+"date": "2026-12-22",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12186995/v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 4,
+"hits": [
+"chromatin"
 ]
 },
 {
@@ -420,6 +657,56 @@
 ]
 },
 {
+"doi": "10.20944/preprints202612.2389.v1",
+"title": "The POSTN–αvβ5 Axis May Drive a Three-Cell Profibrotic Positive-Feedback Circuit Among Myofibroblasts, Macrophages, and KRT5-/KRT17+  Basal Epithelial Cells in Idiopathic Pulmonary Fibrosis",
+"authors": "Chen J, Yang L, Xing Y, Wu Z, Wang D, Ye H.",
+"abstract": "In idiopathic pulmonary fibrosis (IPF), we hypothesized that the POSTN–αvβ5 axis orchestrates a three-cell profibrotic positive-feedback circuit of myofibroblasts, macrophages, and KRT5-/KRT17+ basal epithelial cells. Periostin (POSTN), a fibrosis biomarker and ligand of integrins αvβ3 and αvβ5, has unclear cellular sources, αvβ5 distribution, and recipient-cell programs. We re-analyzed three public human lung single-cell RNA-seq cohorts (GSE136831, GSE135893, GSE122960) and one Xenium spatial dataset (GSE250346), defining αvβ3/αvβ5 by ITGAV–ITGB3/ITGB5 mRNA co-positivity and inferring communication with disease-stratified LIANA. POSTN arose from disease-induced myofibroblasts (2.94% to 56.83%) and constitutive endothelial cells. αvβ5 co-positivity was highest in KRT5-/KRT17+ basal and stromal cells, intermediate in SPP1+ macrophages, and lowest in endothelial cells; SPP1+ macrophages were enriched for αvβ3 and αvβ5 across all cohorts. POSTN→αvβ5 and TGFB1→TGFBR1 edges occurred in IPF but not control, and spatial data showed SPP1+ macrophages and basal cells abutting POSTN+ myofibroblasts. These findings support a candidate three-cell feedback hypothesis in which dual-source POSTN acts through αvβ5 on profibrotic macrophages and basal cells that signal back via TGFB1 to amplify POSTN; causal closure requires functional validation, as this is a secondary analysis of public omics data.",
+"date": "2026-12-22",
+"version": 1,
+"source": "Preprints.org",
+"category": "",
+"url": "https://doi.org/10.20944/preprints202612.2389.v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"Xenium",
+"single cell"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12190344/v1",
+"title": "Multi-platform transcriptomic discovery and independent evaluation of MET-, IFI27- and TNS4-associated RNA detection in pancreatic ductal adenocarcinoma",
+"authors": "Fanijavadi¹˒² S.",
+"abstract": " Abstract    Background  Pancreatic ductal adenocarcinoma (PDAC) exhibits substantial molecular and cellular heterogeneity, limiting the identification of reliable tumor-associated markers. This study aimed to identify candidate RNA markers, characterize their biological associations, and independently evaluate their reproducibility and cellular specificity. Methods  Bulk, single-cell, single-nucleus, long-read, and spatial transcriptomic datasets were integrated. Genome-wide marker screening evaluated individual and combinatorial RNA detection using descriptive sensitivity, specificity, and balanced accuracy. Independent external evaluation incorporated ambient RNA correction, cell-type-specific background detection, patient-weighted comparisons, within-patient paired analyses, and leave-one-patient-out sensitivity assessments. Expression associations and differences were evaluated using Spearman correlations, Wilcoxon rank-sum tests, and regression models, as appropriate. Results  Genome-wide screening of 32,738 gene features across 10,536 malignant-like and 1,513 adjacent-normal ductal-like cells identified IFI27 as a candidate individual marker (balanced accuracy, 83.52%). MET–IFI27 co-detection achieved 97.62% specificity and 52.37% sensitivity in the discovery population. Independent evaluation of 44,019 pancreatic cells from six donors and 224,988 nuclei from 43 PDAC patients supported positive malignant-associated detection differences for MET, IFI27, MET–IFI27, TNS4, and MET–TNS4. These differences persisted following individual patient omission in the untreated paired cohort. However, substantial vascular MET–IFI27 co-detection persisted following ambient RNA correction. Malignant detection of (MET OR CD44) AND KLK8 decreased from 22.04% in the discovery population to 0.19% in the independent PDAC cohort. Bulk transcriptomic analyses demonstrated elevated CD44v6-associated exon expression, whereas CD44v9-associated expression showed no significant difference. Long-read analyses across ten pancreatic cancer cell lines identified positive associations between MET expression and both CD44 variable exon-associated transcript groups. SMO exhibited limited malignant-like cellular detection despite its positive bulk expression association with CD44. Spatial analysis of 23,436 spots across five PDAC specimens demonstrated heterogeneous candidate RNA co-detection. Conclusions  Integrative transcriptomic analysis and independent external evaluation support selected malignant-associated RNA detection patterns while revealing substantial limitations in malignant-cell coverage, cellular specificity, and cross-dataset generalizability. These findings provide a framework for candidate marker prioritization and subsequent experimental validation without establishing clinical diagnostic performance or therapeutic selectivity. ",
+"date": "2026-12-22",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12190344/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"single cell",
+"spatial transcriptomic*"
+]
+},
+{
 "doi": "10.21203/rs.3.rs-10996649/v1",
 "title": "NDUFA4, DPM3 and YBX1 are potential actionable therapeutic candidates associated with MUC4 mucin in the early onset of pancreatic intraepithelial neoplasia",
 "authors": "Jonckheere N, Duchêne B, Labous L, Aboulouard S, Skrypek N, Boukrout N, Wisztorski M, Fournier I, Seuningen IV.",
@@ -467,31 +754,6 @@
 "hits": [
 "cancer genom*",
 "tumo* microenvironment"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-12190344/v1",
-"title": "Multi-platform transcriptomic discovery and independent evaluation of MET-, IFI27- and TNS4-associated RNA detection in pancreatic ductal adenocarcinoma",
-"authors": "Fanijavadi¹˒² S.",
-"abstract": " Abstract    Background  Pancreatic ductal adenocarcinoma (PDAC) exhibits substantial molecular and cellular heterogeneity, limiting the identification of reliable tumor-associated markers. This study aimed to identify candidate RNA markers, characterize their biological associations, and independently evaluate their reproducibility and cellular specificity. Methods  Bulk, single-cell, single-nucleus, long-read, and spatial transcriptomic datasets were integrated. Genome-wide marker screening evaluated individual and combinatorial RNA detection using descriptive sensitivity, specificity, and balanced accuracy. Independent external evaluation incorporated ambient RNA correction, cell-type-specific background detection, patient-weighted comparisons, within-patient paired analyses, and leave-one-patient-out sensitivity assessments. Expression associations and differences were evaluated using Spearman correlations, Wilcoxon rank-sum tests, and regression models, as appropriate. Results  Genome-wide screening of 32,738 gene features across 10,536 malignant-like and 1,513 adjacent-normal ductal-like cells identified IFI27 as a candidate individual marker (balanced accuracy, 83.52%). MET–IFI27 co-detection achieved 97.62% specificity and 52.37% sensitivity in the discovery population. Independent evaluation of 44,019 pancreatic cells from six donors and 224,988 nuclei from 43 PDAC patients supported positive malignant-associated detection differences for MET, IFI27, MET–IFI27, TNS4, and MET–TNS4. These differences persisted following individual patient omission in the untreated paired cohort. However, substantial vascular MET–IFI27 co-detection persisted following ambient RNA correction. Malignant detection of (MET OR CD44) AND KLK8 decreased from 22.04% in the discovery population to 0.19% in the independent PDAC cohort. Bulk transcriptomic analyses demonstrated elevated CD44v6-associated exon expression, whereas CD44v9-associated expression showed no significant difference. Long-read analyses across ten pancreatic cancer cell lines identified positive associations between MET expression and both CD44 variable exon-associated transcript groups. SMO exhibited limited malignant-like cellular detection despite its positive bulk expression association with CD44. Spatial analysis of 23,436 spots across five PDAC specimens demonstrated heterogeneous candidate RNA co-detection. Conclusions  Integrative transcriptomic analysis and independent external evaluation support selected malignant-associated RNA detection patterns while revealing substantial limitations in malignant-cell coverage, cellular specificity, and cross-dataset generalizability. These findings provide a framework for candidate marker prioritization and subsequent experimental validation without establishing clinical diagnostic performance or therapeutic selectivity. ",
-"date": "2026-12-22",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12190344/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 2,
-"hits": [
-"single cell",
-"spatial transcriptomic*"
 ]
 },
 {
@@ -1248,30 +1510,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-11995472/v1",
-"title": "XpertTrim: A Machine-Learning-Guided Pipeline for Sample- Specific Quality Control and Read Trimming of Shotgun Metagenomic Sequencing Data",
-"authors": "Ashraf M, Qayyum H, Kayani MUR.",
-"abstract": " Abstract    Data preprocessing, comprising quality control and read trimming, directly influences the results of metagenomic analyses. Quality reports are usually interpreted manually, which does not scale to hundreds of samples, and a single set of trimming parameters is then applied to every sample regardless of its quality profile. Because there is no consensus on how much trimming is sufficient, these choices are difficult to reproduce: aggressive trimming can reduce the recovery of metagenome-assembled genomes (MAGs), whereas lenient filtering retains low-quality bases. We developed XpertTrim, an automated pipeline that interprets nine FastQC modules for each sample and selects fastp filtering and trimming parameters using machine-learning and rule-based decision modules. Each corrective action is bounded by a read-retention requirement, and the reason for every decision is recorded. On simulated data, the 3′ quality model resolved 44.2% of defective samples while retaining 82.6% of their bases. On 106 real human gut metagenomes (3.04 billion read pairs), XpertTrim reduced the number of failed FastQC modules from 131 to 39, compared with 107 for default fastp and 106 for a fixed manual script, and left 76 samples without a FAIL verdict in any module, compared with 41 for each comparator. Its base retention was 86.7% (95.3% and 90.9% for the comparators), and its read-pair retention was comparable to that of the manual script (median 96.1% versus 96.7%). XpertTrim replaces uniform preprocessing with sample-specific parameter selection that balances quality correction against the loss of usable reads. It is available under the MIT licence at https://github.com/mubeenrajpoot/XpertTrim. ",
-"date": "2026-12-21",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11995472/v1",
-"topics": [
-"Computational & ML biology"
-],
-"topics_short": [
-"ML"
-],
-"slugs": [
-"computational-ml-biology"
-],
-"score": 4,
-"hits": [
-"machine learning"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-11986248/v1",
 "title": "Integrative in silico and experimental characterization of HOXB-AS1 and HOXC-AS2 as prognostic long non-coding RNAs in glioma",
 "authors": "Bouchra O, Khayari AE, Laalouhmi F, Guendouzi SE, Baha CE, Essalihi A, Khadrouf Z, Khadiri K, Bouchmaa N, Mrid RB, Lakhdar A, Fatimy RE, Karkouri M.",
@@ -1297,6 +1535,30 @@
 "hits": [
 "epigenetic*",
 "single cell"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11995472/v1",
+"title": "XpertTrim: A Machine-Learning-Guided Pipeline for Sample- Specific Quality Control and Read Trimming of Shotgun Metagenomic Sequencing Data",
+"authors": "Ashraf M, Qayyum H, Kayani MUR.",
+"abstract": " Abstract    Data preprocessing, comprising quality control and read trimming, directly influences the results of metagenomic analyses. Quality reports are usually interpreted manually, which does not scale to hundreds of samples, and a single set of trimming parameters is then applied to every sample regardless of its quality profile. Because there is no consensus on how much trimming is sufficient, these choices are difficult to reproduce: aggressive trimming can reduce the recovery of metagenome-assembled genomes (MAGs), whereas lenient filtering retains low-quality bases. We developed XpertTrim, an automated pipeline that interprets nine FastQC modules for each sample and selects fastp filtering and trimming parameters using machine-learning and rule-based decision modules. Each corrective action is bounded by a read-retention requirement, and the reason for every decision is recorded. On simulated data, the 3′ quality model resolved 44.2% of defective samples while retaining 82.6% of their bases. On 106 real human gut metagenomes (3.04 billion read pairs), XpertTrim reduced the number of failed FastQC modules from 131 to 39, compared with 107 for default fastp and 106 for a fixed manual script, and left 76 samples without a FAIL verdict in any module, compared with 41 for each comparator. Its base retention was 86.7% (95.3% and 90.9% for the comparators), and its read-pair retention was comparable to that of the manual script (median 96.1% versus 96.7%). XpertTrim replaces uniform preprocessing with sample-specific parameter selection that balances quality correction against the loss of usable reads. It is available under the MIT licence at https://github.com/mubeenrajpoot/XpertTrim. ",
+"date": "2026-12-21",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11995472/v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 4,
+"hits": [
+"machine learning"
 ]
 },
 {
@@ -1493,6 +1755,30 @@
 ]
 },
 {
+"doi": "10.21203/rs.3.rs-12077621/v1",
+"title": "Human metapneumovirus and respiratory syncytial virus exhibit neurotropism and trigger microglia-driven inflammatory responses",
+"authors": "Greening GJ, Geanes ES, Khanal S, Herman M, McLennan R, Bradley T.",
+"abstract": " Abstract    Human metapneumovirus (hMPV) and respiratory syncytial virus (RSV) are major causes of respiratory disease and have been associated with acute and long-term neurological complications, yet the mechanisms linking respiratory infection to central nervous system (CNS) pathology remain poorly understood. Here, we investigated the neurotropic potential and host responses of hMPV and RSV using complementary mouse models, human induced pluripotent stem cell (iPSC)-derived neural systems, iPSC-derived human forebrain cortical organoids, and single-cell transcriptomics. Following intranasal infection, both viruses were detected in the brains of infected mice and induced localized antiviral and inflammatory responses within CNS tissue. In human iPSC-derived neurons and organoids, hMPV and RSV productively infected both neuronal and non-neuronal cell populations, demonstrating broad CNS cellular tropism. Single-cell RNA sequencing revealed widespread viral transcript detection across neural cell types and identified cell type-specific antiviral, inflammatory, and metabolic response programs after viral infection. Non-neuronal populations exhibited the strongest induction of interferon-stimulated and inflammatory pathways, suggesting a disproportionate contribution to CNS immune activation during infection. Using human iPSC-derived microglia, we found that both viruses infected a small fraction of microglial cells. Despite limited infection, microglia mounted robust inflammatory responses characterized by secretion of proinflammatory cytokines and chemokines, with minimal evidence of cytotoxicity. These findings suggest that microglia may function as inflammatory amplifiers capable of translating relatively limited viral infection into broader neuroinflammatory signaling. Finally, antiviral drug repurposing screening identified compounds capable of suppressing both hMPV and RSV infection, including infection of forebrain organoids. Together, these findings establish hMPV as a potential neurotropic respiratory virus like RSV, demonstrate broad susceptibility of human CNS cell populations to hMPV and RSV infection, and identify microglial inflammatory activation as a potential mechanism linking respiratory viral infection to neurological disease. ",
+"date": "2026-12-21",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12077621/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"single cell"
+]
+},
+{
 "doi": "10.21203/rs.3.rs-11859217/v1",
 "title": "Spatially ordered signaling hubs coordinate lineage programs during mouse gastrulation and early organogenesis",
 "authors": "Xu Y, Wang J, Fu J, Lu X, Huang X, Zhao Z, Wang C, Wu J.",
@@ -1527,30 +1813,6 @@
 "source": "Research Square",
 "category": "",
 "url": "https://doi.org/10.21203/rs.3.rs-11859476/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 2,
-"hits": [
-"single cell"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-12077621/v1",
-"title": "Human metapneumovirus and respiratory syncytial virus exhibit neurotropism and trigger microglia-driven inflammatory responses",
-"authors": "Greening GJ, Geanes ES, Khanal S, Herman M, McLennan R, Bradley T.",
-"abstract": " Abstract    Human metapneumovirus (hMPV) and respiratory syncytial virus (RSV) are major causes of respiratory disease and have been associated with acute and long-term neurological complications, yet the mechanisms linking respiratory infection to central nervous system (CNS) pathology remain poorly understood. Here, we investigated the neurotropic potential and host responses of hMPV and RSV using complementary mouse models, human induced pluripotent stem cell (iPSC)-derived neural systems, iPSC-derived human forebrain cortical organoids, and single-cell transcriptomics. Following intranasal infection, both viruses were detected in the brains of infected mice and induced localized antiviral and inflammatory responses within CNS tissue. In human iPSC-derived neurons and organoids, hMPV and RSV productively infected both neuronal and non-neuronal cell populations, demonstrating broad CNS cellular tropism. Single-cell RNA sequencing revealed widespread viral transcript detection across neural cell types and identified cell type-specific antiviral, inflammatory, and metabolic response programs after viral infection. Non-neuronal populations exhibited the strongest induction of interferon-stimulated and inflammatory pathways, suggesting a disproportionate contribution to CNS immune activation during infection. Using human iPSC-derived microglia, we found that both viruses infected a small fraction of microglial cells. Despite limited infection, microglia mounted robust inflammatory responses characterized by secretion of proinflammatory cytokines and chemokines, with minimal evidence of cytotoxicity. These findings suggest that microglia may function as inflammatory amplifiers capable of translating relatively limited viral infection into broader neuroinflammatory signaling. Finally, antiviral drug repurposing screening identified compounds capable of suppressing both hMPV and RSV infection, including infection of forebrain organoids. Together, these findings establish hMPV as a potential neurotropic respiratory virus like RSV, demonstrate broad susceptibility of human CNS cell populations to hMPV and RSV infection, and identify microglial inflammatory activation as a potential mechanism linking respiratory viral infection to neurological disease. ",
-"date": "2026-12-21",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12077621/v1",
 "topics": [
 "Single-cell & spatial"
 ],
