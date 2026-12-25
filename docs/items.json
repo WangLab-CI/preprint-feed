@@ -29,31 +29,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-12219675/v1",
-"title": "Tobacco smoking and biological age measured by DNA methylation clocks: a systematic review and meta-analysis",
-"authors": "Shan J, Guan S, Tay JH, Wang W, Ye KX, You Y, Dong J, Luo Y, Zhao J, Li N, Chen C, Lee T, Maier AB, Feng L.",
-"abstract": " Abstract    Tobacco smoking refers to the smoking consumption of products manufactured wholly or partly from tobacco leaf,¹ encompassing the active inhalation and exhalation of emissions from such products. It is a major risk factor for age-related chronic diseases and has been linked to accelerated biological ageing. This systematic review and meta-analysis aimed to quantify the associations between tobacco smoking and deoxyribonucleic acid methylation (DNAm)-based measures of biological age, including DNAm clocks, epigenetic age acceleration (EAA), and age deviation (AgeDev).  Six electronic databases (Embase, Cochrane Central Register of Controlled Trials, PubMed, Ovid, Scopus, and Web of Science) were searched from 1 January 2011 to 15 April 2026. Eligible studies were peer-reviewed, English-language human studies that (1) included adult populations with a mean or median age >18 years; (2) measured DNA methylation (DNAm) in peripheral blood, saliva, buccal cells, skin, sperm, or other clearly reported human biospecimens; and (3) reported an effect estimate for the association between tobacco smoking and DNAm age, EAA, or AgeDev. Cross-sectional and longitudinal observational studies, randomised controlled trials (RCTs), and Mendelian randomisation (MR) studies with at least ten participants in each comparison group were included. When multiple eligible studies drew from the same cohort, the study with the largest sample size was included in the meta-analysis. Risk of bias was assessed using an adapted Newcastle-Ottawa Scale (NOS) or the Strengthening the Reporting of Observational Studies in Epidemiology Using Mendelian Randomisation (STROBE-MR). Random-effects meta-analyses were conducted using standardised effect estimates and their corresponding 95% confidence intervals.  The review included 151 articles, of which 55 contributed to meta-analyses of nine DNAm ageing measures. Compared with never smokers, current smokers had higher EAA across several DNAm clocks. Specifically, current smoking was associated with a 0.667 Standard Deviation (SD) higher GrimAge EAA (β = 0.667, 95% CI, [0.187-1.147]), equivalent to approximately 4.75 additional GrimAge years following rescaling to chronological age (β = 4.75, 95% CI, [1.33-8.17]); a 1.275 SD higher PCGrimAge EAA (β = 1.275, 95% CI, [0.928-1.623]), equivalent to approximately 7.97 additional PCGrimAge years (β = 7.97, 95% CI, [5.80-10.15]); a 0.090 SD higher PhenoAge EAA (β = 0.090, 95% CI, [0.021-0.159]), equivalent to approximately 0.86 additional PhenoAge years (β = 0.86, 95% CI, [0.20-1.52]); and a 0.237 SD higher PCPhenoAge EAA (β = 0.237, 95% CI, [0.176-0.297]), equivalent to approximately 2.05 additional PCPhenoAge years (β = 2.05, 95% CI, [1.52-2.57]). Current smoking was also associated with higher DunedinPACE (β = 0.654, 95% CI, [0.495-0.814]) and DunedinPoAm (β = 1.025, 95% CI, [0.918-1.132]) compared to never smoking. Between-study heterogeneity was substantial for GrimAge, PCGrimAge EAA and measures of the pace of biological ageing (I² = 87-99%). Twelve studies included longitudinal analyses, with clock-specific evidence on smoking exposure, within-person change, and smoking cessation. Four of the five MR studies reported significant associations between genetically predicted smoking behaviours and higher GrimAge EAA, including current smoking (two studies), smoking initiation (one study) and lifetime smoking (one study). The fifth study reported a significant association between genetic liability to smoking initiation and higher PhenoAge EAA. For several measures of epigenetic ageing, associations were smaller for former smokers than for current smokers, with never smokers as the reference group in both comparisons. No randomised controlled trials evaluated the effect of smoking cessation on DNAm age.  Tobacco smoking is associated with greater DNAm age acceleration, with the clearest evidence for GrimAge, DunedinPACE and DunedinPoAm. Longitudinal and MR analyses warrant further investigations, as it remains uncertain whether smoking cessation can reverse DNAm alterations. Future studies should assess the effect of smoking cessation on DNAm and clinical outcomes, and determine whether changes in DNAm age are associated with subsequent clinical outcomes. ",
-"date": "2026-12-24",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12219675/v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 6,
-"hits": [
-"DNA methylation",
-"epigenetic*"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-11988707/v1",
 "title": "CovGain: improving CpG recovery and sequencing efficiency for scalable whole-genome DNA methylation studies",
 "authors": "Gutierrez-Rodriguez A, Machado-Schiaffino G, Garcia-Vazquez E, Vandeputte M, Allal F, Sánchez-Baizán N.",
@@ -76,6 +51,31 @@
 "hits": [
 "DNA methylation",
 "epigenom*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12219675/v1",
+"title": "Tobacco smoking and biological age measured by DNA methylation clocks: a systematic review and meta-analysis",
+"authors": "Shan J, Guan S, Tay JH, Wang W, Ye KX, You Y, Dong J, Luo Y, Zhao J, Li N, Chen C, Lee T, Maier AB, Feng L.",
+"abstract": " Abstract    Tobacco smoking refers to the smoking consumption of products manufactured wholly or partly from tobacco leaf,¹ encompassing the active inhalation and exhalation of emissions from such products. It is a major risk factor for age-related chronic diseases and has been linked to accelerated biological ageing. This systematic review and meta-analysis aimed to quantify the associations between tobacco smoking and deoxyribonucleic acid methylation (DNAm)-based measures of biological age, including DNAm clocks, epigenetic age acceleration (EAA), and age deviation (AgeDev).  Six electronic databases (Embase, Cochrane Central Register of Controlled Trials, PubMed, Ovid, Scopus, and Web of Science) were searched from 1 January 2011 to 15 April 2026. Eligible studies were peer-reviewed, English-language human studies that (1) included adult populations with a mean or median age >18 years; (2) measured DNA methylation (DNAm) in peripheral blood, saliva, buccal cells, skin, sperm, or other clearly reported human biospecimens; and (3) reported an effect estimate for the association between tobacco smoking and DNAm age, EAA, or AgeDev. Cross-sectional and longitudinal observational studies, randomised controlled trials (RCTs), and Mendelian randomisation (MR) studies with at least ten participants in each comparison group were included. When multiple eligible studies drew from the same cohort, the study with the largest sample size was included in the meta-analysis. Risk of bias was assessed using an adapted Newcastle-Ottawa Scale (NOS) or the Strengthening the Reporting of Observational Studies in Epidemiology Using Mendelian Randomisation (STROBE-MR). Random-effects meta-analyses were conducted using standardised effect estimates and their corresponding 95% confidence intervals.  The review included 151 articles, of which 55 contributed to meta-analyses of nine DNAm ageing measures. Compared with never smokers, current smokers had higher EAA across several DNAm clocks. Specifically, current smoking was associated with a 0.667 Standard Deviation (SD) higher GrimAge EAA (β = 0.667, 95% CI, [0.187-1.147]), equivalent to approximately 4.75 additional GrimAge years following rescaling to chronological age (β = 4.75, 95% CI, [1.33-8.17]); a 1.275 SD higher PCGrimAge EAA (β = 1.275, 95% CI, [0.928-1.623]), equivalent to approximately 7.97 additional PCGrimAge years (β = 7.97, 95% CI, [5.80-10.15]); a 0.090 SD higher PhenoAge EAA (β = 0.090, 95% CI, [0.021-0.159]), equivalent to approximately 0.86 additional PhenoAge years (β = 0.86, 95% CI, [0.20-1.52]); and a 0.237 SD higher PCPhenoAge EAA (β = 0.237, 95% CI, [0.176-0.297]), equivalent to approximately 2.05 additional PCPhenoAge years (β = 2.05, 95% CI, [1.52-2.57]). Current smoking was also associated with higher DunedinPACE (β = 0.654, 95% CI, [0.495-0.814]) and DunedinPoAm (β = 1.025, 95% CI, [0.918-1.132]) compared to never smoking. Between-study heterogeneity was substantial for GrimAge, PCGrimAge EAA and measures of the pace of biological ageing (I² = 87-99%). Twelve studies included longitudinal analyses, with clock-specific evidence on smoking exposure, within-person change, and smoking cessation. Four of the five MR studies reported significant associations between genetically predicted smoking behaviours and higher GrimAge EAA, including current smoking (two studies), smoking initiation (one study) and lifetime smoking (one study). The fifth study reported a significant association between genetic liability to smoking initiation and higher PhenoAge EAA. For several measures of epigenetic ageing, associations were smaller for former smokers than for current smokers, with never smokers as the reference group in both comparisons. No randomised controlled trials evaluated the effect of smoking cessation on DNAm age.  Tobacco smoking is associated with greater DNAm age acceleration, with the clearest evidence for GrimAge, DunedinPACE and DunedinPoAm. Longitudinal and MR analyses warrant further investigations, as it remains uncertain whether smoking cessation can reverse DNAm alterations. Future studies should assess the effect of smoking cessation on DNAm and clinical outcomes, and determine whether changes in DNAm age are associated with subsequent clinical outcomes. ",
+"date": "2026-12-24",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12219675/v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 6,
+"hits": [
+"DNA methylation",
+"epigenetic*"
 ]
 },
 {
@@ -656,30 +656,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-11812006/v1",
-"title": "Integrated bulk and single-cell transcriptomic analyses identify a ferro-aging-related three- gene signature and exploratory immune associations in papillary thyroid carcinoma",
-"authors": "Shanlin H, Liang Z, Xiaoyu L.",
-"abstract": " Abstract    Ferro-aging denotes a chronic, sublethal iron–lipid dysregulation state distinct from acute ferroptosis, unexamined in papillary thyroid carcinoma (PTC). GSE33630 served as discovery; GSE58545 (different platform) and GSE29265 (tumor–normal pairs) as independent cohorts. Differentially expressed genes were intersected with 95 published ferro-aging genes; hub genes were the intersection of LASSO, SVM-RFE and random-forest selections. Models were evaluated by within-cohort cross-validation; a locked discovery-fitted model was transported, with subject-level folds, bootstrap intervals and decile calibration. Comparisons included the 16-gene thyroid differentiation score (TDS), a 16-combination benchmark, clinical annotations, GSVA immune scores, single-cell expression and TG/PAX8 comparator knockouts. Fourteen ferro-aging genes were differentially expressed, and DPP4, NOX4 and NR1D1 were selected by all three algorithms. Within-cohort AUCs were 0.951 (95% CI 0.885–0.998), 0.963 (0.889–1.000) and 0.950 (0.850–1.000): expected for tumor versus non-tumorous thyroid, not indeterminate-nodule diagnosis. The locked model gave AUCs of 0.979 (in-sample), 1.000 (complete separation) and 0.950, but Brier scores rose to 0.034, 0.510 and 0.407, with expected calibration errors of 0.126, 0.538 and 0.441; ranking transported, probabilities did not. AUCs did not differ significantly from TDS (DeLong p = 0.25–0.69; no equivalence test), and within-cohort Brier was 43% and 41% lower in the independent cohorts. Gene-level overlap with neighboring stress programs was low (Jaccard 0.018–0.043), although the ssGSEA score correlated with senescence (rho = 0.803). DPP4 localized to thyrocytes, but TG and PAX8 knockouts shared 96 and 89 of its top-100 perturbed genes. The signature is hypothesis-generating; ferro-aging activation and DPP4-specific differentiation control are not demonstrated. ",
-"date": "2026-12-23",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11812006/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 4,
-"hits": [
-"single cell"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-12202707/v1",
 "title": "Large Language Models in Genomics: A Systematic Review and Evaluation-Reporting Audit of the Evidence Base",
 "authors": "Joshi D.",
@@ -701,6 +677,30 @@
 "score": 4,
 "hits": [
 "language model*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11812006/v1",
+"title": "Integrated bulk and single-cell transcriptomic analyses identify a ferro-aging-related three- gene signature and exploratory immune associations in papillary thyroid carcinoma",
+"authors": "Shanlin H, Liang Z, Xiaoyu L.",
+"abstract": " Abstract    Ferro-aging denotes a chronic, sublethal iron–lipid dysregulation state distinct from acute ferroptosis, unexamined in papillary thyroid carcinoma (PTC). GSE33630 served as discovery; GSE58545 (different platform) and GSE29265 (tumor–normal pairs) as independent cohorts. Differentially expressed genes were intersected with 95 published ferro-aging genes; hub genes were the intersection of LASSO, SVM-RFE and random-forest selections. Models were evaluated by within-cohort cross-validation; a locked discovery-fitted model was transported, with subject-level folds, bootstrap intervals and decile calibration. Comparisons included the 16-gene thyroid differentiation score (TDS), a 16-combination benchmark, clinical annotations, GSVA immune scores, single-cell expression and TG/PAX8 comparator knockouts. Fourteen ferro-aging genes were differentially expressed, and DPP4, NOX4 and NR1D1 were selected by all three algorithms. Within-cohort AUCs were 0.951 (95% CI 0.885–0.998), 0.963 (0.889–1.000) and 0.950 (0.850–1.000): expected for tumor versus non-tumorous thyroid, not indeterminate-nodule diagnosis. The locked model gave AUCs of 0.979 (in-sample), 1.000 (complete separation) and 0.950, but Brier scores rose to 0.034, 0.510 and 0.407, with expected calibration errors of 0.126, 0.538 and 0.441; ranking transported, probabilities did not. AUCs did not differ significantly from TDS (DeLong p = 0.25–0.69; no equivalence test), and within-cohort Brier was 43% and 41% lower in the independent cohorts. Gene-level overlap with neighboring stress programs was low (Jaccard 0.018–0.043), although the ssGSEA score correlated with senescence (rho = 0.803). DPP4 localized to thyrocytes, but TG and PAX8 knockouts shared 96 and 89 of its top-100 perturbed genes. The signature is hypothesis-generating; ferro-aging activation and DPP4-specific differentiation control are not demonstrated. ",
+"date": "2026-12-23",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11812006/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"single cell"
 ]
 },
 {
@@ -1368,6 +1368,30 @@
 ]
 },
 {
+"doi": "10.21203/rs.3.rs-12037572/v1",
+"title": "Single-cell analysis of human bone metastases reveals osteoclast–macrophage immune circuits targetable through CTSK, CSF1R and CD74",
+"authors": "liu g, ma h, zhao x.",
+"abstract": " Abstract    Background.  Bone metastases are supported by a bone microenvironment rich in osteoclasts and macrophages. Osteoclasts have been treated as a single resorptive population, and their transcriptional states, immune interactions and targetability in human bone metastases remain unresolved. Methods.  We assembled a pan-cancer single-cell atlas of human bone metastases from four public datasets (140 samples, 283,892 cells) covering prostate, kidney, lung, breast, colon, thyroid and oesophageal cancers. Cells were integrated with Harmony, osteoclasts and myeloid cells were subclustered, and ligand–receptor circuits were quantified for 22 pairs, tested by in silico state removal, and the expression of 11 immune checkpoint genes was quantified across states. Two bone-outcome cohorts were used, and target tractability was annotated with Open Targets. Results.  The atlas contained 1,122 osteoclasts, which resolved into three states: OC0 (498 cells, CA2/MMP9-high), OC1 (152 cells, CTSK/ACP5-high) and OC2 (472 cells, CD74/SPP1-high). OC1 was confined to breast cancer (45.5% of breast cancer osteoclasts) and OC2 dominated prostate cancer (91.3%). Myeloid cells resolved into eight states, including SPP1/TREM2, inflammatory, C1Q and TREM2/APOE macrophages. Osteoclasts were inferred to send MMP9–CD44 and SPP1–CD44 signals to inflammatory macrophages and MIF–CD74 signals to C1Q macrophages, and in silico removal of osteoclast states reduced these axes. In GSE2603 (82 patients), no signature was associated with bone-metastasis-free survival; in GSE2034 (286 patients), the resorptive signature was associated with higher bone relapse (odds ratio 1.34, p = 0.029) and the CD74 signature with lower relapse (odds ratio 0.63, p = 0.004). CTSK was annotated as advanced clinical, and CSF1R, CD74, TNFSF11 and CA2 as having approved drugs. Osteoclasts were the main SIGLEC15-expressing population (mean expression 0.86, 0.83 and 0.56 in OC0, OC1 and OC2 versus 0.00–0.01 in myeloid cells), whereas PD-L1, VISTA and galectin-9 were expressed by the TREM2/APOE myeloid state. Conclusions.  Human bone metastases contain a small, heterogeneous osteoclast compartment that is inferred to communicate with inflammatory and C1Q macrophages and converges on targetable CTSK, CSF1R and CD74 axes. The bulk associations are exploratory, and spatial, protein-level and functional validation were not performed. ",
+"date": "2026-12-22",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12037572/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"single cell"
+]
+},
+{
 "doi": "10.21203/rs.3.rs-12199598/v1",
 "title": "Prevalence of EGFR, KRAS, ALK and ROS1 Alterations in Iranian Non-Small Cell Lung Cancer: A Systematic Review and Meta-Analysis Benchmarked Against The Cancer Genome Atlas",
 "authors": "Tamadon A.",
@@ -1437,30 +1461,6 @@
 "score": 4,
 "hits": [
 "DNA methylation"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-12037572/v1",
-"title": "Single-cell analysis of human bone metastases reveals osteoclast–macrophage immune circuits targetable through CTSK, CSF1R and CD74",
-"authors": "liu g, ma h, zhao x.",
-"abstract": " Abstract    Background.  Bone metastases are supported by a bone microenvironment rich in osteoclasts and macrophages. Osteoclasts have been treated as a single resorptive population, and their transcriptional states, immune interactions and targetability in human bone metastases remain unresolved. Methods.  We assembled a pan-cancer single-cell atlas of human bone metastases from four public datasets (140 samples, 283,892 cells) covering prostate, kidney, lung, breast, colon, thyroid and oesophageal cancers. Cells were integrated with Harmony, osteoclasts and myeloid cells were subclustered, and ligand–receptor circuits were quantified for 22 pairs, tested by in silico state removal, and the expression of 11 immune checkpoint genes was quantified across states. Two bone-outcome cohorts were used, and target tractability was annotated with Open Targets. Results.  The atlas contained 1,122 osteoclasts, which resolved into three states: OC0 (498 cells, CA2/MMP9-high), OC1 (152 cells, CTSK/ACP5-high) and OC2 (472 cells, CD74/SPP1-high). OC1 was confined to breast cancer (45.5% of breast cancer osteoclasts) and OC2 dominated prostate cancer (91.3%). Myeloid cells resolved into eight states, including SPP1/TREM2, inflammatory, C1Q and TREM2/APOE macrophages. Osteoclasts were inferred to send MMP9–CD44 and SPP1–CD44 signals to inflammatory macrophages and MIF–CD74 signals to C1Q macrophages, and in silico removal of osteoclast states reduced these axes. In GSE2603 (82 patients), no signature was associated with bone-metastasis-free survival; in GSE2034 (286 patients), the resorptive signature was associated with higher bone relapse (odds ratio 1.34, p = 0.029) and the CD74 signature with lower relapse (odds ratio 0.63, p = 0.004). CTSK was annotated as advanced clinical, and CSF1R, CD74, TNFSF11 and CA2 as having approved drugs. Osteoclasts were the main SIGLEC15-expressing population (mean expression 0.86, 0.83 and 0.56 in OC0, OC1 and OC2 versus 0.00–0.01 in myeloid cells), whereas PD-L1, VISTA and galectin-9 were expressed by the TREM2/APOE myeloid state. Conclusions.  Human bone metastases contain a small, heterogeneous osteoclast compartment that is inferred to communicate with inflammatory and C1Q macrophages and converges on targetable CTSK, CSF1R and CD74 axes. The bulk associations are exploratory, and spatial, protein-level and functional validation were not performed. ",
-"date": "2026-12-22",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12037572/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 4,
-"hits": [
-"single cell"
 ]
 },
 {
@@ -1806,31 +1806,6 @@
 ]
 },
 {
-"doi": "10.20944/preprints202612.2389.v1",
-"title": "The POSTN–αvβ5 Axis May Drive a Three-Cell Profibrotic Positive-Feedback Circuit Among Myofibroblasts, Macrophages, and KRT5-/KRT17+  Basal Epithelial Cells in Idiopathic Pulmonary Fibrosis",
-"authors": "Chen J, Yang L, Xing Y, Wu Z, Wang D, Ye H.",
-"abstract": "In idiopathic pulmonary fibrosis (IPF), we hypothesized that the POSTN–αvβ5 axis orchestrates a three-cell profibrotic positive-feedback circuit of myofibroblasts, macrophages, and KRT5-/KRT17+ basal epithelial cells. Periostin (POSTN), a fibrosis biomarker and ligand of integrins αvβ3 and αvβ5, has unclear cellular sources, αvβ5 distribution, and recipient-cell programs. We re-analyzed three public human lung single-cell RNA-seq cohorts (GSE136831, GSE135893, GSE122960) and one Xenium spatial dataset (GSE250346), defining αvβ3/αvβ5 by ITGAV–ITGB3/ITGB5 mRNA co-positivity and inferring communication with disease-stratified LIANA. POSTN arose from disease-induced myofibroblasts (2.94% to 56.83%) and constitutive endothelial cells. αvβ5 co-positivity was highest in KRT5-/KRT17+ basal and stromal cells, intermediate in SPP1+ macrophages, and lowest in endothelial cells; SPP1+ macrophages were enriched for αvβ3 and αvβ5 across all cohorts. POSTN→αvβ5 and TGFB1→TGFBR1 edges occurred in IPF but not control, and spatial data showed SPP1+ macrophages and basal cells abutting POSTN+ myofibroblasts. These findings support a candidate three-cell feedback hypothesis in which dual-source POSTN acts through αvβ5 on profibrotic macrophages and basal cells that signal back via TGFB1 to amplify POSTN; causal closure requires functional validation, as this is a secondary analysis of public omics data.",
-"date": "2026-12-22",
-"version": 1,
-"source": "Preprints.org",
-"category": "",
-"url": "https://doi.org/10.20944/preprints202612.2389.v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 2,
-"hits": [
-"Xenium",
-"single cell"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-12190344/v1",
 "title": "Multi-platform transcriptomic discovery and independent evaluation of MET-, IFI27- and TNS4-associated RNA detection in pancreatic ductal adenocarcinoma",
 "authors": "Fanijavadi¹˒² S.",
@@ -1853,6 +1828,31 @@
 "hits": [
 "single cell",
 "spatial transcriptomic*"
+]
+},
+{
+"doi": "10.20944/preprints202612.2389.v1",
+"title": "The POSTN–αvβ5 Axis May Drive a Three-Cell Profibrotic Positive-Feedback Circuit Among Myofibroblasts, Macrophages, and KRT5-/KRT17+  Basal Epithelial Cells in Idiopathic Pulmonary Fibrosis",
+"authors": "Chen J, Yang L, Xing Y, Wu Z, Wang D, Ye H.",
+"abstract": "In idiopathic pulmonary fibrosis (IPF), we hypothesized that the POSTN–αvβ5 axis orchestrates a three-cell profibrotic positive-feedback circuit of myofibroblasts, macrophages, and KRT5-/KRT17+ basal epithelial cells. Periostin (POSTN), a fibrosis biomarker and ligand of integrins αvβ3 and αvβ5, has unclear cellular sources, αvβ5 distribution, and recipient-cell programs. We re-analyzed three public human lung single-cell RNA-seq cohorts (GSE136831, GSE135893, GSE122960) and one Xenium spatial dataset (GSE250346), defining αvβ3/αvβ5 by ITGAV–ITGB3/ITGB5 mRNA co-positivity and inferring communication with disease-stratified LIANA. POSTN arose from disease-induced myofibroblasts (2.94% to 56.83%) and constitutive endothelial cells. αvβ5 co-positivity was highest in KRT5-/KRT17+ basal and stromal cells, intermediate in SPP1+ macrophages, and lowest in endothelial cells; SPP1+ macrophages were enriched for αvβ3 and αvβ5 across all cohorts. POSTN→αvβ5 and TGFB1→TGFBR1 edges occurred in IPF but not control, and spatial data showed SPP1+ macrophages and basal cells abutting POSTN+ myofibroblasts. These findings support a candidate three-cell feedback hypothesis in which dual-source POSTN acts through αvβ5 on profibrotic macrophages and basal cells that signal back via TGFB1 to amplify POSTN; causal closure requires functional validation, as this is a secondary analysis of public omics data.",
+"date": "2026-12-22",
+"version": 1,
+"source": "Preprints.org",
+"category": "",
+"url": "https://doi.org/10.20944/preprints202612.2389.v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"Xenium",
+"single cell"
 ]
 },
 {
