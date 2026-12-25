@@ -29,31 +29,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-11988707/v1",
-"title": "CovGain: improving CpG recovery and sequencing efficiency for scalable whole-genome DNA methylation studies",
-"authors": "Gutierrez-Rodriguez A, Machado-Schiaffino G, Garcia-Vazquez E, Vandeputte M, Allal F, Sánchez-Baizán N.",
-"abstract": " Abstract      Epigenomic research provides insights into phenotypic plasticity and adaptation with implications for biomedicine, ecology and evolution. However, state-of-the-art techniques like Enzymatic Methyl Sequencing (EM-seq) remain financially and computationally demanding.   methylKit   , a widely used analysis software, applies a strand-specific minimum coverage threshold and then, commonly, merges both strands' CpG information to increase coverage. This logic inadvertently discards CpG sites that fail the threshold per strand individually but would pass if merged beforehand. It also reduces final coverage for CpG sites passing due to only one strand, leading to severe information loss. This loss comes from the order of operations, not from the software itself, and can occur in any DNA methylation (DNAm) workflow that filters strands before merging them. Here, we present   CovGain   , an R extension for   methylKit   that implements a combined-strand coverage filtering strategy. Validated using two European seabass (   Dicentrarchus labrax   ) EM-seq datasets representing different tissue types (liver vs. caudal fin) and library strategies (pooling vs. individual samples) across a sequencing depth gradient (2× to 30×),   CovGain   significantly outperformed the standard   methylKit   methodology in CpG recovery. Notably, at 15×,   CovGain   recovered ~ 77% of the CpG sites in the reference genome per sample, a yield the standard method only achieves at 25×, representing a 22.1% increase in CpG recovery. Furthermore, while the standard method at 15× virtually failed to construct a CpG matrix, providing 773,211 CpGs when merging seven samples and 488,949 when merging 24 (allowing 25% missing data),   CovGain   successfully consolidated a matrix of 4,097,186 and 5,050,795 common CpG sites, respectively. This increased CpG recovery did not alter methylation patterns.   CovGain   allows obtaining valuable DNAm data at 15× sequencing depth, reducing costs by approximately 30% per sample and halving bioinformatic storage and processing demands.   CovGain   is a cost-effective and accessible tool that enables researchers to prioritize larger sample sizes over higher sequencing depth, maximizing statistical power in epigenomic studies, particularly at the population scale. Beyond   methylKit   , we recommend applying the coverage threshold to the combined coverage of both strands in any DNAm workflow, to make the most of the sequenced reads.   ",
-"date": "2026-12-24",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11988707/v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 6,
-"hits": [
-"DNA methylation",
-"epigenom*"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-12219675/v1",
 "title": "Tobacco smoking and biological age measured by DNA methylation clocks: a systematic review and meta-analysis",
 "authors": "Shan J, Guan S, Tay JH, Wang W, Ye KX, You Y, Dong J, Luo Y, Zhao J, Li N, Chen C, Lee T, Maier AB, Feng L.",
@@ -76,6 +51,31 @@
 "hits": [
 "DNA methylation",
 "epigenetic*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11988707/v1",
+"title": "CovGain: improving CpG recovery and sequencing efficiency for scalable whole-genome DNA methylation studies",
+"authors": "Gutierrez-Rodriguez A, Machado-Schiaffino G, Garcia-Vazquez E, Vandeputte M, Allal F, Sánchez-Baizán N.",
+"abstract": " Abstract      Epigenomic research provides insights into phenotypic plasticity and adaptation with implications for biomedicine, ecology and evolution. However, state-of-the-art techniques like Enzymatic Methyl Sequencing (EM-seq) remain financially and computationally demanding.   methylKit   , a widely used analysis software, applies a strand-specific minimum coverage threshold and then, commonly, merges both strands' CpG information to increase coverage. This logic inadvertently discards CpG sites that fail the threshold per strand individually but would pass if merged beforehand. It also reduces final coverage for CpG sites passing due to only one strand, leading to severe information loss. This loss comes from the order of operations, not from the software itself, and can occur in any DNA methylation (DNAm) workflow that filters strands before merging them. Here, we present   CovGain   , an R extension for   methylKit   that implements a combined-strand coverage filtering strategy. Validated using two European seabass (   Dicentrarchus labrax   ) EM-seq datasets representing different tissue types (liver vs. caudal fin) and library strategies (pooling vs. individual samples) across a sequencing depth gradient (2× to 30×),   CovGain   significantly outperformed the standard   methylKit   methodology in CpG recovery. Notably, at 15×,   CovGain   recovered ~ 77% of the CpG sites in the reference genome per sample, a yield the standard method only achieves at 25×, representing a 22.1% increase in CpG recovery. Furthermore, while the standard method at 15× virtually failed to construct a CpG matrix, providing 773,211 CpGs when merging seven samples and 488,949 when merging 24 (allowing 25% missing data),   CovGain   successfully consolidated a matrix of 4,097,186 and 5,050,795 common CpG sites, respectively. This increased CpG recovery did not alter methylation patterns.   CovGain   allows obtaining valuable DNAm data at 15× sequencing depth, reducing costs by approximately 30% per sample and halving bioinformatic storage and processing demands.   CovGain   is a cost-effective and accessible tool that enables researchers to prioritize larger sample sizes over higher sequencing depth, maximizing statistical power in epigenomic studies, particularly at the population scale. Beyond   methylKit   , we recommend applying the coverage threshold to the combined coverage of both strands in any DNAm workflow, to make the most of the sequenced reads.   ",
+"date": "2026-12-24",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11988707/v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 6,
+"hits": [
+"DNA methylation",
+"epigenom*"
 ]
 },
 {
@@ -656,30 +656,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-12202707/v1",
-"title": "Large Language Models in Genomics: A Systematic Review and Evaluation-Reporting Audit of the Evidence Base",
-"authors": "Joshi D.",
-"abstract": " Abstract       Objective.   Large language models (LLMs) are applied across genomics, but whether the evaluations behind published claims are credibly reported is unchecked. We mapped LLM uses in genomics and audited how often studies report credible-evaluation safeguards: leakage controls, non-trivial baselines, held-out designs, input-reliance checks, repeatability, code and data availability, and clinical validation.   Methods.   We searched Europe PMC and arXiv (15 November 2026; 2023–present), screening 2,550 records. Under a strict scope, 406 studies were full-text-coded against a structured rubric. Coding was verified in three stages: blinded human dual coding of an 84-study subset with adjudication, a quote-existence pass, and independent dual-pass consolidation of all 406 studies by an LLM (dataset v1.2).   Results.   Leakage controls were reported by 32.0% of studies (130/406), a non-trivial baseline by 56.4%, a held-out design by 41.1% (20.2% under a strict external/time-split-only rule), an input-reliance check by 27.8%, repeatability by 25.9%, and code and data both public for 57.4%. Exactly 1 study (0.2%) reported prospective clinical validation. The mean reporting count was 2.35 of 6 (1.94 under the strict variant). Reporting showed no consistent improvement by year and trailed on design items in clinical question-answering/reporting. The items do not form a single dimension: design items correlate (leakage × held-out φ = 0.50); transparency is essentially independent of them. A post hoc validation corpus (46 Scopus-unique studies; 40 proceedings; 54.5% retrieved; single-pass coded) showed lower point estimates (mean 1.65).   Conclusion.   Evaluation reporting in this literature is weak in measurable ways: most safeguards are reported by a minority of studies, outside the design cluster, they are independent, and almost none of the evidence is clinically prospective. All rates are conditional on the stated rubric; the minority status of most safeguards is robust to stricter variants, while the held-out rate is rule-sensitive (reported under alternative rules). An eight-item evaluation-reporting checklist is proposed.   ",
-"date": "2026-12-23",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12202707/v1",
-"topics": [
-"Computational & ML biology"
-],
-"topics_short": [
-"ML"
-],
-"slugs": [
-"computational-ml-biology"
-],
-"score": 4,
-"hits": [
-"language model*"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-11812006/v1",
 "title": "Integrated bulk and single-cell transcriptomic analyses identify a ferro-aging-related three- gene signature and exploratory immune associations in papillary thyroid carcinoma",
 "authors": "Shanlin H, Liang Z, Xiaoyu L.",
@@ -701,6 +677,30 @@
 "score": 4,
 "hits": [
 "single cell"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12202707/v1",
+"title": "Large Language Models in Genomics: A Systematic Review and Evaluation-Reporting Audit of the Evidence Base",
+"authors": "Joshi D.",
+"abstract": " Abstract       Objective.   Large language models (LLMs) are applied across genomics, but whether the evaluations behind published claims are credibly reported is unchecked. We mapped LLM uses in genomics and audited how often studies report credible-evaluation safeguards: leakage controls, non-trivial baselines, held-out designs, input-reliance checks, repeatability, code and data availability, and clinical validation.   Methods.   We searched Europe PMC and arXiv (15 November 2026; 2023–present), screening 2,550 records. Under a strict scope, 406 studies were full-text-coded against a structured rubric. Coding was verified in three stages: blinded human dual coding of an 84-study subset with adjudication, a quote-existence pass, and independent dual-pass consolidation of all 406 studies by an LLM (dataset v1.2).   Results.   Leakage controls were reported by 32.0% of studies (130/406), a non-trivial baseline by 56.4%, a held-out design by 41.1% (20.2% under a strict external/time-split-only rule), an input-reliance check by 27.8%, repeatability by 25.9%, and code and data both public for 57.4%. Exactly 1 study (0.2%) reported prospective clinical validation. The mean reporting count was 2.35 of 6 (1.94 under the strict variant). Reporting showed no consistent improvement by year and trailed on design items in clinical question-answering/reporting. The items do not form a single dimension: design items correlate (leakage × held-out φ = 0.50); transparency is essentially independent of them. A post hoc validation corpus (46 Scopus-unique studies; 40 proceedings; 54.5% retrieved; single-pass coded) showed lower point estimates (mean 1.65).   Conclusion.   Evaluation reporting in this literature is weak in measurable ways: most safeguards are reported by a minority of studies, outside the design cluster, they are independent, and almost none of the evidence is clinically prospective. All rates are conditional on the stated rubric; the minority status of most safeguards is robust to stricter variants, while the held-out rate is rule-sensitive (reported under alternative rules). An eight-item evaluation-reporting checklist is proposed.   ",
+"date": "2026-12-23",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12202707/v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 4,
+"hits": [
+"language model*"
 ]
 },
 {
@@ -1344,27 +1344,27 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-12037572/v1",
-"title": "Single-cell analysis of human bone metastases reveals osteoclast–macrophage immune circuits targetable through CTSK, CSF1R and CD74",
-"authors": "liu g, ma h, zhao x.",
-"abstract": " Abstract    Background.  Bone metastases are supported by a bone microenvironment rich in osteoclasts and macrophages. Osteoclasts have been treated as a single resorptive population, and their transcriptional states, immune interactions and targetability in human bone metastases remain unresolved. Methods.  We assembled a pan-cancer single-cell atlas of human bone metastases from four public datasets (140 samples, 283,892 cells) covering prostate, kidney, lung, breast, colon, thyroid and oesophageal cancers. Cells were integrated with Harmony, osteoclasts and myeloid cells were subclustered, and ligand–receptor circuits were quantified for 22 pairs, tested by in silico state removal, and the expression of 11 immune checkpoint genes was quantified across states. Two bone-outcome cohorts were used, and target tractability was annotated with Open Targets. Results.  The atlas contained 1,122 osteoclasts, which resolved into three states: OC0 (498 cells, CA2/MMP9-high), OC1 (152 cells, CTSK/ACP5-high) and OC2 (472 cells, CD74/SPP1-high). OC1 was confined to breast cancer (45.5% of breast cancer osteoclasts) and OC2 dominated prostate cancer (91.3%). Myeloid cells resolved into eight states, including SPP1/TREM2, inflammatory, C1Q and TREM2/APOE macrophages. Osteoclasts were inferred to send MMP9–CD44 and SPP1–CD44 signals to inflammatory macrophages and MIF–CD74 signals to C1Q macrophages, and in silico removal of osteoclast states reduced these axes. In GSE2603 (82 patients), no signature was associated with bone-metastasis-free survival; in GSE2034 (286 patients), the resorptive signature was associated with higher bone relapse (odds ratio 1.34, p = 0.029) and the CD74 signature with lower relapse (odds ratio 0.63, p = 0.004). CTSK was annotated as advanced clinical, and CSF1R, CD74, TNFSF11 and CA2 as having approved drugs. Osteoclasts were the main SIGLEC15-expressing population (mean expression 0.86, 0.83 and 0.56 in OC0, OC1 and OC2 versus 0.00–0.01 in myeloid cells), whereas PD-L1, VISTA and galectin-9 were expressed by the TREM2/APOE myeloid state. Conclusions.  Human bone metastases contain a small, heterogeneous osteoclast compartment that is inferred to communicate with inflammatory and C1Q macrophages and converges on targetable CTSK, CSF1R and CD74 axes. The bulk associations are exploratory, and spatial, protein-level and functional validation were not performed. ",
+"doi": "10.21203/rs.3.rs-12186995/v1",
+"title": "Granulosa-cell chromatin aging concentrates menopause-timing heritability and nominates genome-maintenance candidate genes",
+"authors": "Huang L.",
+"abstract": " Abstract    Female reproductive lifespan is set long before menopause, yet how genetic risk maps to ovarian cell types remains unresolved. We integrate pan-tissue sex-by-age multi-omics (mouse scATAC-seq across 22 tissues; human GTEx RNA) with genetic dissection of age at natural menopause (ANM). Granulosa open chromatin shows significant ANM heritability enrichment (53×, p = 0.014, total-share test; conditional coefficient beyond baseline-LD z = + 0.69, p = 0.49; per-animal pseudobulk 95×, p = 0.005); the aging-DAR subfraction nominally concentrates it (12.3% of heritability, 873×) but not in a power-matched per-animal recompute (105×, p = 0.49), so we report this as provisional. A pre-specified five-channel evidence hierarchy (TWAS, coloc.abf, SMR/HEIDI, multi-SNP SMR, coloc.susie) with a TWAS preprocessing-route sensitivity nominates Tier-1 POLG and NBR1 and Tier-2 UIMC1 and PRIM1. PRIM1 nominally colocalizes with serum AMH (PP4 = 0.857); a testis × male-infertility control is null, consistent with ovary-biased action. ",
 "date": "2026-12-22",
 "version": 1,
 "source": "Research Square",
 "category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12037572/v1",
+"url": "https://doi.org/10.21203/rs.3.rs-12186995/v1",
 "topics": [
-"Single-cell & spatial"
+"Epigenetics & chromatin"
 ],
 "topics_short": [
-"Single-cell"
+"Epigenetics"
 ],
 "slugs": [
-"single-cell-spatial"
+"epigenetics-chromatin"
 ],
 "score": 4,
 "hits": [
-"single cell"
+"chromatin"
 ]
 },
 {
@@ -1416,30 +1416,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-12186995/v1",
-"title": "Granulosa-cell chromatin aging concentrates menopause-timing heritability and nominates genome-maintenance candidate genes",
-"authors": "Huang L.",
-"abstract": " Abstract    Female reproductive lifespan is set long before menopause, yet how genetic risk maps to ovarian cell types remains unresolved. We integrate pan-tissue sex-by-age multi-omics (mouse scATAC-seq across 22 tissues; human GTEx RNA) with genetic dissection of age at natural menopause (ANM). Granulosa open chromatin shows significant ANM heritability enrichment (53×, p = 0.014, total-share test; conditional coefficient beyond baseline-LD z = + 0.69, p = 0.49; per-animal pseudobulk 95×, p = 0.005); the aging-DAR subfraction nominally concentrates it (12.3% of heritability, 873×) but not in a power-matched per-animal recompute (105×, p = 0.49), so we report this as provisional. A pre-specified five-channel evidence hierarchy (TWAS, coloc.abf, SMR/HEIDI, multi-SNP SMR, coloc.susie) with a TWAS preprocessing-route sensitivity nominates Tier-1 POLG and NBR1 and Tier-2 UIMC1 and PRIM1. PRIM1 nominally colocalizes with serum AMH (PP4 = 0.857); a testis × male-infertility control is null, consistent with ovary-biased action. ",
-"date": "2026-12-22",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12186995/v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 4,
-"hits": [
-"chromatin"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-12102722/v1",
 "title": "DNA methylation clocks as endpoints in gerotherapeutic clinical trials: A systematic review",
 "authors": "Barros D, Daneshpour A, Tay JH, Sharma P, pratham.piph@gmail.com, rizana.riyaz@gmail.com, ruimin.1.ma@kcl.ac.uk, brendon.stubbs@kcl.ac.uk, Maier AB.",
@@ -1461,6 +1437,30 @@
 "score": 4,
 "hits": [
 "DNA methylation"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12037572/v1",
+"title": "Single-cell analysis of human bone metastases reveals osteoclast–macrophage immune circuits targetable through CTSK, CSF1R and CD74",
+"authors": "liu g, ma h, zhao x.",
+"abstract": " Abstract    Background.  Bone metastases are supported by a bone microenvironment rich in osteoclasts and macrophages. Osteoclasts have been treated as a single resorptive population, and their transcriptional states, immune interactions and targetability in human bone metastases remain unresolved. Methods.  We assembled a pan-cancer single-cell atlas of human bone metastases from four public datasets (140 samples, 283,892 cells) covering prostate, kidney, lung, breast, colon, thyroid and oesophageal cancers. Cells were integrated with Harmony, osteoclasts and myeloid cells were subclustered, and ligand–receptor circuits were quantified for 22 pairs, tested by in silico state removal, and the expression of 11 immune checkpoint genes was quantified across states. Two bone-outcome cohorts were used, and target tractability was annotated with Open Targets. Results.  The atlas contained 1,122 osteoclasts, which resolved into three states: OC0 (498 cells, CA2/MMP9-high), OC1 (152 cells, CTSK/ACP5-high) and OC2 (472 cells, CD74/SPP1-high). OC1 was confined to breast cancer (45.5% of breast cancer osteoclasts) and OC2 dominated prostate cancer (91.3%). Myeloid cells resolved into eight states, including SPP1/TREM2, inflammatory, C1Q and TREM2/APOE macrophages. Osteoclasts were inferred to send MMP9–CD44 and SPP1–CD44 signals to inflammatory macrophages and MIF–CD74 signals to C1Q macrophages, and in silico removal of osteoclast states reduced these axes. In GSE2603 (82 patients), no signature was associated with bone-metastasis-free survival; in GSE2034 (286 patients), the resorptive signature was associated with higher bone relapse (odds ratio 1.34, p = 0.029) and the CD74 signature with lower relapse (odds ratio 0.63, p = 0.004). CTSK was annotated as advanced clinical, and CSF1R, CD74, TNFSF11 and CA2 as having approved drugs. Osteoclasts were the main SIGLEC15-expressing population (mean expression 0.86, 0.83 and 0.56 in OC0, OC1 and OC2 versus 0.00–0.01 in myeloid cells), whereas PD-L1, VISTA and galectin-9 were expressed by the TREM2/APOE myeloid state. Conclusions.  Human bone metastases contain a small, heterogeneous osteoclast compartment that is inferred to communicate with inflammatory and C1Q macrophages and converges on targetable CTSK, CSF1R and CD74 axes. The bulk associations are exploratory, and spatial, protein-level and functional validation were not performed. ",
+"date": "2026-12-22",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12037572/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"single cell"
 ]
 },
 {
@@ -1781,28 +1781,28 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-12190344/v1",
-"title": "Multi-platform transcriptomic discovery and independent evaluation of MET-, IFI27- and TNS4-associated RNA detection in pancreatic ductal adenocarcinoma",
-"authors": "Fanijavadi¹˒² S.",
-"abstract": " Abstract    Background  Pancreatic ductal adenocarcinoma (PDAC) exhibits substantial molecular and cellular heterogeneity, limiting the identification of reliable tumor-associated markers. This study aimed to identify candidate RNA markers, characterize their biological associations, and independently evaluate their reproducibility and cellular specificity. Methods  Bulk, single-cell, single-nucleus, long-read, and spatial transcriptomic datasets were integrated. Genome-wide marker screening evaluated individual and combinatorial RNA detection using descriptive sensitivity, specificity, and balanced accuracy. Independent external evaluation incorporated ambient RNA correction, cell-type-specific background detection, patient-weighted comparisons, within-patient paired analyses, and leave-one-patient-out sensitivity assessments. Expression associations and differences were evaluated using Spearman correlations, Wilcoxon rank-sum tests, and regression models, as appropriate. Results  Genome-wide screening of 32,738 gene features across 10,536 malignant-like and 1,513 adjacent-normal ductal-like cells identified IFI27 as a candidate individual marker (balanced accuracy, 83.52%). MET–IFI27 co-detection achieved 97.62% specificity and 52.37% sensitivity in the discovery population. Independent evaluation of 44,019 pancreatic cells from six donors and 224,988 nuclei from 43 PDAC patients supported positive malignant-associated detection differences for MET, IFI27, MET–IFI27, TNS4, and MET–TNS4. These differences persisted following individual patient omission in the untreated paired cohort. However, substantial vascular MET–IFI27 co-detection persisted following ambient RNA correction. Malignant detection of (MET OR CD44) AND KLK8 decreased from 22.04% in the discovery population to 0.19% in the independent PDAC cohort. Bulk transcriptomic analyses demonstrated elevated CD44v6-associated exon expression, whereas CD44v9-associated expression showed no significant difference. Long-read analyses across ten pancreatic cancer cell lines identified positive associations between MET expression and both CD44 variable exon-associated transcript groups. SMO exhibited limited malignant-like cellular detection despite its positive bulk expression association with CD44. Spatial analysis of 23,436 spots across five PDAC specimens demonstrated heterogeneous candidate RNA co-detection. Conclusions  Integrative transcriptomic analysis and independent external evaluation support selected malignant-associated RNA detection patterns while revealing substantial limitations in malignant-cell coverage, cellular specificity, and cross-dataset generalizability. These findings provide a framework for candidate marker prioritization and subsequent experimental validation without establishing clinical diagnostic performance or therapeutic selectivity. ",
+"doi": "10.21203/rs.3.rs-8854887/v1",
+"title": "Chronic NLRP3 activation in malignant prostate cells limits the anti- tumor immune response",
+"authors": "Kalkusova K, Stakheev D, Taborska P, Krausova K, Benesova I, Ozaniak-Strizova Z, Bartunkova J, Smrz D.",
+"abstract": " Abstract       Background:   The NOD-like receptor pyrin domain-containing protein 3 (NLRP3) inflammasome is a key component of the innate immune response, and its dysregulation has been described in several diseases, including cancer. NLRP3 is expressed in many cancers, yet its role in prostate cancer, and particularly within the context of immune tumor microenvironment (TME), remains insufficiently understood.   Methods:   Therefore, the purpose of this study was to investigate both the direct effects of pharmacological NLRP3 inflammasome inhibition on prostate cancer cells and its impact on immune cells derived from patients with hormone-refractory prostate cancer. Experimental results were supported by   in silico   analysis using the cancer genome atlas (TCGA)-PRAD dataset. Functional assays included PC3 prostate cancer cell line–immune cells co-cultures and dendritic cell (DC)-priming assay.   Results:   NLRP3 inhibition reduced PC3 cell proliferation, decreased IL-8 and TGF-β secretion, and modulated immune checkpoint expression by lowering PD-L1 and increasing HLA-DR levels on PC3 cells. MCC950 further attenuated epithelial–mesenchymal transition (EMT)-associated features, including CD44 and nestin expression. Tumor lysates generated under MCC950 treatment enhanced DC-mediated induction of Ki-67   +   CD8   +   T cells, suggesting improved antigenicity and cross-priming capacity. In co-cultures assays, MCC950 reduced PD-1⁺CD8   +   T cell frequencies and increased CD11a⁺ subsets within CD16   +   NK cells, indicating a shift toward a more active phenotype. Functionally, lymphocytes from most patients (8/10) demonstrated improved ability to restrain PC3 cell growth following MCC950 treatment.   Conclusions:   Our findings suggest that chronic NLRP3 activation promotes proliferative, EMT-like and immunosuppressive features in prostate cancer, whereas pharmacologic inhibition partially restores tumor immunogenicity and enhances lymphocytes antitumor activity. These results support NLRP3 inflammasome blockade as a potential therapeutical strategy in advanced prostate cancer.   ",
 "date": "2026-12-22",
 "version": 1,
 "source": "Research Square",
 "category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12190344/v1",
+"url": "https://doi.org/10.21203/rs.3.rs-8854887/v1",
 "topics": [
-"Single-cell & spatial"
+"Cancer genomics"
 ],
 "topics_short": [
-"Single-cell"
+"Cancer"
 ],
 "slugs": [
-"single-cell-spatial"
+"cancer-genomics"
 ],
 "score": 2,
 "hits": [
-"single cell",
-"spatial transcriptomic*"
+"cancer genom*",
+"tumo* microenvironment"
 ]
 },
 {
@@ -1831,28 +1831,28 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-8854887/v1",
-"title": "Chronic NLRP3 activation in malignant prostate cells limits the anti- tumor immune response",
-"authors": "Kalkusova K, Stakheev D, Taborska P, Krausova K, Benesova I, Ozaniak-Strizova Z, Bartunkova J, Smrz D.",
-"abstract": " Abstract       Background:   The NOD-like receptor pyrin domain-containing protein 3 (NLRP3) inflammasome is a key component of the innate immune response, and its dysregulation has been described in several diseases, including cancer. NLRP3 is expressed in many cancers, yet its role in prostate cancer, and particularly within the context of immune tumor microenvironment (TME), remains insufficiently understood.   Methods:   Therefore, the purpose of this study was to investigate both the direct effects of pharmacological NLRP3 inflammasome inhibition on prostate cancer cells and its impact on immune cells derived from patients with hormone-refractory prostate cancer. Experimental results were supported by   in silico   analysis using the cancer genome atlas (TCGA)-PRAD dataset. Functional assays included PC3 prostate cancer cell line–immune cells co-cultures and dendritic cell (DC)-priming assay.   Results:   NLRP3 inhibition reduced PC3 cell proliferation, decreased IL-8 and TGF-β secretion, and modulated immune checkpoint expression by lowering PD-L1 and increasing HLA-DR levels on PC3 cells. MCC950 further attenuated epithelial–mesenchymal transition (EMT)-associated features, including CD44 and nestin expression. Tumor lysates generated under MCC950 treatment enhanced DC-mediated induction of Ki-67   +   CD8   +   T cells, suggesting improved antigenicity and cross-priming capacity. In co-cultures assays, MCC950 reduced PD-1⁺CD8   +   T cell frequencies and increased CD11a⁺ subsets within CD16   +   NK cells, indicating a shift toward a more active phenotype. Functionally, lymphocytes from most patients (8/10) demonstrated improved ability to restrain PC3 cell growth following MCC950 treatment.   Conclusions:   Our findings suggest that chronic NLRP3 activation promotes proliferative, EMT-like and immunosuppressive features in prostate cancer, whereas pharmacologic inhibition partially restores tumor immunogenicity and enhances lymphocytes antitumor activity. These results support NLRP3 inflammasome blockade as a potential therapeutical strategy in advanced prostate cancer.   ",
+"doi": "10.21203/rs.3.rs-12190344/v1",
+"title": "Multi-platform transcriptomic discovery and independent evaluation of MET-, IFI27- and TNS4-associated RNA detection in pancreatic ductal adenocarcinoma",
+"authors": "Fanijavadi¹˒² S.",
+"abstract": " Abstract    Background  Pancreatic ductal adenocarcinoma (PDAC) exhibits substantial molecular and cellular heterogeneity, limiting the identification of reliable tumor-associated markers. This study aimed to identify candidate RNA markers, characterize their biological associations, and independently evaluate their reproducibility and cellular specificity. Methods  Bulk, single-cell, single-nucleus, long-read, and spatial transcriptomic datasets were integrated. Genome-wide marker screening evaluated individual and combinatorial RNA detection using descriptive sensitivity, specificity, and balanced accuracy. Independent external evaluation incorporated ambient RNA correction, cell-type-specific background detection, patient-weighted comparisons, within-patient paired analyses, and leave-one-patient-out sensitivity assessments. Expression associations and differences were evaluated using Spearman correlations, Wilcoxon rank-sum tests, and regression models, as appropriate. Results  Genome-wide screening of 32,738 gene features across 10,536 malignant-like and 1,513 adjacent-normal ductal-like cells identified IFI27 as a candidate individual marker (balanced accuracy, 83.52%). MET–IFI27 co-detection achieved 97.62% specificity and 52.37% sensitivity in the discovery population. Independent evaluation of 44,019 pancreatic cells from six donors and 224,988 nuclei from 43 PDAC patients supported positive malignant-associated detection differences for MET, IFI27, MET–IFI27, TNS4, and MET–TNS4. These differences persisted following individual patient omission in the untreated paired cohort. However, substantial vascular MET–IFI27 co-detection persisted following ambient RNA correction. Malignant detection of (MET OR CD44) AND KLK8 decreased from 22.04% in the discovery population to 0.19% in the independent PDAC cohort. Bulk transcriptomic analyses demonstrated elevated CD44v6-associated exon expression, whereas CD44v9-associated expression showed no significant difference. Long-read analyses across ten pancreatic cancer cell lines identified positive associations between MET expression and both CD44 variable exon-associated transcript groups. SMO exhibited limited malignant-like cellular detection despite its positive bulk expression association with CD44. Spatial analysis of 23,436 spots across five PDAC specimens demonstrated heterogeneous candidate RNA co-detection. Conclusions  Integrative transcriptomic analysis and independent external evaluation support selected malignant-associated RNA detection patterns while revealing substantial limitations in malignant-cell coverage, cellular specificity, and cross-dataset generalizability. These findings provide a framework for candidate marker prioritization and subsequent experimental validation without establishing clinical diagnostic performance or therapeutic selectivity. ",
 "date": "2026-12-22",
 "version": 1,
 "source": "Research Square",
 "category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-8854887/v1",
+"url": "https://doi.org/10.21203/rs.3.rs-12190344/v1",
 "topics": [
-"Cancer genomics"
+"Single-cell & spatial"
 ],
 "topics_short": [
-"Cancer"
+"Single-cell"
 ],
 "slugs": [
-"cancer-genomics"
+"single-cell-spatial"
 ],
 "score": 2,
 "hits": [
-"cancer genom*",
-"tumo* microenvironment"
+"single cell",
+"spatial transcriptomic*"
 ]
 },
 {
