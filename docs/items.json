@@ -152,6 +152,30 @@
 ]
 },
 {
+"doi": "10.21203/rs.3.rs-12141170/v1",
+"title": "Genetic Variants Associated with Ferritin and Iron Overload in Sickle Cell Disease Across TOPMed Cohorts",
+"authors": "Wen F, Kong J, Martin A, Teng S, Rungkitwattanakul D, Rock A, Wang S, Gordeuk V, Zhang X, Nouraie M, Zhang Y, Gladwin M, Ashley-Koch AE, Telen M, Lê B, Custer B, Kelly S, Dinardo C, Sabino E, Roberson D, Wong Q, Nekhai S.",
+"abstract": " Abstract       Background:   Iron overload is a major complication in patients with sickle cell disease (SCD) receiving chronic red blood cell transfusions for stroke prevention and other clinical indications. Iron homeostasis is regulated by complex molecular pathways, including hepcidin-mediated mechanisms, and genetic variation may contribute to differences in iron accumulation among individuals with SCD. However, the genetic determinants of serum ferritin levels and iron overload in SCD remain poorly characterized.   Methods:   We conducted genome-wide association studies (GWAS) of serum ferritin and iron overload in 4,003 individuals with SCD from four Trans-Omics for Precision Medicine (TOPMed) whole-genome sequencing cohorts comprising individuals of African American and Brazilian ancestry. We further performed HbSS-restricted analyses, functional annotation, gene-based association analyses, and rare-variant association testing using the Sequence Kernel Association Test–Optimal (SKAT-O).   Results   : We identified 168 independent variants across 38 loci, including 37 previously unreported loci, of which 19 reached genome-wide significance. Integrative functional annotation using FUMA characterized associated loci through regulatory annotation, genomic risk-locus mapping, and chromatin-state enrichment analyses. Functional annotation prioritized candidate regulatory variants at 11p15.4 associated with serum ferritin, including annotations involving 16 olfactory receptor (OR) gene symbols, and enrichment of regulatory chromatin states in hematopoietic and erythroid-relevant cells. GTEx v8 tissue-expression profiling further characterized mapped genes, revealing prominent whole-blood expression of β-globin cluster genes and broad tissue expression of selected candidate genes, including     LYAR, RFWD2, and TMEM128. Gene-based analyses implicated   C17orf67   and   ZFPM   in ferritin variation, while SKAT-O identified associations involving   SLC35C1   ,   MMP9   , and   TGM3   in individuals with HbSS. Iron overload was associated with loci near   CFAP299   and   CEP128   , which remained significant in analyses restricted to individuals with HbSS.   Conclusions:   This study identifies previously unreported genetic loci associated with ferritin levels and iron overload in SCD and integrates genome-wide association, gene-based, regulatory annotation, and tissue-expression analyses to characterize their potential biological relevance. Our findings expand the understanding of genetic variation underlying iron-related phenotypes in SCD and highlight candidate regulatory mechanisms. These findings provide a foundation for future functional validation and investigation of genetic modifiers of iron homeostasis, with potential implications for risk stratification and management of transfusion-associated iron overload in SCD.   ",
+"date": "2026-12-25",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12141170/v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 2,
+"hits": [
+"chromatin"
+]
+},
+{
 "doi": "10.21203/rs.3.rs-12137037/v1",
 "title": "Notch1–Pin1 Signaling Cluster in TNF-α-Induced Endothelial Injury and Resveratrol-Associated Protection: A Factorial Design and Human Endothelial Multi-Omics Study",
 "authors": "Chen J, Huang H, Yu H, Zhu P.",
@@ -173,30 +197,6 @@
 "score": 2,
 "hits": [
 "ChIP-seq",
-"chromatin"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-12141170/v1",
-"title": "Genetic Variants Associated with Ferritin and Iron Overload in Sickle Cell Disease Across TOPMed Cohorts",
-"authors": "Wen F, Kong J, Martin A, Teng S, Rungkitwattanakul D, Rock A, Wang S, Gordeuk V, Zhang X, Nouraie M, Zhang Y, Gladwin M, Ashley-Koch AE, Telen M, Lê B, Custer B, Kelly S, Dinardo C, Sabino E, Roberson D, Wong Q, Nekhai S.",
-"abstract": " Abstract       Background:   Iron overload is a major complication in patients with sickle cell disease (SCD) receiving chronic red blood cell transfusions for stroke prevention and other clinical indications. Iron homeostasis is regulated by complex molecular pathways, including hepcidin-mediated mechanisms, and genetic variation may contribute to differences in iron accumulation among individuals with SCD. However, the genetic determinants of serum ferritin levels and iron overload in SCD remain poorly characterized.   Methods:   We conducted genome-wide association studies (GWAS) of serum ferritin and iron overload in 4,003 individuals with SCD from four Trans-Omics for Precision Medicine (TOPMed) whole-genome sequencing cohorts comprising individuals of African American and Brazilian ancestry. We further performed HbSS-restricted analyses, functional annotation, gene-based association analyses, and rare-variant association testing using the Sequence Kernel Association Test–Optimal (SKAT-O).   Results   : We identified 168 independent variants across 38 loci, including 37 previously unreported loci, of which 19 reached genome-wide significance. Integrative functional annotation using FUMA characterized associated loci through regulatory annotation, genomic risk-locus mapping, and chromatin-state enrichment analyses. Functional annotation prioritized candidate regulatory variants at 11p15.4 associated with serum ferritin, including annotations involving 16 olfactory receptor (OR) gene symbols, and enrichment of regulatory chromatin states in hematopoietic and erythroid-relevant cells. GTEx v8 tissue-expression profiling further characterized mapped genes, revealing prominent whole-blood expression of β-globin cluster genes and broad tissue expression of selected candidate genes, including     LYAR, RFWD2, and TMEM128. Gene-based analyses implicated   C17orf67   and   ZFPM   in ferritin variation, while SKAT-O identified associations involving   SLC35C1   ,   MMP9   , and   TGM3   in individuals with HbSS. Iron overload was associated with loci near   CFAP299   and   CEP128   , which remained significant in analyses restricted to individuals with HbSS.   Conclusions:   This study identifies previously unreported genetic loci associated with ferritin levels and iron overload in SCD and integrates genome-wide association, gene-based, regulatory annotation, and tissue-expression analyses to characterize their potential biological relevance. Our findings expand the understanding of genetic variation underlying iron-related phenotypes in SCD and highlight candidate regulatory mechanisms. These findings provide a foundation for future functional validation and investigation of genetic modifiers of iron homeostasis, with potential implications for risk stratification and management of transfusion-associated iron overload in SCD.   ",
-"date": "2026-12-25",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12141170/v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 2,
-"hits": [
 "chromatin"
 ]
 },
@@ -230,31 +230,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-11988707/v1",
-"title": "CovGain: improving CpG recovery and sequencing efficiency for scalable whole-genome DNA methylation studies",
-"authors": "Gutierrez-Rodriguez A, Machado-Schiaffino G, Garcia-Vazquez E, Vandeputte M, Allal F, Sánchez-Baizán N.",
-"abstract": " Abstract      Epigenomic research provides insights into phenotypic plasticity and adaptation with implications for biomedicine, ecology and evolution. However, state-of-the-art techniques like Enzymatic Methyl Sequencing (EM-seq) remain financially and computationally demanding.   methylKit   , a widely used analysis software, applies a strand-specific minimum coverage threshold and then, commonly, merges both strands' CpG information to increase coverage. This logic inadvertently discards CpG sites that fail the threshold per strand individually but would pass if merged beforehand. It also reduces final coverage for CpG sites passing due to only one strand, leading to severe information loss. This loss comes from the order of operations, not from the software itself, and can occur in any DNA methylation (DNAm) workflow that filters strands before merging them. Here, we present   CovGain   , an R extension for   methylKit   that implements a combined-strand coverage filtering strategy. Validated using two European seabass (   Dicentrarchus labrax   ) EM-seq datasets representing different tissue types (liver vs. caudal fin) and library strategies (pooling vs. individual samples) across a sequencing depth gradient (2× to 30×),   CovGain   significantly outperformed the standard   methylKit   methodology in CpG recovery. Notably, at 15×,   CovGain   recovered ~ 77% of the CpG sites in the reference genome per sample, a yield the standard method only achieves at 25×, representing a 22.1% increase in CpG recovery. Furthermore, while the standard method at 15× virtually failed to construct a CpG matrix, providing 773,211 CpGs when merging seven samples and 488,949 when merging 24 (allowing 25% missing data),   CovGain   successfully consolidated a matrix of 4,097,186 and 5,050,795 common CpG sites, respectively. This increased CpG recovery did not alter methylation patterns.   CovGain   allows obtaining valuable DNAm data at 15× sequencing depth, reducing costs by approximately 30% per sample and halving bioinformatic storage and processing demands.   CovGain   is a cost-effective and accessible tool that enables researchers to prioritize larger sample sizes over higher sequencing depth, maximizing statistical power in epigenomic studies, particularly at the population scale. Beyond   methylKit   , we recommend applying the coverage threshold to the combined coverage of both strands in any DNAm workflow, to make the most of the sequenced reads.   ",
-"date": "2026-12-24",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11988707/v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 6,
-"hits": [
-"DNA methylation",
-"epigenom*"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-12219675/v1",
 "title": "Tobacco smoking and biological age measured by DNA methylation clocks: a systematic review and meta-analysis",
 "authors": "Shan J, Guan S, Tay JH, Wang W, Ye KX, You Y, Dong J, Luo Y, Zhao J, Li N, Chen C, Lee T, Maier AB, Feng L.",
@@ -277,6 +252,31 @@
 "hits": [
 "DNA methylation",
 "epigenetic*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11988707/v1",
+"title": "CovGain: improving CpG recovery and sequencing efficiency for scalable whole-genome DNA methylation studies",
+"authors": "Gutierrez-Rodriguez A, Machado-Schiaffino G, Garcia-Vazquez E, Vandeputte M, Allal F, Sánchez-Baizán N.",
+"abstract": " Abstract      Epigenomic research provides insights into phenotypic plasticity and adaptation with implications for biomedicine, ecology and evolution. However, state-of-the-art techniques like Enzymatic Methyl Sequencing (EM-seq) remain financially and computationally demanding.   methylKit   , a widely used analysis software, applies a strand-specific minimum coverage threshold and then, commonly, merges both strands' CpG information to increase coverage. This logic inadvertently discards CpG sites that fail the threshold per strand individually but would pass if merged beforehand. It also reduces final coverage for CpG sites passing due to only one strand, leading to severe information loss. This loss comes from the order of operations, not from the software itself, and can occur in any DNA methylation (DNAm) workflow that filters strands before merging them. Here, we present   CovGain   , an R extension for   methylKit   that implements a combined-strand coverage filtering strategy. Validated using two European seabass (   Dicentrarchus labrax   ) EM-seq datasets representing different tissue types (liver vs. caudal fin) and library strategies (pooling vs. individual samples) across a sequencing depth gradient (2× to 30×),   CovGain   significantly outperformed the standard   methylKit   methodology in CpG recovery. Notably, at 15×,   CovGain   recovered ~ 77% of the CpG sites in the reference genome per sample, a yield the standard method only achieves at 25×, representing a 22.1% increase in CpG recovery. Furthermore, while the standard method at 15× virtually failed to construct a CpG matrix, providing 773,211 CpGs when merging seven samples and 488,949 when merging 24 (allowing 25% missing data),   CovGain   successfully consolidated a matrix of 4,097,186 and 5,050,795 common CpG sites, respectively. This increased CpG recovery did not alter methylation patterns.   CovGain   allows obtaining valuable DNAm data at 15× sequencing depth, reducing costs by approximately 30% per sample and halving bioinformatic storage and processing demands.   CovGain   is a cost-effective and accessible tool that enables researchers to prioritize larger sample sizes over higher sequencing depth, maximizing statistical power in epigenomic studies, particularly at the population scale. Beyond   methylKit   , we recommend applying the coverage threshold to the combined coverage of both strands in any DNAm workflow, to make the most of the sequenced reads.   ",
+"date": "2026-12-24",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11988707/v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 6,
+"hits": [
+"DNA methylation",
+"epigenom*"
 ]
 },
 {
@@ -857,30 +857,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-12202707/v1",
-"title": "Large Language Models in Genomics: A Systematic Review and Evaluation-Reporting Audit of the Evidence Base",
-"authors": "Joshi D.",
-"abstract": " Abstract       Objective.   Large language models (LLMs) are applied across genomics, but whether the evaluations behind published claims are credibly reported is unchecked. We mapped LLM uses in genomics and audited how often studies report credible-evaluation safeguards: leakage controls, non-trivial baselines, held-out designs, input-reliance checks, repeatability, code and data availability, and clinical validation.   Methods.   We searched Europe PMC and arXiv (15 November 2026; 2023–present), screening 2,550 records. Under a strict scope, 406 studies were full-text-coded against a structured rubric. Coding was verified in three stages: blinded human dual coding of an 84-study subset with adjudication, a quote-existence pass, and independent dual-pass consolidation of all 406 studies by an LLM (dataset v1.2).   Results.   Leakage controls were reported by 32.0% of studies (130/406), a non-trivial baseline by 56.4%, a held-out design by 41.1% (20.2% under a strict external/time-split-only rule), an input-reliance check by 27.8%, repeatability by 25.9%, and code and data both public for 57.4%. Exactly 1 study (0.2%) reported prospective clinical validation. The mean reporting count was 2.35 of 6 (1.94 under the strict variant). Reporting showed no consistent improvement by year and trailed on design items in clinical question-answering/reporting. The items do not form a single dimension: design items correlate (leakage × held-out φ = 0.50); transparency is essentially independent of them. A post hoc validation corpus (46 Scopus-unique studies; 40 proceedings; 54.5% retrieved; single-pass coded) showed lower point estimates (mean 1.65).   Conclusion.   Evaluation reporting in this literature is weak in measurable ways: most safeguards are reported by a minority of studies, outside the design cluster, they are independent, and almost none of the evidence is clinically prospective. All rates are conditional on the stated rubric; the minority status of most safeguards is robust to stricter variants, while the held-out rate is rule-sensitive (reported under alternative rules). An eight-item evaluation-reporting checklist is proposed.   ",
-"date": "2026-12-23",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12202707/v1",
-"topics": [
-"Computational & ML biology"
-],
-"topics_short": [
-"ML"
-],
-"slugs": [
-"computational-ml-biology"
-],
-"score": 4,
-"hits": [
-"language model*"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-11812006/v1",
 "title": "Integrated bulk and single-cell transcriptomic analyses identify a ferro-aging-related three- gene signature and exploratory immune associations in papillary thyroid carcinoma",
 "authors": "Shanlin H, Liang Z, Xiaoyu L.",
@@ -902,6 +878,30 @@
 "score": 4,
 "hits": [
 "single cell"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12202707/v1",
+"title": "Large Language Models in Genomics: A Systematic Review and Evaluation-Reporting Audit of the Evidence Base",
+"authors": "Joshi D.",
+"abstract": " Abstract       Objective.   Large language models (LLMs) are applied across genomics, but whether the evaluations behind published claims are credibly reported is unchecked. We mapped LLM uses in genomics and audited how often studies report credible-evaluation safeguards: leakage controls, non-trivial baselines, held-out designs, input-reliance checks, repeatability, code and data availability, and clinical validation.   Methods.   We searched Europe PMC and arXiv (15 November 2026; 2023–present), screening 2,550 records. Under a strict scope, 406 studies were full-text-coded against a structured rubric. Coding was verified in three stages: blinded human dual coding of an 84-study subset with adjudication, a quote-existence pass, and independent dual-pass consolidation of all 406 studies by an LLM (dataset v1.2).   Results.   Leakage controls were reported by 32.0% of studies (130/406), a non-trivial baseline by 56.4%, a held-out design by 41.1% (20.2% under a strict external/time-split-only rule), an input-reliance check by 27.8%, repeatability by 25.9%, and code and data both public for 57.4%. Exactly 1 study (0.2%) reported prospective clinical validation. The mean reporting count was 2.35 of 6 (1.94 under the strict variant). Reporting showed no consistent improvement by year and trailed on design items in clinical question-answering/reporting. The items do not form a single dimension: design items correlate (leakage × held-out φ = 0.50); transparency is essentially independent of them. A post hoc validation corpus (46 Scopus-unique studies; 40 proceedings; 54.5% retrieved; single-pass coded) showed lower point estimates (mean 1.65).   Conclusion.   Evaluation reporting in this literature is weak in measurable ways: most safeguards are reported by a minority of studies, outside the design cluster, they are independent, and almost none of the evidence is clinically prospective. All rates are conditional on the stated rubric; the minority status of most safeguards is robust to stricter variants, while the held-out rate is rule-sensitive (reported under alternative rules). An eight-item evaluation-reporting checklist is proposed.   ",
+"date": "2026-12-23",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12202707/v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 4,
+"hits": [
+"language model*"
 ]
 },
 {
