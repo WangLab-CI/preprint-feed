@@ -2,8 +2,28 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Single-cell &amp; spatial</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/single-cell-spatial.xml</id>
-<updated>2026-12-27T05:49:59Z</updated>
+<updated>2026-12-27T15:24:42Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/single-cell-spatial.xml"/>
+<entry>
+<title>Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation</title>
+<id>https://doi.org/10.64898/2026.12.23.776424</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.23.776424v1"/>
+<updated>2026-12-27T00:00:00Z</updated>
+<published>2026-12-27T00:00:00Z</published>
+<author><name>Pesti, B; Lauria, R; Kumpesa, N; Badillo, S et al.</name></author>
+<category term="Single-cell &amp; spatial"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Single-cell &amp;amp; spatial&lt;/b&gt; — bioRxiv · neuroscience&lt;/p&gt;&lt;p&gt;Pesti, B; Lauria, R; Kumpesa, N; Badillo, S et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: spatial transcriptomic*&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Clinical trials of TREM2-targeting antibodies in Alzheimer&amp;#x27;s disease have faced setbacks due to lack of efficacy or safety concerns. Here, we investigate an Fc-silenced TREM2/A{beta} bispecific antibody designed to preferentially engage plaque-associated microglia. It enabled A{beta}-coated beads uptake and activated the TREM2 signaling pathway in cell culture. While acute in vivo dosing enhanced amyloid uptake, chronic administration yielded a region-specific reduction in thalamic plaque burden without altering cortical or hippocampal load. Combining multiresolution spatial transcriptomics with immunostaining for amyloid plaques, we uncover that TREM2/A{beta} antibody-mediated modulation triggers an acute, spatially restricted interferon-stimulated program within microglia-enriched plaque niches. This localized neuroimmune response features interacting interferon-responsive microglia, astrocytes, and oligodendrocytes within focal microenvironments containing sparse T cells. These findings reveal a spatially concentrated immune axis driven by TREM2 modulation on plaque-associated microglia, emphasizing the necessity of resolving local cellular states when evaluating microglia-targeted therapies.&lt;/p&gt;</summary>
+</entry>
+<entry>
+<title>Transcriptomic features of limbic/striatal circuits associate with learning in hyperactive Myt1l haploinsufficient mice</title>
+<id>https://doi.org/10.64898/2026.12.22.776228</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.22.776228v1"/>
+<updated>2026-12-27T00:00:00Z</updated>
+<published>2026-12-27T00:00:00Z</published>
+<author><name>Jones, E. F; Murrell, C. L; McCullough, K. B; Nasiru, M et al.</name></author>
+<category term="Single-cell &amp; spatial"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Single-cell &amp;amp; spatial&lt;/b&gt; — bioRxiv · neuroscience&lt;/p&gt;&lt;p&gt;Jones, E. F; Murrell, C. L; McCullough, K. B; Nasiru, M et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: single cell, spatial transcriptomic*&lt;/i&gt;&lt;/p&gt;&lt;p&gt;MYT1L haploinsufficiency causes MYT1L Syndrome, characterized by broad neurodevelopmental delays and significant challenges for patients/families due to emotional dysregulation, inattention, hyperactivity, and impulsivity. Here, using a comprehensive activity and learning pipeline on MYT1L Syndrome model mice and littermate controls, we demonstrate that individual mice exhibit stable, trait-like behavioral patterns across multiple tasks, revealing an interconnected axis of activity, learning, and behavioral regulation. Further, Myt1l haploinsufficiency profoundly impacts this trait, driving substantial home-cage hyperactivity and deficits in accuracy on learning tasks - tasks thought to be associated with limbic function. To understand the links between behavior and brain development, we collected &amp;gt;2 million single-cell and spatial transcriptomic profiles across &amp;gt;30 mice comparing limbic and non-limbic regions, and related molecular features to individualistic behavior in a substantial subset of these mice. We found that the hippocampus, not cortex, carries the largest transcriptional burden in this model. Further, integrated analysis of transcriptomics and behavioral outcomes revealed strong disruptions of gene expression across specific limbic and striatal cells in both wild-type and Myt1l haploinsufficient mice, and enabled association of specific genes and cell types with learning and feeding behaviors across typical and atypical development of the brain.&lt;/p&gt;</summary>
+</entry>
 <entry>
 <title>Integrating network toxicology with single-cell and spatial transcriptomics to prioritize MMP2 as a candidate BDE-183 target in endometriosis</title>
 <id>https://doi.org/10.64898/2026.12.23.26371383</id>
