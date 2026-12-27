@@ -1,5 +1,30 @@
 [
 {
+"doi": "10.64898/2026.12.24.26371433",
+"title": "A GNN-PU framework with virtual knockout for small-sample rare disease epigenomics",
+"authors": "Wang, T.; Wang, T.; Wang, J.; Li, J.",
+"abstract": "Abstract Background: Small-sample studies (e.g., rare diseases) are fundamentally constrained by limited cohort sizes. Traditional methods require large samples to achieve statistical power, which may result in many signals being undetected, thereby hindering mechanistic exploration and biomarker discovery. Methods: We developed a GNN-PU-virtual knockout framework specifically designed for small-sample epigenomics. A disease-specific co-methylation network was constructed, and a graph attention network was trained to predict genome-wide CpG pathogenicity, followed by virtual knockout validation of candidate loci. Using Sotos syndrome as a proof-of-principle, we demonstrate the framework's ability to uncover hidden drivers beyond the reach of traditional methods. Results: The model achieved an AUC of 0.744 and identified 831 high-confidence novel CpGs not detected by traditional methods, of which 57.6% were uniquely detected by GNN-PU. In male samples, virtual knockout revealed the three strongest candidates on the X chromosome (|Cohen's d| > 1.9), adjacent to TAZ, G6PD, and IKBKG. Sequence analysis showed enrichment of CTCF/SP/KLF motifs, suggesting that Alu elements may serve as regulatory platforms. Pathway enrichment analysis suggested the possible involvement of semaphorin-plexin signaling and Th1/Th2 differentiation. Conclusions: In male samples, we identified X-chromosomal epigenetic hotspots and propose four testable hypotheses: X-chromosomal 'regulatory hotspots' coordinately influence multiple genes; NSD1 mutations exert bidirectional methylation effects; Alu elements may serve as regulatory platforms; and neuro-immune crosstalk may be dysregulated. Methodologically, 57.6% of novel candidates were missed by traditional methods, suggesting an advantage of this framework in detecting subtle signals. Clinically, X-chromosomal hotspots may serve as screening biomarkers in male patients, and the functions of TAZ and G6PD suggest the potential value of antioxidant interventions. These findings require validation in independent cohorts.",
+"date": "2026-12-27",
+"version": 1,
+"source": "medRxiv",
+"category": "genetic and genomic medicine",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371433v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 5,
+"hits": [
+"epigenetic*",
+"epigenom*"
+]
+},
+{
 "doi": "10.64898/2026.12.23.776424",
 "title": "Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation",
 "authors": "Pesti, B.; Lauria, R.; Kumpesa, N.; Badillo, S.; Kehm, S.; Giroud, N.; Richardson, M.; Girardeau, A.; Doblmayr, V.; Takacs, L.; Schweitzer, C.; Mracsko, E.; Niewoehner, J.; Rottenberg, S.; Sultan, M.; Andersson, A.; Britschgi, M.; Hahn, K.; Valdeolivas, A.",
