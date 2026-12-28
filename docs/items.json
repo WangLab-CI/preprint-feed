@@ -1,5 +1,35 @@
 [
 {
+"doi": "10.64898/2026.12.17.774864",
+"title": "Phenotypic and spatial mapping of macrophage populations in thyroid cancer identify an association between MARCO expression and outcome",
+"authors": "Tigue, M. L.; Chi, C.; Chen, H.; Loberg, M. A.; Chen, S.-C.; Wu, C.-C.; Xu, G. J.; Wahoski, C. C.; Caroland, K. P.; Shaddy, S. M.; Netterville, J. L.; Rohde, S. L.; Solorzano, C. C.; Bischoff, L. A.; Baregamian, N.; Belcher, R. H.; Murphy, B. A.; Choe, J. H.; Wang, J. R.; Huang, E. C.; Kagohara, L. T.; Lee, E.; Sheng, Q.; Weiss, V. L.",
+"abstract": "Tumor-associated macrophages (TAMs) are plastic immune cells that adopt diverse, tissue-specific states and shape the tumor microenvironment. The role of TAMs in thyroid cancer has been understudied despite the high incidence of this cancer. To better understand TAM biology across the spectrum of indolent papillary thyroid carcinoma (PTC) to lethal anaplastic thyroid carcinoma (ATC), we used an integrated single-cell RNA sequencing atlas to define four distinct TAM populations: FOLR2+, SPP1+MARCO+, CXCL10+, and IL1B+. We then used multiplex immunofluorescence and 10x Visium spatial transcriptomics to map their localization and predicted signaling. Finally, we assessed their association with clinical outcomes across three separate bulk sequencing cohorts. We found that all four macrophage populations were present in PTC and ATC, but macrophage composition and interactions shifted with histology. FOLR2+ macrophages showed histology-dependent patterns of cancer-associated fibroblast (CAF) co-localization and predicted signaling. SPP1+MARCO+ macrophages were found at necrotic borders in ATC, and MARCO expression was associated with shorter progression-free survival in the mixed-histology VUMC/UW cohort and in two PTC-only cohorts. CXCL10+ macrophages were enriched in lymphocyte-rich tissues and localized with T cells. Finally, IL1B+ macrophages co-localized with inflammatory cancer-associated fibroblasts (iCAFs) and supported an inflammatory niche that was tumor-distant. Overall, we defined and spatially mapped four distinct macrophage populations across well-differentiated and aggressive thyroid cancers and discovered MARCO expression was associated with poor outcome. This study provides crucial information about macrophage subtypes and their interactions within the tumor microenvironment, laying a foundation for improved diagnostics, prognostication, and immunotherapy for thyroid cancer.",
+"date": "2026-12-27",
+"version": 1,
+"source": "bioRxiv",
+"category": "immunology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774864v1",
+"topics": [
+"Single-cell & spatial",
+"Cancer genomics"
+],
+"topics_short": [
+"Single-cell",
+"Cancer"
+],
+"slugs": [
+"single-cell-spatial",
+"cancer-genomics"
+],
+"score": 5,
+"hits": [
+"Visium",
+"single cell",
+"spatial transcriptomic*",
+"tumo* microenvironment"
+]
+},
+{
 "doi": "10.64898/2026.12.24.26371433",
 "title": "A GNN-PU framework with virtual knockout for small-sample rare disease epigenomics",
 "authors": "Wang, T.; Wang, T.; Wang, J.; Li, J.",
@@ -46,6 +76,32 @@
 "score": 4,
 "hits": [
 "spatial transcriptomic*"
+]
+},
+{
+"doi": "10.64898/2026.12.18.775251",
+"title": "Oncogenome characterization of canine oral squamous cell carcinoma identifies TP53 and BRAF as drivers and nominates MYC as a cross-species therapeutic target",
+"authors": "Armas-Jimenez, A.-C.; Stephanou, A.; Byron, M.; Katt, W. P.; Cook, S. R.; Abdshahzadeh, H.; Guscetti, F.; Champion, C. P.; Duhamel, G. E.; Sethupathy, P.; Markkanen, E.; Evans, J. M.; Peralta, S.",
+"abstract": "Oral squamous cell carcinoma (OSCC) is one of the most common human oral tumors. Despite its prevalence, survival rates have not improved over the last decade, underscoring the need for improved translational models to explore novel therapeutic modalities. Canine oral squamous cell carcinoma (cOSCC) is a naturally occurring and locally invasive epithelial-derived tumor that represents the second most frequently diagnosed oral cancer in dogs. To establish the mutational landscape of cOSCC, we generated whole genome sequencing (WGS) data from 35 tumor-normal pairs and profiled somatic variants and copy number alterations. TP53 and BRAF emerged as mutually exclusive drivers of cOSCC, with TP53 mutation status associated with increased tumor mutational burden. The most common somatic alteration was copy number amplification of canine chromosome 13 (CFA13). Integration with published single nucleus RNA sequencing data revealed that CFA13 amplified tumors exhibited upregulation of MYC and its targets. These findings were replicated in an independent cohort of 25 tumors. Preliminary drug screening further supported MYC as a therapeutic target. We observed conserved mutational signatures between canine and human OSCC that have been attributed to UV-light, tobacco smoke exposure, and oxidative damage in human cancers. Germline variants were identified in FAT1, which confers predisposition to OSCC in humans, and DNA repair genes such as NBN. This work reveals potential environmental and genetic risk factors for cOSCC, as well as cross-species conservation of TP53 and MYC alterations, supporting the translational value of naturally occurring cancers in companion animals.",
+"date": "2026-12-27",
+"version": 1,
+"source": "bioRxiv",
+"category": "cancer biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775251v1",
+"topics": [
+"Cancer genomics"
+],
+"topics_short": [
+"Cancer"
+],
+"slugs": [
+"cancer-genomics"
+],
+"score": 3,
+"hits": [
+"copy number alteration*",
+"mutational signature*",
+"whole genome sequencing"
 ]
 },
 {
@@ -276,30 +332,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-12141170/v1",
-"title": "Genetic Variants Associated with Ferritin and Iron Overload in Sickle Cell Disease Across TOPMed Cohorts",
-"authors": "Wen F, Kong J, Martin A, Teng S, Rungkitwattanakul D, Rock A, Wang S, Gordeuk V, Zhang X, Nouraie M, Zhang Y, Gladwin M, Ashley-Koch AE, Telen M, Lê B, Custer B, Kelly S, Dinardo C, Sabino E, Roberson D, Wong Q, Nekhai S.",
-"abstract": " Abstract       Background:   Iron overload is a major complication in patients with sickle cell disease (SCD) receiving chronic red blood cell transfusions for stroke prevention and other clinical indications. Iron homeostasis is regulated by complex molecular pathways, including hepcidin-mediated mechanisms, and genetic variation may contribute to differences in iron accumulation among individuals with SCD. However, the genetic determinants of serum ferritin levels and iron overload in SCD remain poorly characterized.   Methods:   We conducted genome-wide association studies (GWAS) of serum ferritin and iron overload in 4,003 individuals with SCD from four Trans-Omics for Precision Medicine (TOPMed) whole-genome sequencing cohorts comprising individuals of African American and Brazilian ancestry. We further performed HbSS-restricted analyses, functional annotation, gene-based association analyses, and rare-variant association testing using the Sequence Kernel Association Test–Optimal (SKAT-O).   Results   : We identified 168 independent variants across 38 loci, including 37 previously unreported loci, of which 19 reached genome-wide significance. Integrative functional annotation using FUMA characterized associated loci through regulatory annotation, genomic risk-locus mapping, and chromatin-state enrichment analyses. Functional annotation prioritized candidate regulatory variants at 11p15.4 associated with serum ferritin, including annotations involving 16 olfactory receptor (OR) gene symbols, and enrichment of regulatory chromatin states in hematopoietic and erythroid-relevant cells. GTEx v8 tissue-expression profiling further characterized mapped genes, revealing prominent whole-blood expression of β-globin cluster genes and broad tissue expression of selected candidate genes, including     LYAR, RFWD2, and TMEM128. Gene-based analyses implicated   C17orf67   and   ZFPM   in ferritin variation, while SKAT-O identified associations involving   SLC35C1   ,   MMP9   , and   TGM3   in individuals with HbSS. Iron overload was associated with loci near   CFAP299   and   CEP128   , which remained significant in analyses restricted to individuals with HbSS.   Conclusions:   This study identifies previously unreported genetic loci associated with ferritin levels and iron overload in SCD and integrates genome-wide association, gene-based, regulatory annotation, and tissue-expression analyses to characterize their potential biological relevance. Our findings expand the understanding of genetic variation underlying iron-related phenotypes in SCD and highlight candidate regulatory mechanisms. These findings provide a foundation for future functional validation and investigation of genetic modifiers of iron homeostasis, with potential implications for risk stratification and management of transfusion-associated iron overload in SCD.   ",
-"date": "2026-12-25",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12141170/v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 2,
-"hits": [
-"chromatin"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-12137037/v1",
 "title": "Notch1–Pin1 Signaling Cluster in TNF-α-Induced Endothelial Injury and Resveratrol-Associated Protection: A Factorial Design and Human Endothelial Multi-Omics Study",
 "authors": "Chen J, Huang H, Yu H, Zhu P.",
@@ -321,6 +353,30 @@
 "score": 2,
 "hits": [
 "ChIP-seq",
+"chromatin"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12141170/v1",
+"title": "Genetic Variants Associated with Ferritin and Iron Overload in Sickle Cell Disease Across TOPMed Cohorts",
+"authors": "Wen F, Kong J, Martin A, Teng S, Rungkitwattanakul D, Rock A, Wang S, Gordeuk V, Zhang X, Nouraie M, Zhang Y, Gladwin M, Ashley-Koch AE, Telen M, Lê B, Custer B, Kelly S, Dinardo C, Sabino E, Roberson D, Wong Q, Nekhai S.",
+"abstract": " Abstract       Background:   Iron overload is a major complication in patients with sickle cell disease (SCD) receiving chronic red blood cell transfusions for stroke prevention and other clinical indications. Iron homeostasis is regulated by complex molecular pathways, including hepcidin-mediated mechanisms, and genetic variation may contribute to differences in iron accumulation among individuals with SCD. However, the genetic determinants of serum ferritin levels and iron overload in SCD remain poorly characterized.   Methods:   We conducted genome-wide association studies (GWAS) of serum ferritin and iron overload in 4,003 individuals with SCD from four Trans-Omics for Precision Medicine (TOPMed) whole-genome sequencing cohorts comprising individuals of African American and Brazilian ancestry. We further performed HbSS-restricted analyses, functional annotation, gene-based association analyses, and rare-variant association testing using the Sequence Kernel Association Test–Optimal (SKAT-O).   Results   : We identified 168 independent variants across 38 loci, including 37 previously unreported loci, of which 19 reached genome-wide significance. Integrative functional annotation using FUMA characterized associated loci through regulatory annotation, genomic risk-locus mapping, and chromatin-state enrichment analyses. Functional annotation prioritized candidate regulatory variants at 11p15.4 associated with serum ferritin, including annotations involving 16 olfactory receptor (OR) gene symbols, and enrichment of regulatory chromatin states in hematopoietic and erythroid-relevant cells. GTEx v8 tissue-expression profiling further characterized mapped genes, revealing prominent whole-blood expression of β-globin cluster genes and broad tissue expression of selected candidate genes, including     LYAR, RFWD2, and TMEM128. Gene-based analyses implicated   C17orf67   and   ZFPM   in ferritin variation, while SKAT-O identified associations involving   SLC35C1   ,   MMP9   , and   TGM3   in individuals with HbSS. Iron overload was associated with loci near   CFAP299   and   CEP128   , which remained significant in analyses restricted to individuals with HbSS.   Conclusions:   This study identifies previously unreported genetic loci associated with ferritin levels and iron overload in SCD and integrates genome-wide association, gene-based, regulatory annotation, and tissue-expression analyses to characterize their potential biological relevance. Our findings expand the understanding of genetic variation underlying iron-related phenotypes in SCD and highlight candidate regulatory mechanisms. These findings provide a foundation for future functional validation and investigation of genetic modifiers of iron homeostasis, with potential implications for risk stratification and management of transfusion-associated iron overload in SCD.   ",
+"date": "2026-12-25",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12141170/v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 2,
+"hits": [
 "chromatin"
 ]
 },
@@ -3177,163 +3233,6 @@
 "score": 2,
 "hits": [
 "single cell"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-12126157/v1",
-"title": "Predicting Overall Survival in Breast Cancer from Somatic Mutation Profiles and Clinical Features: A Machine Learning Analysis of 964 Tumors from The Cancer Genome Atlas",
-"authors": "Tamadon A.",
-"abstract": " Abstract       Background.   Somatic mutations are routinely profiled in breast cancer, and machine learning is increasingly proposed for prognostic modeling. Whether a simple binary mutation profile adds prognostic information beyond standard clinical features, however, remains uncertain. This study tested that question directly in The Cancer Genome Atlas (TCGA) breast cancer cohort.   Methods.   Clinical and somatic mutation data for the TCGA breast invasive carcinoma cohort (brca_tcga, Firehose Legacy) were obtained through the cBioPortal application programming interface on 15 December 2026. Of 982 sequenced samples from 977 patients, 964 patients with overall survival (OS) data were analyzed; 138 deaths occurred. Thirty candidate genes were examined, and genes mutated in at least 2% of tumors (19 genes), a TP53 truncating-mutation indicator, and log-transformed total mutation count formed the mutation feature set. Clinical features were age, stage, and estrogen receptor (ER), progesterone receptor (PR), and human epidermal growth factor receptor 2 (HER2) status. Cox proportional hazards models and random survival forests (RSF) were compared for three feature sets (clinical only, mutations only, and clinical plus mutations) using stratified five-fold cross-validation and a held-out 75/25 split, with concordance index (C-index) as the primary metric.   Results.   Five-year OS was 81.5% and 10-year OS was 57.1%. PIK3CA (32.5%) and TP53 (30.7%) were the most frequently mutated genes. TP53-mutant tumors had lower five-year OS than TP53 wild-type tumors (75.9% versus 84.0%), but the difference was not statistically significant (log-rank p = 0.159). In multivariable Cox regression, only age (hazard ratio [HR] 1.040 per year) and stage (HR 2.21 per stage) were significant; no mutation feature was. In cross-validation, clinical features alone achieved a C-index of 0.743 ± 0.041 (Cox) and 0.747 ± 0.048 (RSF), mutations alone achieved only 0.542 ± 0.054 and 0.547 ± 0.048, and combining both feature sets did not improve performance (0.725 ± 0.038 and 0.722 ± 0.057, respectively).   Conclusions.   In this cohort, binary somatic mutation features carried little prognostic signal for overall survival on their own and did not improve prediction beyond age, stage, and receptor status. Claims that mutation-based machine learning improves breast cancer prognostication should be required to demonstrate incremental value over clinical features in properly validated comparisons.   ",
-"date": "2026-12-20",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12126157/v1",
-"topics": [
-"Cancer genomics",
-"Computational & ML biology"
-],
-"topics_short": [
-"Cancer",
-"ML"
-],
-"slugs": [
-"cancer-genomics",
-"computational-ml-biology"
-],
-"score": 15,
-"hits": [
-"cancer genom*",
-"machine learning",
-"somatic mutation*"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-12152301/v1",
-"title": "Predicting TP53 Mutation Status from Gene Expression Profiles: A Machine Learning Analysis of 974 Breast Tumors from The Cancer Genome Atlas",
-"authors": "Tamadon A.",
-"abstract": " Abstract      Background.   TP53   is the most frequently mutated gene in breast cancer, and its mutation status carries biological and prognostic information. Because mutant p53 alters the transcription of many target genes, the expression profile of a tumor may itself reveal whether   TP53   is mutated. This study asked how accurately   TP53   mutation status can be predicted from gene expression alone, which genes carry the signal, and whether the prediction survives within clinically defined subgroups. Methods.  Somatic mutation, RNA sequencing (RNA Seq V2 RSEM), and clinical data for The Cancer Genome Atlas breast invasive carcinoma cohort (brca_tcga) were obtained through the cBioPortal application programming interface on 17 December 2026. Of 982 sequenced samples, 974 patients had both mutation and expression data. Expression of a curated panel of 81 genes —   TP53   itself, canonical p53 transcriptional targets, proliferation and cell-cycle genes, and breast subtype markers — was log2-transformed. Tumors were split into a stratified training set (n = 779) and a held-out test set (n = 195). Logistic regression, random forest, and gradient boosting models were compared with repeated stratified cross-validation on the training set and evaluated once on the test set, with bootstrap confidence intervals. Scaling was performed inside the modelling pipeline, hyper-parameters were fixed in advance, and classification thresholds were chosen from cross-validated training predictions only. Out-of-fold predictions on the full cohort were used for subgroup description. Results.   TP53   was mutated in 299 of 974 tumors (30.7%); mutation frequency was 19.0% in estrogen-receptor (ER)-positive and 71.8% in ER-negative tumors.   TP53   mRNA expression alone did not predict mutation (test area under the receiver operating characteristic curve [AUC] 0.498, 95% confidence interval [CI] 0.392–0.605). In contrast, the 81-gene panel predicted mutation well: test AUC 0.942 (95% CI 0.903–0.973) for logistic regression, 0.938 (0.902–0.969) for random forest, and 0.947 (0.914–0.976) for gradient boosting, with cross-validated training AUCs of 0.924, 0.899, and 0.910, respectively. At thresholds chosen from training data, logistic regression achieved 93.3% sensitivity and 85.9% specificity on the test set. ER status alone gave a test AUC of 0.778. Seventy-four of 81 panel genes differed significantly between mutated and wild-type tumors: proliferation genes (for example   CDC20   ,   MYBL2   ,   TTK   ,   PLK1   ) were higher and luminal markers (   ESR1   ,   GATA3   ,   SCUBE2   ,   NAT1   ) and p53 targets (   CDKN1A   ,   MDM2   ,   BBC3   ,   XPC   ,   BTG2   ) were lower in mutated tumors. Prediction was strong in ER-positive tumors (out-of-fold AUC 0.934) but much weaker in ER-negative tumors (0.685) and triple-negative tumors (0.612), showing that much of the signal reflects subtype and proliferation rather than   TP53   mutation itself. Conclusions.  A curated expression panel predicts   TP53   mutation status in breast cancer with high overall accuracy, but   TP53   expression itself is uninformative and prediction is weak exactly where mutation is most common, in ER-negative and triple-negative disease. Expression-based prediction therefore cannot replace DNA sequencing; it is best understood as a readout of the proliferative, non-luminal state that accompanies   TP53   mutation.   ",
-"date": "2026-12-20",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12152301/v1",
-"topics": [
-"Cancer genomics",
-"Computational & ML biology"
-],
-"topics_short": [
-"Cancer",
-"ML"
-],
-"slugs": [
-"cancer-genomics",
-"computational-ml-biology"
-],
-"score": 8,
-"hits": [
-"cancer genom*",
-"machine learning",
-"somatic mutation*"
-]
-},
-{
-"doi": "10.64898/2026.12.13.773755",
-"title": "A learnable generalization of pseudobulking for single-cell RNA-seq",
-"authors": "Untalan, M. Z. G.; Ding, J.; Vasconcellos Vargas, D.",
-"abstract": "Single-cell RNA sequencing (scRNA-seq) profiles describe the transcriptomic states of individual cells. Comparing these states reveals differences in transcriptional programs, which shows how cells behave, become diseased, recover and respond to their environment. However, these profiles are noisy, so profile denoising and pseudobulking are routinely used to make them more reliable. Here we present a new way of denoising profiles that combines these approaches: a model-based approach to pseudobulking that uses multiple observations to construct a higher-quality profile. This approach achieves the quality of many-cell pseudobulks from a fraction of the cells. It also gives generally better results in pathway enrichment and differential expression analyses at low cell and donor counts. Our results demonstrate a new kind of model that combines single-profile denoising with multi-profile pseudobulking.",
-"date": "2026-12-20",
-"version": 1,
-"source": "bioRxiv",
-"category": "bioinformatics",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773755v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 5,
-"hits": [
-"scRNA-seq",
-"single cell"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-12105535/v1",
-"title": "Frequency and Spectrum of KRAS and TP53 Mutations in Lung Cancer: A Comparative Analysis of 230 Lung Adenocarcinomas and 178 Lung Squamous Cell Carcinomas from The Cancer Genome Atlas",
-"authors": "Tamadon A.",
-"abstract": " Abstract    Lung adenocarcinoma (LUAD) and lung squamous cell carcinoma (LUSC) are the two major subtypes of non-small-cell lung cancer, but their driver mutation landscapes differ sharply. We compared the frequency and spectrum of KRAS and TP53 mutations between the two histologies using publicly available data from The Cancer Genome Atlas (TCGA), accessed through cBioPortal on 14 December 2026. Of 586 LUAD and 511 LUSC samples, 230 and 178 tumors, respectively, had sequencing data (408 tumors in total). KRAS was mutated in 32.6% of LUAD tumors (75/230) but in only 1.1% of LUSC tumors (2/178; odds ratio 42.6, FDR  ",
-"date": "2026-12-20",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12105535/v1",
-"topics": [
-"Cancer genomics"
-],
-"topics_short": [
-"Cancer"
-],
-"slugs": [
-"cancer-genomics"
-],
-"score": 5,
-"hits": [
-"cancer genom*",
-"driver mutation*"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-12149030/v1",
-"title": "BRAF versus RAS Mutations in Papillary Thyroid Cancer: Association with Lymph Node Metastasis, Extrathyroidal Extension, and Tumor Stage in 402 Tumors from The Cancer Genome Atlas",
-"authors": "Tamadon A.",
-"abstract": " Abstract      Background.  Papillary thyroid cancer (PTC) is usually driven by mutually exclusive alterations in the MAPK pathway, most commonly   BRAF   V600E or a   RAS   mutation. Whether these two driver classes mark different severity at diagnosis in a single uniformly sequenced cohort, and whether any difference survives adjustment for histological subtype, remains a practical question for interpreting tumor sequencing reports. This study compared   BRAF   -mutated,   RAS   -mutated, and neither-mutated tumors in The Cancer Genome Atlas (TCGA) thyroid carcinoma cohort. Methods.  Clinical and somatic mutation data for the TCGA thyroid carcinoma study (thca_tcga, Firehose Legacy) were obtained through the cBioPortal application programming interface on 17 December 2026. Of 405 sequenced samples, 402 patients were analyzed. Tumors were classified as   BRAF   -only (n = 240),   RAS   -only (   NRAS   ,   HRAS   , or   KRAS   ; n = 51), both (n = 1, excluded from the primary comparison), or neither (n = 110). Associations with lymph-node metastasis, extrathyroidal extension (ETE), pathological T stage, and AJCC stage were tested with Fisher exact tests and multivariable logistic regression adjusting for age, sex, and follicular-variant histology. Disease-free survival (DFS) and overall survival (OS) were compared with Kaplan–Meier curves, log-rank tests, and Cox models.   TERT   promoter mutations are not recorded in this mutation profile and could not be analyzed; only two coding   TERT   mutations were present. Results.  Median age was 46 years and 74.1% of patients were female.   BRAF   was mutated in 241 patients (60.0%), almost always V600E (236 patients);   NRAS   in 34 (8.5%),   HRAS   in 14 (3.5%), and   KRAS   in 4 (1.0%), giving 52   RAS   -mutated patients (12.9%). Histology differed sharply by driver:   BRAF   tumors were mostly classical (80.4%) or tall cell (11.7%), whereas   RAS   tumors were mostly follicular variant (58.8%). Compared with   RAS   tumors,   BRAF   tumors more often had lymph-node metastasis (54.8% versus 21.3%; odds ratio [OR] 4.48, 95% confidence interval [CI] 2.12–9.47, p = 2.5 × 10⁻⁵), ETE (39.1% versus 14.9%; OR 3.68, 95% CI 1.58–8.56, p = 0.0013), and pT3/pT4 stage (43.9% versus 21.6%; OR 2.85, 95% CI 1.39–5.82, p = 0.0028). After adjustment for age, sex, and follicular histology, the nodal association remained clear (OR 3.15, 95% CI 1.37–7.22, p = 0.007), as did pT3/pT4 (OR 2.88, p = 0.013), while ETE became borderline (OR 2.52, 95% CI 0.97–6.56, p = 0.057). AJCC stage III/IV was more frequent in   BRAF   tumors but not significantly so (37.7% versus 23.5%; OR 1.96, p = 0.075), largely because stage in the editions used is strongly age-dependent. Tumors with neither mutation were intermediate for nodal metastasis (43.6%). DFS did not differ between   BRAF   and   RAS   tumors (28 versus 5 events; log-rank p = 0.99; hazard ratio [HR] 1.01, 95% CI 0.39–2.62), although both groups had more DFS events than the neither group, which had only 2 events. OS rested on 14 deaths in total and showed no difference (BRAF versus RAS log-rank p = 0.89). Conclusions.  In this TCGA cohort,   BRAF   -mutated papillary thyroid cancers presented with substantially more lymph-node metastasis, extrathyroidal extension, and advanced T stage than   RAS   -mutated cancers, and the nodal difference was not explained by age, sex, or follicular histology. The driver class did not, however, distinguish disease-free or overall survival between   BRAF   and   RAS   tumors during the available follow-up.   BRAF   versus   RAS   status thus describes severity at presentation more clearly than it predicts outcome.   ",
-"date": "2026-12-20",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12149030/v1",
-"topics": [
-"Cancer genomics"
-],
-"topics_short": [
-"Cancer"
-],
-"slugs": [
-"cancer-genomics"
-],
-"score": 5,
-"hits": [
-"cancer genom*",
-"somatic mutation*"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-11977405/v1",
-"title": "Small extracellular vesicles-based liquid biopsy enables sensitive detection of IDH1 mutation in glioma",
-"authors": "He Y, Kumar A, Singh S, Kim S, Su Y, Almousa S, Herpai D, Fansler A, Hsu F, Graner M, Strowd R, Debinski W, Lesser G, Deep G.",
-"abstract": " Abstract      The mutation status of isocitrate dehydrogenase 1 (IDH1) is critical for the classification and prognosis of adult-type diffuse gliomas. Traditionally, IDH1 mutations are identified through tissue biopsy, an invasive procedure that may not fully capture tumor heterogeneity or temporal molecular alterations and cannot be performed repeatedly. Small extracellular vesicles (sEV), which can cross the blood-brain barrier and carry DNA from their cells of origin, offer a minimally invasive alternative for accessing genetic alterations in tumor. Here, we evaluated the feasibility of sEV-derived DNA for the detection of IDH1 mutations as a novel liquid biopsy approach. We first established an sEV-based IDH1 mutation detection assay using multiple glioma cell lines, including A-172, T98G, U-251 MG, LN-229, SW1088, DBTRG-05MG, BT54, U-87 MG   WT   , and U-87 MG   Mut   , confirming that sEV-DNA genotypes matched the known mutation status of each cell line. This assay was further validated in human serum spiked with glioma cell-derived sEV, demonstrating a proportional increase in target gene copies with increasing sEV input. Additional validation was performed using xenograft animal model and plasma samples from glioma patients. Our study detected both wild type and R132H mutant IDH1 copies in sEV derived from tumor tissues, and plasma sEV from tumor-bearing mice accurately reflected tumor genotypes. Notably, IDH1 mutation status was determined with 100% accuracy in plasma sEV from glioma patients. These findings support the potential of sEV-DNA-based assays as a supplementary tool for the non-invasive diagnosis and molecular characterization of adult-type diffuse gliomas.   ",
-"date": "2026-12-20",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11977405/v1",
-"topics": [
-"Cancer genomics"
-],
-"topics_short": [
-"Cancer"
-],
-"slugs": [
-"cancer-genomics"
-],
-"score": 4,
-"hits": [
-"liquid biops*"
 ]
 }
 ]
