@@ -2,8 +2,48 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Epigenetics &amp; chromatin</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/epigenetics-chromatin.xml</id>
-<updated>2026-12-29T02:59:51Z</updated>
+<updated>2026-12-29T12:38:49Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/epigenetics-chromatin.xml"/>
+<entry>
+<title>Characterization of R loops and long-range chromatin loops at the FXN locus in an induced pluripotent stem cell model of Friedreich&#x27;s Ataxia</title>
+<id>https://doi.org/10.64898/2026.12.23.776486</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.23.776486v1"/>
+<updated>2026-12-29T00:00:00Z</updated>
+<published>2026-12-29T00:00:00Z</published>
+<author><name>Malachowski, T; Boya, R; Napierala, J. S; Napierala, M et al.</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin&lt;/b&gt; — bioRxiv · genetics&lt;/p&gt;&lt;p&gt;Malachowski, T; Boya, R; Napierala, J. S; Napierala, M et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: CUT&amp;amp;Tag, Hi-C, chromatin&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Dysregulation of RNA:DNA hybrids is associated with multiple repeat expansion disorders and is postulated to play a role in molecular pathophysiology in disease. Friedreich&amp;#x27;s ataxia (FRDA) is an inherited, autosomal recessive disease caused by the unstable expansion of a GAA short tandem repeat (STR) tract in the first intron of the FXN gene. Previous studies have identified R-loop, STR tract length, chromatin, and gene expression changes in FRDA. However, emerging evidence suggests additional inquiry into the relationship between R-loops and the mutation-length GAA STR tract is needed. Using human induced pluripotent stem cell (iPSC) lines with normal-length and mutation-length GAA STR tracts, we investigated R-loop signal, mRNA levels, and higher-order chromatin folding both at the FXN locus and genome-wide. Using R-loop CUT&amp;amp;Tag, we identified thousands of R-loop peaks genome-wide and confirmed the known correlation between mRNA levels and R-loop signal at promoters. At the FXN promoter, however, we observed strong R-loop signal in both normal-length and mutation-length iPSC lines despite high versus low levels of FXN mRNA, respectively. We observed negligible R-loop signal at the GAA STR independent of tract length across all iPSC lines. We find that CRISPR excision of the mutation-length GAA STR is sufficient to de-repress FXN but did not affect promoter R-loop signal. Using Hi-C, we observe no major change in long-range chromatin loops formed by FXN. Our data are consistent with a model in which mRNA levels of FXN correlate with GAA STR tract length and not R-loops or long-range chromatin loops in the pluripotent cellular state.&lt;/p&gt;</summary>
+</entry>
+<entry>
+<title>Functional Characterization of the Human and Mouse Genome</title>
+<id>https://doi.org/10.64898/2026.12.23.776256</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.23.776256v1"/>
+<updated>2026-12-29T00:00:00Z</updated>
+<published>2026-12-29T00:00:00Z</published>
+<author><name>Ko, K.-Y; Shigaki, D; Skubi, B; Zhang, J et al.</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin&lt;/b&gt; — bioRxiv · genomics&lt;/p&gt;&lt;p&gt;Ko, K.-Y; Shigaki, D; Skubi, B; Zhang, J et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: chromatin, cis-regulatory&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Gene regulatory elements control patterns of gene expression across the human body. Chromatin accessibility and transcription factor occupancy mark millions of putative regulatory elements; however, determining which elements are functional requires direct testing via reporter assays and perturbation screens. Here, as part of the ENCODE Functional Characterization Center, we present 166 reporter and 135 CRISPR based functional assays across diverse cell lines and states to catalogue cis-regulatory activity in the human and mouse genomes. In total, we identify 406,818 functionally active elements strongly enriched at DNase hypersensitive sites. Comparing seven modalities of functional characterization assay in K562 cells, we show reporter assays primarily reflect DNA sequence, whereas CRISPR screens depend on cell-type-specific chromatin state. Distinct assay designs detect separate regulatory subclasses, and through integrating them we establish a consensus set of 33,953 regulatory elements. Finally, we show that functionally active elements can physically interact with promoters in the absence of local CTCF and cohesin binding. Together, these results define the distinct sequence and chromatin features captured by each assay, relate enhancer subclasses and 3D architecture to regulatory activity, and establish a reference benchmark to design and interpet future functional genomic studies.&lt;/p&gt;</summary>
+</entry>
+<entry>
+<title>DOT1L Maintains the Adult Cardiomyocyte Maturation Phenotype and Its Loss Improves Remodeling After Myocardial Infarction</title>
+<id>https://doi.org/10.64898/2026.12.26.776831</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.26.776831v1"/>
+<updated>2026-12-29T00:00:00Z</updated>
+<published>2026-12-29T00:00:00Z</published>
+<author><name>Facchi, C; Yu, Z; Fanotti, N; Paracini, G et al.</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin&lt;/b&gt; — bioRxiv · cell biology&lt;/p&gt;&lt;p&gt;Facchi, C; Yu, Z; Fanotti, N; Paracini, G et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: epigenetic*&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Adult cardiomyocyte maturation is essential for lifelong cardiac function but is accompanied by a profound loss of regenerative capacity. While the mechanisms governing cardiomyocyte maturation have been extensively investigated, the epigenetic mechanisms required to maintain the mature phenotype throughout adult life remain poorly understood. Here, using inducible cardiomyocyte-specific Dot1l deletion in adult mice, we identify the histone methyltransferase DOT1L as a critical regulator of mature cardiomyocyte identity. Short-term DOT1L depletion induced coordinated transcriptional and structural remodeling consistent with partial dedifferentiation, accompanied by increased cell-cycle activity, without compromising cardiac systolic function. In contrast, prolonged DOT1L deficiency resulted in progressive cardiac dysfunction and reduced survival. Notably, when myocardial infarction was induced within this initial temporal window of preserved cardiac function, DOT1L-deficient hearts exhibited improved early functional recovery and reduced scar formation. Together, these findings establish DOT1L as a critical epigenetic regulator of adult cardiomyocyte phenotype maintenance and suggest that transient modulation of cardiomyocyte maturation may generate a permissive cellular state that favors myocardial repair after injury.&lt;/p&gt;</summary>
+</entry>
+<entry>
+<title>A near-chromosome-scale genome assembly of the polyphagous moth Thysanoplusia intermixta</title>
+<id>https://doi.org/10.64898/2026.12.23.776343</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.23.776343v1"/>
+<updated>2026-12-29T00:00:00Z</updated>
+<published>2026-12-29T00:00:00Z</published>
+<author><name>Toga, K; Sakamoto, T; Kanda, M; Tabunoki, H et al.</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin&lt;/b&gt; — bioRxiv · genomics&lt;/p&gt;&lt;p&gt;Toga, K; Sakamoto, T; Kanda, M; Tabunoki, H et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: Hi-C&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Thysanoplusia intermixta (Lepidoptera: Noctuidae) is a polyphagous moth and a natural host of the polyembryonic parasitoid wasp Copidosoma floridanum. Genomic resources for this species remain limited, although they could facilitate molecular analyses of its adaptation to host plants and its parasitoid-host interactions. Therefore, we generated a genome assembly of T. intermixta using PacBio high-fidelity sequencing and Hi-C scaffolding. The assembled genome was 442.3 Mb in size. Benchmarking Universal Single-Copy Orthologs (BUSCO) analysis revealed high completeness (98.4%). Furthermore, BRAKER4 predicted 19,638 protein-coding genes. The Hi-C contact map supported the near-chromosome-scale assembly. Synteny analysis of Bombyx mori and four noctuid species (Spodoptera frugiperda, Helicoverpa zea, Mythimna loreyi, and Phlogophora meticulosa) further showed that T. intermixta scaffolds exhibited broadly similar syntenic patterns to the chromosome-level assemblies of these species. This genomic resource will help elucidate the molecular mechanisms underlying the biology of this pest insect and its interactions with parasitoids. This will contribute to the improvement of pest management strategies.&lt;/p&gt;</summary>
+</entry>
 <entry>
 <title>CxxC-CUT&amp;Tag tracks unmethylated CpG islands and enables detection of transcription factor footprints in CpG-rich regions.</title>
 <id>https://doi.org/10.64898/2026.12.22.776230</id>

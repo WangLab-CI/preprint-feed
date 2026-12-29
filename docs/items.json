@@ -1,5 +1,209 @@
 [
 {
+"doi": "10.64898/2026.12.23.776577",
+"title": "PAST: enhancing pathology foundation models with synthesized spatial transcriptomics in a composable framework",
+"authors": "Li, X.; Yang, C.; Chen, G.; Hu, P.; Wang, L.; Wang, Z.; Guo, Z.; You, Z.-H.; Huang, Z.-A.; Huang, Y.-A.",
+"abstract": "Pathology foundation models (PFMs) encode whole-slide images (WSIs) without molecular context, whereas spatial transcriptomics (ST) remains difficult to scale clinically. ST synthesis methods predict local spatial transcriptomic profiles from histology, yet whether these predictions improve PFMs reading the same image is unclear. We introduce PAST, a composable framework coupling any pretrained PFM with any ST synthesizer via histologically guided, weakly supervised morphology transcriptomic alignment. Across 230 experiments spanning five PFMs, five synthesizers and six task categories, PAST generally outperforms PFM-only baselines in all evaluation settings. With approximately 100 training slides per cohort, PAST improves WSI classification and achieves its largest gains in survival prediction, averaging 4.30% and strengthening patient risk stratification. Alignment also reduces tissue-type confusion and improves image retrieval, report generation and visual question answering using only aligned morphology embeddings, establishing synthesized transcriptomic profiles as a scalable molecular prior for H&E pathology.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "pathology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776577v1",
+"topics": [
+"Single-cell & spatial",
+"Computational & ML biology"
+],
+"topics_short": [
+"Single-cell",
+"ML"
+],
+"slugs": [
+"single-cell-spatial",
+"computational-ml-biology"
+],
+"score": 9,
+"hits": [
+"foundation model*",
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.64898/2026.12.23.770282",
+"title": "SODA: Spatial Omics Data Annex, a browser-based platform for multimodal visualization of spatial omics data",
+"authors": "Helms, J.; Yim, A. K. Y.; Nawa, R.; Milbrandt, J.; Buchser, W.",
+"abstract": "Spatial omics provides a high-resolution map of complex biological structures that enables the investigation of cellular microenvironments. However, these datasets are difficult to work with as they can span tens of gigabytes, requiring complex computational tools and creating a bottleneck in the sharing of scientific data. Publications make these datasets available, but not necessarily accessible for other investigators to explore and reanalyze. Here we introduce Spatial Omics Data Annex (SODA), a browser-based tool that displays and analyzes tissue images (including multiplexed immunofluorescence and H&E), spatial transcriptomics from eight platforms, single-cell RNA-seq, and Element AVITI24 cell profiling. SODA is designed to make large spatial omics datasets easier to access, share and reuse through browser-based visualization and analysis. SODA uses a data preprocessing pipeline in the browser, cloud storage, and tile pyramiding so that datasets, including multi-GB images, open quickly; for example, a 14.2 GB PhenoCycler-Fusion scan reached a first view in a median of 4.8 seconds on an emulated 50 Mbit/s connection. Hand-drawn regions of up to 50,000 bins can then be clustered in the browser in under 9 seconds (Visium HD; regions above 20,000 bins are clustered on a 10,000-bin sample) and compared gene by gene, and SODA can be linked to publications to make datasets available for further study or serve as a basis for custom data portals. The example portal is shown here: https://sidolans01.mgifive.org/SODA-examples/",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "genetics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.770282v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 9,
+"hits": [
+"Visium",
+"single cell",
+"spatial omics",
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.64898/2026.12.23.776486",
+"title": "Characterization of R loops and long-range chromatin loops at the FXN locus in an induced pluripotent stem cell model of Friedreich's Ataxia",
+"authors": "Malachowski, T.; Boya, R.; Napierala, J. S.; Napierala, M.; Phillips-Cremins, J. E.",
+"abstract": "Dysregulation of RNA:DNA hybrids is associated with multiple repeat expansion disorders and is postulated to play a role in molecular pathophysiology in disease. Friedreich's ataxia (FRDA) is an inherited, autosomal recessive disease caused by the unstable expansion of a GAA short tandem repeat (STR) tract in the first intron of the FXN gene. Previous studies have identified R-loop, STR tract length, chromatin, and gene expression changes in FRDA. However, emerging evidence suggests additional inquiry into the relationship between R-loops and the mutation-length GAA STR tract is needed. Using human induced pluripotent stem cell (iPSC) lines with normal-length and mutation-length GAA STR tracts, we investigated R-loop signal, mRNA levels, and higher-order chromatin folding both at the FXN locus and genome-wide. Using R-loop CUT&Tag, we identified thousands of R-loop peaks genome-wide and confirmed the known correlation between mRNA levels and R-loop signal at promoters. At the FXN promoter, however, we observed strong R-loop signal in both normal-length and mutation-length iPSC lines despite high versus low levels of FXN mRNA, respectively. We observed negligible R-loop signal at the GAA STR independent of tract length across all iPSC lines. We find that CRISPR excision of the mutation-length GAA STR is sufficient to de-repress FXN but did not affect promoter R-loop signal. Using Hi-C, we observe no major change in long-range chromatin loops formed by FXN. Our data are consistent with a model in which mRNA levels of FXN correlate with GAA STR tract length and not R-loops or long-range chromatin loops in the pluripotent cellular state.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "genetics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776486v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 8,
+"hits": [
+"CUT&Tag",
+"Hi-C",
+"chromatin"
+]
+},
+{
+"doi": "10.64898/2026.12.23.776539",
+"title": "How should sub-cellular spatial transcriptomics be quality controlled? A guideline from a benchmark with injected damage",
+"authors": "Lin, C. T.; Hsieh, C.-S.",
+"abstract": "Background: Sub-cellular spatial transcriptomics is often analysed in bins smaller than a cell, yet its quality control (QC) methods are largely inherited from single-cell or spot-based assays. Their impact on the data has rarely been quantified, because spatial QC lacks ground truth. Results: We injected synthetic low-quality regions (LQRs) of known position, diameter and type into 40 Visium HD sections at four sequencing depths. We scored each QC method by recall and false-positive rate. On these synthetic LQRs, QC failed in three ways. First, a neighbourhood test recovered a significantly smaller share of each LQR as LQR diameter increased, and flagged almost none of a 256 m-diameter LQR. Second, a section-wide test removed significantly more non-LQR tissue as sequencing depth dropped, and reduced downstream clustering agreement across depths. Third, a region test detected significantly less of the signal-loss LQRs as sequencing depth dropped. The aggregation-and-projection (A&P) approach, which runs QC on coarser bins and returns each verdict to the native 8 m bins, mitigated all three failures, but missed the smallest LQRs and removed more intact tissue at the edge. No approach was best in every simulated condition; the best depended on sequencing depth and damage diameter and location. Conclusions: From this simulation benchmark, we propose a QC procedure that sets the test and bin size by sequencing depth and expected damage diameter and location. Its settings are starting points to be checked in each study.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776539v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 6,
+"hits": [
+"Visium",
+"single cell",
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.64898/2026.12.23.776256",
+"title": "Functional Characterization of the Human and Mouse Genome",
+"authors": "Ko, K.-Y.; Shigaki, D.; Skubi, B.; Zhang, J.; Oh, J. W.; Venukuttan, R.; Barrera, A.; ENCODE Functional Characterization Center,  ; Lis, J. T.; Yu, H.; Beer, M. A.; Reddy, T. E.; Yardimci, G. G.; Siklenka, K.",
+"abstract": "Gene regulatory elements control patterns of gene expression across the human body. Chromatin accessibility and transcription factor occupancy mark millions of putative regulatory elements; however, determining which elements are functional requires direct testing via reporter assays and perturbation screens. Here, as part of the ENCODE Functional Characterization Center, we present 166 reporter and 135 CRISPR based functional assays across diverse cell lines and states to catalogue cis-regulatory activity in the human and mouse genomes. In total, we identify 406,818 functionally active elements strongly enriched at DNase hypersensitive sites. Comparing seven modalities of functional characterization assay in K562 cells, we show reporter assays primarily reflect DNA sequence, whereas CRISPR screens depend on cell-type-specific chromatin state. Distinct assay designs detect separate regulatory subclasses, and through integrating them we establish a consensus set of 33,953 regulatory elements. Finally, we show that functionally active elements can physically interact with promoters in the absence of local CTCF and cohesin binding. Together, these results define the distinct sequence and chromatin features captured by each assay, relate enhancer subclasses and 3D architecture to regulatory activity, and establish a reference benchmark to design and interpet future functional genomic studies.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "genomics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776256v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 4,
+"hits": [
+"chromatin",
+"cis-regulatory"
+]
+},
+{
+"doi": "10.64898/2026.12.26.776831",
+"title": "DOT1L Maintains the Adult Cardiomyocyte Maturation Phenotype and Its Loss Improves Remodeling After Myocardial Infarction",
+"authors": "Facchi, C.; Yu, Z.; Fanotti, N.; Paracini, G.; Hayes, M. G.; Chiesa, M.; Pizzo, E.; D'Onofrio, C.; Bergeretti, F.; Dalton, N. D.; Gu, Y.; Peterson, K. L.; Chen, J.; Heinz, S.; Guimaraes-Camboa, N.; Evans, S. M.; Cattaneo, P.",
+"abstract": "Adult cardiomyocyte maturation is essential for lifelong cardiac function but is accompanied by a profound loss of regenerative capacity. While the mechanisms governing cardiomyocyte maturation have been extensively investigated, the epigenetic mechanisms required to maintain the mature phenotype throughout adult life remain poorly understood. Here, using inducible cardiomyocyte-specific Dot1l deletion in adult mice, we identify the histone methyltransferase DOT1L as a critical regulator of mature cardiomyocyte identity. Short-term DOT1L depletion induced coordinated transcriptional and structural remodeling consistent with partial dedifferentiation, accompanied by increased cell-cycle activity, without compromising cardiac systolic function. In contrast, prolonged DOT1L deficiency resulted in progressive cardiac dysfunction and reduced survival. Notably, when myocardial infarction was induced within this initial temporal window of preserved cardiac function, DOT1L-deficient hearts exhibited improved early functional recovery and reduced scar formation. Together, these findings establish DOT1L as a critical epigenetic regulator of adult cardiomyocyte phenotype maintenance and suggest that transient modulation of cardiomyocyte maturation may generate a permissive cellular state that favors myocardial repair after injury.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "cell biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776831v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 2,
+"hits": [
+"epigenetic*"
+]
+},
+{
+"doi": "10.64898/2026.12.23.776343",
+"title": "A near-chromosome-scale genome assembly of the polyphagous moth Thysanoplusia intermixta",
+"authors": "Toga, K.; Sakamoto, T.; Kanda, M.; Tabunoki, H.; Bono, H.",
+"abstract": "Thysanoplusia intermixta (Lepidoptera: Noctuidae) is a polyphagous moth and a natural host of the polyembryonic parasitoid wasp Copidosoma floridanum. Genomic resources for this species remain limited, although they could facilitate molecular analyses of its adaptation to host plants and its parasitoid-host interactions. Therefore, we generated a genome assembly of T. intermixta using PacBio high-fidelity sequencing and Hi-C scaffolding. The assembled genome was 442.3 Mb in size. Benchmarking Universal Single-Copy Orthologs (BUSCO) analysis revealed high completeness (98.4%). Furthermore, BRAKER4 predicted 19,638 protein-coding genes. The Hi-C contact map supported the near-chromosome-scale assembly. Synteny analysis of Bombyx mori and four noctuid species (Spodoptera frugiperda, Helicoverpa zea, Mythimna loreyi, and Phlogophora meticulosa) further showed that T. intermixta scaffolds exhibited broadly similar syntenic patterns to the chromosome-level assemblies of these species. This genomic resource will help elucidate the molecular mechanisms underlying the biology of this pest insect and its interactions with parasitoids. This will contribute to the improvement of pest management strategies.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "genomics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776343v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 2,
+"hits": [
+"Hi-C"
+]
+},
+{
+"doi": "10.64898/2026.12.23.776561",
+"title": "Targeting Mitochondrial Dynamics is Antiarrhythmic in a Human Model of Inflammatory Atrial Fibrillation",
+"authors": "Thorpe, J.; Parker, G.; Contreras, O.; Cook, L. C.; Hancock, S. E.; Saha, S.; Humphreys, D. T.; Atif, M.; Young, P. E.; Romanov, V.; Bax, M.; Heitmann, S.; Ramalingam, J.; Windley, M.; Thekkedam, C.; Turner, N.; Stanley, C. P.; Harvey, R. P.; Vandenberg, J. I.; Hill, A. P.",
+"abstract": "BACKGROUND: Atrial fibrillation (AF) is the most common cardiac arrhythmia and increases the risk of stroke and dementia. Acute, severe inflammation from sepsis or cardiac surgery, triggers new-onset AF within days, far faster than structural remodelling can occur. Whether pro-inflammatory cytokines alone generate re-entrant arrhythmia in human tissue, and whether the earliest changes are pharmacologically reversible, is unknown. METHODS: Human induced pluripotent stem cell-derived (hiPSC) engineered atrial patches and monolayers were exposed to a pro-inflammatory cytokine combination (ICC; IL-1{beta}, IL-6, IL-18, IFN{gamma}, TNF) for 24 hours. Readouts included multi-electrode array, mesoscopic optical mapping, single-cell RNA sequencing, quantitative proteomics, patch clamp, calcium transient analysis and immunocytochemistry. RESULTS: ICC slowed conduction velocity by 48% and prolonged field potential duration by 26%. No single cytokine reproduced the phenotype. 94% of ICC-exposed atrial patches developed re-entrant arrhythmia within 24 hours. Single-cell transcriptomics showed concordance with tissue samples from AF patients ({rho} = 0.33, P = 2.6 x 10-11) and identified suppressed contraction-excitation coupling, oxidative metabolism, and disrupted mitochondrial dynamics as early changes. Co-application of Mdivi-1 and teriflunomide protected the fission-fusion balance, preserved mitochondrial networks and sarcomere organisation, partially restored INa, and increased conduction velocity, reducing arrhythmic rotor sites more than either drug alone (Cohen d -2.80 versus -1.41 and -1.50). Pharmacological protection of mitochondrial dynamics also caused a sixfold increase the efficacy of the phase 2 atrial-ion channel directed drug AP30663 in restoring sinus rhythm. CONCLUSIONS: Pro-inflammatory cytokines alone reproducibly generate re-entrant arrhythmia in engineered human atrial tissue within 24 hours, providing a human relevant in vitro arrhythmia model for drugs screening. Preserving mitochondrial network integrity is antiarrhythmic and sensitizes arrhythmic tissue to atrial selective ion channel blockade, identifying mitochondrial fission-fusion modulation as a promising and complementary strategy to ion channel-targeted therapy for rhythm control in AF.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "cell biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776561v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"single cell"
+]
+},
+{
 "doi": "10.64898/2026.12.22.776230",
 "title": "CxxC-CUT&Tag tracks unmethylated CpG islands and enables detection of transcription factor footprints in CpG-rich regions.",
 "authors": "Fotouhi, O.; Elsässer, S. J.",
@@ -553,6 +757,30 @@
 "hits": [
 "scRNA-seq",
 "single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.15.773273",
+"title": "Integrative Transcriptomic Meta-Analysis, Co-Expression Network Modeling, and Machine Learning Identify Core Drivers and Biomarkers in Triple-Negative Breast Cancer",
+"authors": "Salesi, S.; Adellrastgoo, T.; Tavakol, E.; Skupin, A.; Nayeri, Z.; May, P.; Shariati, V.",
+"abstract": "Abstract Background: Triple-negative breast cancer (TNBC) is an aggressive and heterogeneous breast cancer (BC) subtype, lacking hormone receptors and HER2 amplification, leading to limited targeted treatment options and poor prognosis. We aimed to elucidate the molecular drivers of TNBC progression and define high-priority candidates for prognostic biomarker development and therapeutic targeting. Methods: We performed a meta-analysis integrating transcriptomic data from 1,639 TNBC and normal breast tissue samples across 14 independent cohorts retrieved from the European Nucleotide Archive, Gene Expression Omnibus and The Cancer Genome Atlas (TCGA). Differential expression was assessed per dataset using DESeq2 and limma-voom within the edgeR framework, and evidence was combined using Fisher's method and a random-effects model. The resulting meta-genes were subjected to pathway enrichment, protein-protein interaction network and Markov cluster analysis, weighted gene co-expression network analysis (WGCNA) with reciprocal module preservation testing in tumor and normal networks, univariate Cox and Kaplan-Meier overall survival analysis in TCGA-TNBC, and Random Forest classification with 5-fold cross-validation and external validation. Results: The meta-analysis identified 2,101 differentially expressed genes (1,204 downregulated and 897 upregulated), enriched in pathways regulating cell cycle progression, DNA repair, extracellular matrix remodeling, immune modulation, and metabolic reprogramming. Network and co-expression analyses revealed that TNBC arises through malignant repurposing of conserved transcriptional modules linking proliferative, immune, stromal, and metabolic programs, with all tumor modules retaining structural counterparts in normal breast tissue. Survival analysis pinpointed concordant meta-genes significantly associated with outcome, with EIF4EBP1 and TMEM132A the strongest risk-associated genes and LIFR (HR = 0.32) and APOD the most protective. A Random Forest classifier trained on the meta-gene expression matrix achieved 99.0% accuracy and an ROC-AUC of 0.998, and a compact subset (ANLN, DEPDC1, DLGAP5, PTTG1, KNL1, MMP1, RRM2) sufficed for robust classification, validated in independent external cohorts. Conclusions: These findings provide a systems-level description of the TNBC molecular architecture, indicating that this subtype reflects the reconfiguration of pre-existing normal breast tissue programs rather than the emergence of a fundamentally new biology, and offering potential prognostic biomarkers and therapeutic targets to inform precision drug discovery strategies for this challenging breast cancer subtype.",
+"date": "2026-12-28",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773273v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 3,
+"hits": [
+"machine learning"
 ]
 },
 {
