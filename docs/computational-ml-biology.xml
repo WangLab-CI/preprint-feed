@@ -2,8 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Computational &amp; ML biology</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/computational-ml-biology.xml</id>
-<updated>2026-12-29T12:38:49Z</updated>
+<updated>2026-12-29T22:15:12Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/computational-ml-biology.xml"/>
+<entry>
+<title>FISHi-C: A Unified Foundation model for Cross-Modal Imputation and Enhancement through Integrated 3D Genomic Data</title>
+<id>https://doi.org/10.64898/2026.12.17.774990</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.17.774990v1"/>
+<updated>2026-12-29T00:00:00Z</updated>
+<published>2026-12-29T00:00:00Z</published>
+<author><name>Xu, K; Ma, L; Huang, T; Yu, Z et al.</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<category term="Computational &amp; ML biology"/>
+<category term="Single-cell &amp; spatial"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin · Computational &amp;amp; ML biology · Single-cell &amp;amp; spatial&lt;/b&gt; — bioRxiv · bioinformatics&lt;/p&gt;&lt;p&gt;Xu, K; Ma, L; Huang, T; Yu, Z et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: 3D genome, Hi-C, chromatin, diffusion model*, foundation model*, single cell&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Integrating 3D genomic data across sequencing and imaging platforms remains challenging. Hi-C provides genome-wide contact maps without direct spatial coordinates, whereas multiplexed DNA FISH measures single-cell coordinates but suffers from probe dropout. Despite this complementarity, no unified framework currently supports cross-modal imputation and enhancement. Here, we introduce FISHi-C, a multimodal foundation model pretrained on 3.6 million sequencing- and imaging-derived genomic fragments from over 90 cell lines. FISHi-C combines a multi-type masked diffusion model with a mixture-of-experts architecture to impute missing FISH observations and enhance single-cell and bulk Hi-C datasets. In low-depth, clinical-derived colorectal cancer Hi-C data, it facilitated analysis of chromatin reorganization across the CCAT1-MYC domain. In mouse cortical FISH data with over 62% probe dropout, FISHi-C recovered cell-type-associated relationships between chromatin topology and transcription that were undetectable in raw data. Together, FISHi-C provides a unified framework for integrating and reconstructing 3D genome measurements across imaging and sequencing modalities.&lt;/p&gt;</summary>
+</entry>
 <entry>
 <title>PAST: enhancing pathology foundation models with synthesized spatial transcriptomics in a composable framework</title>
 <id>https://doi.org/10.64898/2026.12.23.776577</id>

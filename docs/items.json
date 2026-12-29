@@ -1,5 +1,40 @@
 [
 {
+"doi": "10.64898/2026.12.17.774990",
+"title": "FISHi-C: A Unified Foundation model for Cross-Modal Imputation and Enhancement through Integrated 3D Genomic Data",
+"authors": "Xu, K.; Ma, L.; Huang, T.; Yu, Z.; Gou, C.; Ye, Y.; Sun, C.; Hu, B.; Chen, J.; Zhang, S.; Wang, Y.; Li, L.; Liu, Z.; Sun, Y.; Wu, Z.; Wang, J.; Bo, X.; Li, H.; Yu, G.; Chen, H.",
+"abstract": "Integrating 3D genomic data across sequencing and imaging platforms remains challenging. Hi-C provides genome-wide contact maps without direct spatial coordinates, whereas multiplexed DNA FISH measures single-cell coordinates but suffers from probe dropout. Despite this complementarity, no unified framework currently supports cross-modal imputation and enhancement. Here, we introduce FISHi-C, a multimodal foundation model pretrained on 3.6 million sequencing- and imaging-derived genomic fragments from over 90 cell lines. FISHi-C combines a multi-type masked diffusion model with a mixture-of-experts architecture to impute missing FISH observations and enhance single-cell and bulk Hi-C datasets. In low-depth, clinical-derived colorectal cancer Hi-C data, it facilitated analysis of chromatin reorganization across the CCAT1-MYC domain. In mouse cortical FISH data with over 62% probe dropout, FISHi-C recovered cell-type-associated relationships between chromatin topology and transcription that were undetectable in raw data. Together, FISHi-C provides a unified framework for integrating and reconstructing 3D genome measurements across imaging and sequencing modalities.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774990v1",
+"topics": [
+"Epigenetics & chromatin",
+"Computational & ML biology",
+"Single-cell & spatial"
+],
+"topics_short": [
+"Epigenetics",
+"ML",
+"Single-cell"
+],
+"slugs": [
+"epigenetics-chromatin",
+"computational-ml-biology",
+"single-cell-spatial"
+],
+"score": 13,
+"hits": [
+"3D genome",
+"Hi-C",
+"chromatin",
+"diffusion model*",
+"foundation model*",
+"single cell"
+]
+},
+{
 "doi": "10.64898/2026.12.23.776577",
 "title": "PAST: enhancing pathology foundation models with synthesized spatial transcriptomics in a composable framework",
 "authors": "Li, X.; Yang, C.; Chen, G.; Hu, P.; Wang, L.; Wang, Z.; Guo, Z.; You, Z.-H.; Huang, Z.-A.; Huang, Y.-A.",
@@ -55,6 +90,31 @@
 ]
 },
 {
+"doi": "10.64898/2026.12.18.775207",
+"title": "Pyntegrate: a scalable Python framework for integrated RNA-seq, ChIP-seq and ATAC-seq analysis",
+"authors": "Martinez, S. G.; Vidal-Aragon, G. F.; Alvarez-Benayas, J.; Sanchez-Arevalo, V. J.",
+"abstract": "Motivation Joint analysis of RNA-seq, ChIP-seq and ATAC-seq is essential for understanding transcriptional regulation, yet heterogeneous file formats, resolutions and the scale of modern data hinder integration, and early integrative tools were built for the data volumes of the early 2010s. Results We present Pyntegrate, an open-source Python framework that ingests the three assays through a single API and produces publication-ready cross-omic visualisations. Interval-based signal matrices backed by memory-mapped NumPy arrays enable out-of-core computation, and aggregation is parallelised across millions of genomic regions. When we re-analysed the human multi-omic dataset of Kolundzic et al. (GEO GSE98758), with the ATAC-seq reprocessed using the nf-core/atacseq pipeline, Pyntegrate reproduced every principal finding of the original study and, with one integration call, exposed loci responding across all three layers (SERPINE1, F3, CYR61, TERT, RPSAP52 and NEAT1). On a standard eight-core workstation, workflows that previously required hours completed in minutes, and matrices exceeding available RAM were handled out-of-core. Availability and implementation Pyntegrate is written in Python (>=3.11) and is freely available at https://github.com/Molecular-Oncology-Group-UFV/Pyntegrate; an archived release is available at FigShare doi: 10.6084/m9.figshare.34480005",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775207v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 9,
+"hits": [
+"ATAC-seq",
+"ChIP-seq"
+]
+},
+{
 "doi": "10.64898/2026.12.23.776486",
 "title": "Characterization of R loops and long-range chromatin loops at the FXN locus in an induced pluripotent stem cell model of Friedreich's Ataxia",
 "authors": "Malachowski, T.; Boya, R.; Napierala, J. S.; Napierala, M.; Phillips-Cremins, J. E.",
@@ -78,6 +138,106 @@
 "CUT&Tag",
 "Hi-C",
 "chromatin"
+]
+},
+{
+"doi": "10.64898/2026.12.28.777212",
+"title": "EagleC2 enables genome-wide detection of subkilobase structural variations from chromatin interaction data",
+"authors": "Xue, F.; Shi, D.; Liu, Y.; Jiang, L.; Lai, F.; Wang, X.",
+"abstract": "Chromatin interaction assays are promising approaches for detecting structural variations (SVs), but comprehensive identification of SVs from these data remains challenging. Here, we present EagleC2, a framework combining a lightweight fully convolutional network and ensemble learning for efficient genome-wide SV detection at bin sizes as small as 10 bp. Using EagleC2, we assess how assay choice and sequencing depth affect SV detection across resolutions. We show that EagleC2 recognizes complex SVs and achieves substantially higher precision and recall than existing Hi-C-based methods. Using intact Hi-C data from karyotypically normal cells, EagleC2 detects germline SVs involving fragments as short as approximately 100 bp. EagleC2 also identifies additional SVs missed by whole-genome sequencing callers, particularly in repetitive regions. Applied to glioblastoma single-cell Hi-C, EagleC2 reveals SV-defined subpopulations and treatment-associated changes in cell composition and extrachromosomal DNA (ecDNA) profiles. Together, EagleC2 provides a general and scalable framework for comprehensive SV detection and extends the SV detection capabilities of chromatin interaction assays to subkilobase scales.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777212v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 8,
+"hits": [
+"Hi-C",
+"chromatin"
+]
+},
+{
+"doi": "10.64898/2026.12.18.775142",
+"title": "Arcane 2.0: Fast single cell gene expression quantification using a two-level gapped k-mer index",
+"authors": "Schmitz, J. E.; Rahmann, S.; Zentgraf, J.",
+"abstract": "Motivation: Single-cell RNA sequencing (scRNA-seq) allows measuring gene expression profiles of thousands of single cells in parallel. This has, for example, enabled the study of cell differentiation, cell heterogeneity and tumour progression at a large scale. The first step before any downstream analysis is to generate a cells x genes matrix of read counts from the barcoded pooled raw sequencing data: From each sequenced unit (read pair), the cell of origin must be identified from a barcode, and the gene of origin must be identified from the sequence, while unique molecular identifiers (UMIs) allow us to remove duplicates from consideration. As the data from scRNA-seq experiments continue to grow exponentially, algorithms for gene expression quantification must equally continue to improve to keep computational demands feasible. Results: We present Arcane 2.0, an alignment-free method for single cell gene expression quantification that supports data formats of several droplet-based scRNA-seq technologies, such as 10x Genomics or Drop-seq. Arcane 2.0 introduces a two-level gapped k-mer index that enables fast k-mer queries and reduces memory usage compared to the first version of Arcane. In comparison with Cell Ranger, alevin-fry and kallisto | bustools, we show that Arcane 2.0 is faster than existing methods with comparable memory requirements. Additionally, Arcane 2.0 supports splice-aware mapping, thus allowing its use for RNA velocity analysis.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775142v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 8,
+"hits": [
+"scRNA-seq",
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.21.775762",
+"title": "Detecting local correlation patterns in single-cell data with LoCo",
+"authors": "Stohn, T.; Hancock, M.; Bosdriesz, E.; Wessels, L. F. A.",
+"abstract": "Cellular phenotypes and behaviours are driven by complex, interacting networks of genes and proteins. While correlations between (groups of) genes are widely used to infer functional relationships in single-cell data, existing approaches typically calculate correlations across entire datasets or rely on predefined discrete clusters. Because cellular populations frequently exhibit continuous transitions rather than well-separated clusters, hard clustering can obscure locally structured correlation patterns that change gradually across cell states. To address this limitation, we introduce Local Correlation (LoCo), a novel method designed to detect context-specific correlation patterns directly within the continuous single-cell space.\n\nRather than partitioning cells into discrete groups, LoCo defines local neighbourhoods of phenotypically similar cells, computes pairwise correlations within each neighbourhood, and evaluates the smoothness of the changes in correlations across the single-cell space using a Laplacian-based scoring framework. We demonstrate that LoCo can detect local correlations using simulated single-cell trajectories, a public single-cell protein dataset of EGF dose-response dynamics, and a scRNA-seq dataset of haematopoietic differentiation. These results show that LoCo recovers context-dependent signalling relationships and gene-gene correlations that are difficult to resolve with global correlation analyses.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775762v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 7,
+"hits": [
+"scRNA-seq",
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.18.775074",
+"title": "Single-Cell-Informed Comparative Analysis of Xenogeneic and Non-Xenogeneic Culture Supplements for Human Nucleus Pulposus Cells",
+"authors": "Yadav, S.; Sharma, A.; Godghase, S.; Shetye, V.; Rajwade, S.; Mujawar, S.; Nadkarni, S.; Mulherkar, R.; Galande, S.; Khare, S.",
+"abstract": "Intervertebral disc degeneration (IDD) is a major cause of lower back pain and functional disability. In vitro expansion of nucleus pulposus (NP) cells for cell-based therapies commonly relies on xenogeneic supplements such as fetal bovine serum (FBS), which pose ethical and safety concerns. A comparative evaluation of non-xenogeneic alternatives, including autologous serum (AS) and human platelet lysate (HPL), against FBS has not been performed. We used single-cell RNA sequencing (scRNA-seq) data to deconvolute bulk transcriptomes from the three culture conditions and characterize cellular and molecular changes relevant to xenogen-free NP cell-based therapies. Publicly available NP scRNA-seq datasets were identified from repositories and integrated to characterize changes in cellular composition and gene expression across stages of IDD. Early-stage (Grade I-II) and late-stage (Grade III-V) samples were analyzed. To evaluate culture conditions, intervertebral disc (IVD) tissue obtained from three individuals with IDD was cultured in media supplemented with FBS, AS, or HPL. Bulk transcriptomic analysis was performed to assess the representation of NP cell subtypes and expression of selected markers. Integration of three scRNA-seq datasets comprising early (n=6) and late (n=7) IDD samples revealed a reduction in homeostatic NP (HNP) cells and an increase in fibrochondrocyte NP (FNP) cells with advancing IDD. No genes reached the predefined threshold for differential expression between early- and late-stage samples at the tissue level. In vitro culture of IVD tissue resulted in an increased representation of proliferative NP populations, accompanied by a relative decrease in other cell populations. Comparison of culture conditions showed no significant differences in the estimated proportions of NP cell populations between FBS, AS, and HPL. This pilot study demonstrates changes in NP cellular composition during IDD progression and following in vitro culture, while suggesting that non-xenogeneic supplements such as AS and HPL produce cellular profiles comparable to FBS. Validation in larger cohorts and functional studies are required to establish their suitability for xenogeny-free NP cell-based therapies.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "cell biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775074v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 7,
+"hits": [
+"scRNA-seq",
+"single cell"
 ]
 },
 {
@@ -129,6 +289,150 @@
 "hits": [
 "chromatin",
 "cis-regulatory"
+]
+},
+{
+"doi": "10.64898/2026.12.28.777218",
+"title": "GenoRelay: ranking cell-cell signals by within-patient distinctiveness in single-cell data",
+"authors": "Rahman, A.; Islam, M. T.",
+"abstract": "Introduction: Several ligand-receptor pairs can appear in every patient in a study. GenoRelay identifies which of these equally common signals stand out within each patient. Methods: GenoRelay, an open-source Python package, converts LIANA+ specificity scores from single-cell RNA data to ranks within each patient. It compares each candidate with up to 20 interactions from that patient matched on expression levels and detection rates. It reports recurrence, patient-level support and the number of close matches. The external validation plans were recorded and hashed before either cohort was scored. Results: In five lung cancer cohorts, 17 interactions between myeloid cells and regulatory T cells appeared in all 34 patients. All 17 tied for first by recurrence. By distinctiveness, CD86-CTLA4 ranked first among 253 candidates and COPA-CD74 tied for 233rd. Expression-matched comparisons supported CD86-CTLA4 in all 34 patients and COPA-CD74 in none. CD86-CTLA4 ranked in the top 5% in 31 of 34 patients and in 35 of 41 additional patients from two independent lung studies. In a separate lung atlas (343 patients), stromal CXCL12 to T-cell CXCR4 outranked APP-CD74 in all 336 patients with both interactions, including 213 with adenocarcinoma. The primary breast cancer analysis covered 99 interactions that raw LIANA+ scores could rank across six studies (104 patients). Mean rank spread across studies was 0.2711 with GenoRelay placement and 0.2816 with raw LIANA+ (difference -0.0105, 95% bootstrap interval -0.0370 to 0.0240). The interval included zero. In a prespecified secondary analysis, CD86-CTLA4 ranked in the top 5% in 85 of 100 patients with this interaction. Matched comparisons supported CD86-CTLA4 in all 100 and APP-CD74 in 0 of 77. In both cancers, GenoRelay rankings varied less across studies than the CellChat and CellPhoneDB summaries computed through LIANA+. Shuffling cell labels in the original lung cohorts reduced the CD86-CTLA4 top 5% count from 31 of 34 to 0 of 8. Discussion: GenoRelay helps researchers choose among equally frequent signals by showing which stand out after expression matching and how many patients support each candidate.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777218v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.28.26371618",
+"title": "Single-cell multi-omics reveal liver fibrosis-dependent genetic risk for diabetes mellitus",
+"authors": "Pikkupeura, L. M.; Kapel, B. S.; Thodberg, M.; Boesgaard Neestrup Hansen, S.; Werge, M. P.; Fred, R.; Koefoed, T. G.; Krizic, K.; He, S.; Mandrup, H.; Rashu, E. B.; Hetland, L. E.; Nabilou, P.; Junker, A. E.; Thing, M.; Therkelsen, M. L.; Mazzoni, G.; Harder, L. M.; Andersen, B.; Wewer Albrechtsen, N. J.; Galsgaard, E. D.; Gluud, L. L.; Hansen, T.",
+"abstract": "Co-occurrence of liver fibrosis and T2D increase the risk of detrimental outcomes in MASLD, yet the underlying mechanisms linking the two conditions are poorly understood. We employed single-cell multi-omics on liver biopsies across fibrosis stages and identified subpopulations of regenerative hepatocytes and activated stellate cells that selectively mediate genetic risk of T2D in MASLD patients with fibrosis. These findings suggest key cellular mediators of an adverse metabolic-fibrotic phenotype.",
+"date": "2026-12-29",
+"version": 1,
+"source": "medRxiv",
+"category": "genetic and genomic medicine",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371618v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.28.777221",
+"title": "Spatial Regulation of Heterochromatin Domains in the Mammalian Oocyte Genome",
+"authors": "Baumann, C.; Zhang, X.; Viveiros, M. M.; De La Fuente, R.",
+"abstract": "Functional differentiation of chromatin structure is essential to confer the mammalian oocyte with both meiotic and developmental potential. Mammalian oocytes undergo striking changes in large-scale chromatin organization in preparation for meiosis onset. However, whether large-scale chromatin remodeling affects the formation of heterochromatin domains and the unique spatial organization of the oocyte genome is not known. Using genome-wide, in situ nuclease resistant chromatin sequencing we detected 737 heterochromatin domains in mouse oocytes. We identified 6 protected domains specific to the surrounded nucleolus (SN) oocytes mapping to autosomes 3,7,17 and the X-chromosome, harboring 197 genes enriched for functions in tryptophan, choline metabolism and lysine degradation, including a multi-gene cluster on chromosome 17 containing the maternally imprinted IGF2r, in addition to non-coding RNAs and SnoRNAs. Oocyte heterochromatin domains have a median size of 1.095 megabases, are enriched for H3K9me3 and align with annotated nucleolus associated domains (NADs). Notably, surrounded nucleolus (SN) oocytes exhibit an increase (log2-fold change=1.9) in the size of heterochromatin domains as well as increased NAD formation, with SN-NADs accounting for 32.5% of the oocyte genome and containing multiple genes associated with developmental and neuronal functions, metabolic pathways, rRNA synthesis and SnoRNAs. Our studies provide evidence indicating that the spatial reorganization of transcriptionally repressive heterochromatin domains during karyosphere formation promotes the formation of nucleolar associated domains (NADs) in the oocyte genome. Notably, oocyte heterochromatin domains harbor critical maternally imprinted loci as well as metabolic, developmental and neuronal genes, while Lamin B1 function is required for maintenance of large-scale chromatin organization and nucleolar integrity.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "developmental biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777221v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 3,
+"hits": [
+"chromatin"
+]
+},
+{
+"doi": "10.64898/2026.12.28.777241",
+"title": "Imaging-coupled omics reveals immune-evasive states of spontaneously micronucleated cells in esophageal adenocarcinoma",
+"authors": "Chen, T.-Y.; Akbarzadeh, M.; You, L.; Lopez-Cascales, M. T.; Sanders, J.; Huang, J.; Georgas, C.; Myrda, J.; van Vliet, J.; Notschaele, L.; Ederveen, T.; Chou, T.-C.; Garg, S.; Derks, S.; Chien, M.-P.",
+"abstract": "Chromosomal instability (CIN) is a hallmark of cancer, yet how tumor cells survive persistent chromosome mis-segregation and evade immune surveillance remains poorly understood. Micronuclei, a frequent consequence of CIN, provide a window into these processes, but the inability to prospectively isolate viable, spontaneously micronucleated (MN) cells has limited their molecular and functional characterization. Here, we developed and applied a machine-learning-assisted, imaging-guided photolabeling and single-cell omics platform to selectively isolate and profile spontaneous MN cells from patient-derived esophageal adenocarcinoma (EAC) organoids. Integrating single-cell transcriptomics with functional perturbation assays revealed that MN cells exhibit suppressed chromosome-maintenance programs, metabolic and biosynthetic quiescence, compensatory upregulation of glutamate receptors, and reduced antigen-presentation pathways. These findings prompted us to investigate how MN cells contribute to the paradoxical immune resistance of CIN-high cancers. To directly connect immune-interaction behaviors with molecular states, we established a technically challenging workflow integrating two hours of live-cell imaging of autologous tumor-CD8+ T-cell co-cultures, computational tracking and classification of tumor-immune interactions, and image-guided selective photolabeling and isolation of MN and non-MN tumor cells together with their interacting T cells for single-cell RNA sequencing. Long-term live-cell imaging demonstrated that MN cells were less susceptible to autologous CD8+T-cell-mediated killing than non-MN cells. Molecular profiling of the interacting cell populations further revealed that MN-associated T cells acquired exhaustion-associated transcriptional features and upregulated myeloid-attracting cytokines, suggesting reciprocal tumor-immune dysfunction. Together, our findings identify spontaneous micronucleation as a marker of distinct tumor-cell states associated with immune evasion and establish a powerful approach for studying the dynamic tumor-immune interactions at molecular level.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "cancer biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777241v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 3,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.24.776622",
+"title": "Beyond cyclin D1: an ADAM17-associated transcriptional programme in t(11;14) multiple myeloma replicated across four cohorts",
+"authors": "Andriano, A.; Botta, C.; de Martino, G.; De Pascali, G.; Desantis, V.; Dicuonzo, G.; Spataro, F.; Barila', G.; Solimando, A. G.",
+"abstract": "Background: Multiple myeloma (MM) with t(11;14) is defined by cyclin D1 deregulation and frequent BCL2 dependence, and its plasma cells retain transcriptional features of earlier B-cell differentiation. Whether the subgroup also carries a reproducible transcriptional programme that is not merely a reflection of that differentiation state, extending to chromatin regulation, intracellular trafficking and membrane protein processing, is incompletely characterised. It is also unclear whether differences measured in bulk samples originate in the plasma cells themselves or in contaminating cells. Methods: We analysed 70 transcripts in 767 MMRF CoMMpass expression profiles. Expression structure was derived without cytogenetic or clinical labels in 511 profiles and projected onto 256 holdout profiles. Gene-wise and genotype-by-expression models were adjusted for recurrent lesions, age, sex and ISS stage (n=651). Six prespecified associations were tested in three independent cohorts: GSE222727 (n=98, CCND1-high proxy), GSE116294 (n=50, FISH-defined t(11;14)) and GSE2658 (n=414, CD-1/CD-2 subgroups). Compartment-resolved analyses used baseline single-cell RNA-sequencing data from CoMMpass (patient-level pseudobulks; plasma cells from 174 patients, 35 with a CCND1 translocation). A separate institutional audit assessed the availability of linked cytogenetic and plasma-cell ADAM17 measurements. Results: In the CoMMpass holdout (216 cases, 47 t(11;14)-positive), a 28-transcript module containing CREBBP, ADAM17 and GABARAPL1 was associated with t(11;14) (1.00 training SD; 95% CI, 0.75 to 1.25), and the association persisted after removal of CCND1 and these three genes (0.56 SD; 95% CI, 0.26 to 0.86). Thirty-two of 70 transcripts differed by genotype, including increased ADAM17 (1.04 SD; 95% CI, 0.84 to 1.24) and decreased GPRC5D (-0.51 SD; 95% CI, -0.73 to -0.29) and TNFRSF17 (BCMA) (-0.41 SD; 95% CI, -0.61 to -0.21). Across the three external cohorts, increased ADAM17 (pooled 1.00 SD; 95% CI, 0.51 to 1.49), CREBBP and GABARAPL1 and decreased NCAM1 and GPRC5D (-1.02 SD; 95% CI, -1.35 to -0.68) replicated, including with FISH-defined genotype, whereas the reduction in TNFRSF17 did not (pooled -0.08 SD; 95% CI, -0.29 to 0.13). Increased ADAM17 persisted after adjustment for a B-cell-like expression score in two of three cohorts. Single-cell plasma-cell pseudobulks confirmed the bulk findings: all six transcripts differed in the same direction, including ADAM17 (log2 fold change, 0.57; 95% CI, 0.34 to 0.79). ADAM17 was also expressed in other compartments, most highly in myeloid cells, but no testable transcript differed by genotype outside plasma cells. Paired contrasts with other compartments supported plasma-cell specificity for ADAM17, GABARAPL1, CREBBP and NCAM1; for GPRC5D and TNFRSF17 it was not established. t(11;14) plasma cells expressed more B-cell genes, including MS4A1 (CD20) and CD79A. The institutional archives did not permit a verified patient-level genotype-protein comparison. Conclusions: Across four cohorts, t(11;14) MM carries a reproducible transcriptional programme beyond cyclin D1, with increased ADAM17, CREBBP and GABARAPL1 and reduced GPRC5D and NCAM1 (CD56), only partly explained by its B-cell-like state, whereas BCMA transcript abundance showed no consistent association. These findings prioritise protein-level studies of ADAM17-dependent ectodomain processing and, as a separate question, prospective measurement of GPRC5D surface density in t(11;14) disease. Single-cell data from CoMMpass, the parent study of the discovery matrices, support a plasma-cell origin of the ADAM17-associated programme rather than contamination by other marrow cells, but are not an independent replication.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "cancer biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776622v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 3,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.18.775199",
+"title": "Histology-guided modeling of anisotropic diffusion and effective signaling range in spatial transcriptomics",
+"authors": "Su, J. E.; Liu, T.; Zhao, Y.; Wang, X.",
+"abstract": "Spatial cell-cell communication (CCC) is commonly inferred from ligand-receptor expression and Euclidean proximity. However, secreted ligands diffuse through complex tissue architectures that alter the direction and extent of molecular spread. Furthermore, identifying a best-fitting spatial scale does not guarantee that the data statistically support a precise signaling range. Here, we introduce HistoRange, a computational framework that resolves both limitations by integrating registered hematoxylin and eosin (H&E) histology to define the tissue domain and parameterize a spatially varying anisotropic diffusion model for ligand transport. To our knowledge, HistoRange is the first continuum spatial CCC framework to reconstruct anisotropic transport geometry directly from histology. For each secreted ligand-receptor pair, ligand sources are propagated across the tissue over a grid of candidate length scales. A spatial association model first tests whether predicted ligand exposure correlates with receptor expression, after which a calibrated estimator determines whether the data support a bounded range interval, an upper bound, or no quantifiable range. Our transport solver agreed with analytic and independent finite-volume solutions within <1% error. Across six generative simulation models, the calibrated estimator reduced median range error from 1.00-2.38 bits to 0.50-0.75 bits. Held-out validation achieved 100% coverage for nominal 95% short-range intervals and 96.8% coverage for informative upper bounds, with zero false positives across 180 association-null tests. In synthetic H&E experiments, HistoRange accurately recovered directional transport and improved predictive accuracy when tissue anisotropy was informative. Finally, when applied to lung adenocarcinoma, HistoRange identified an effective signaling range of 53.8 {micro}m (95% upper bound l< 152.2 {micro}m) for the CXCL12-CXCR4 axis. This estimate remained robust against competing ligands and benefited directly from matched tissue histology.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "systems biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775199v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 3,
+"hits": [
+"spatial transcriptomic*"
 ]
 },
 {
@@ -189,6 +493,78 @@
 "source": "bioRxiv",
 "category": "cell biology",
 "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776561v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.28.777219",
+"title": "Quiet fibrous tissue in vivid view through the lens of Atera whole-transcriptome imaging",
+"authors": "Okada, H.; Terashima, A.; Kanai, A.; Kin, Y.; Takeda, T.; Abe, K.; Tanaka, S.; Yano, F.; Suzuki, Y.",
+"abstract": "In sparsely cellular fibrous tissues, a blank RNA map can reflect limited detection. We mapped RNA, protein and histology at five sites in one shoulder with recurrent instability and rupture of the long head of the biceps tendon. We paired Xenium RNA imaging with PhenoCycler protein imaging on the same slide. In overlapping regions of separate tendon sections, Atera whole-transcriptome imaging detected a median of 2,026 genes per cell and Xenium detected 229. For genes targeted by both assays, the medians were 647 and 221. Expected counts helped interpret sparse RNA signals in ligament. In synovium, accounting for tissue layer weakened the association between MARCO-positive macrophages and vessel distance. Of three tissues imaged with Atera, only tendon showed WNT7B RNA clearly above background. WNT7B, MMP14 and FZD8 transcript fractions peaked in COL7A1-rich tendon fibroblasts. These maps pinpoint cells in which to test whether WNT signaling regulates local collagen remodeling.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "molecular biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777219v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"Xenium"
+]
+},
+{
+"doi": "10.64898/2026.12.18.775219",
+"title": "Interpreting bulk neuroendocrine trajectories in prostate cancer: cell-state composition and the limits of sparse time courses",
+"authors": "Adepoju, A. R.; Omoju, J. O.; Jimoh-Alabi, I. M.; Iweala, E. E. J.",
+"abstract": "Neuroendocrine prostate cancer (NEPC) arises through lineage plasticity under androgen-targeted therapy, and its kinetics are usually inferred from bulk time courses with few timepoints. In order to determine what such data can and cannot show, and what single-cell data add, four public datasets were reanalysed: bulk RNA-seq from ten PARCB xenografts, a castration time course of the LTL331/LTL331R xenograft, and six human biopsies. All ten tumours crossed an operational neuroendocrine (NE) score threshold within eight weeks, but onset was bracketed only to within two to five weeks. Interval-censored analysis was compatible with exponential through moderately regular onset (Weibull shape 2.0, 95% CI 0.6-4.5). The regularity suggested by interpolated onset times (coefficient of variation 0.43) is therefore not evidence of regular timing, and in simulations interpolation-based intervals rejected exponential onset in 37% of exponential replicates. Only two tumours left the NE-high state, so residence times could not be estimated. In the single-cell data, mixture-model summaries suggested distinct mechanisms of bulk decline but disagreed with model-free statistics. After downsampling to a common depth, the decline in three tumours reflected a falling fraction of NE-score-positive cells, with no fall in the intensity of strongly positive cells, while a fourth tumour did not decline. In LTL331, luminal-low, NE-score-positive cells formed 3.8-4.1% of cells in the last castration-stage sample, as against 0.1% before castration, and the relapse-stage samples were mostly NE-score-positive. In the human biopsies, such cells ranged from absent to the majority. These findings indicate that bulk trajectories can conceal changes in cellular composition, that sparse sampling does not identify onset or residence-time distributions, and that mixture-model summaries should be checked against model-free, depth-matched comparisons before mechanisms are attributed.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "systems biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775219v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.18.775208",
+"title": "A Four-Variable Gene Regulatory Network Model of FLI1 Activation Timing in Megakaryocyte-Erythroid Fate Choice",
+"authors": "Gao, Y.; Qiu, L.; Zhang, T.",
+"abstract": "Haematopoietic stem cells (HSCs) generate megakaryocytes and erythrocytes through a megakaryocyte-erythroid (M/E) fate decision regulated by the transcription factors GATA2, PU.1, GATA1, and FLI1. M and E states can be classified from their transcription-factor profiles, but bulk and static single-cell measurements do not determine the order in which these regulators act. In particular, it remains unclear whether FLI1 is activated early through GATA2, later through GATA1, or through a combination of both inputs. To distinguish these temporal activation histories, we developed a minimal four-variable ordinary differential equation model and constructed five candidate models representing different activation orders. After identifying parameter ranges in which each of the five models produced stable M/E states, we quantified parameter effects by Sobol sensitivity analysis and compared the models using full four-variable simulations and stage-specific perturbations. Across the sampled parameter space, all five models generated stable M/E states, and differences among them were limited. Nevertheless, the model with early GATA2-dependent FLI1 activation exhibited a lower FLI1 commitment threshold, whereas the joint GATA2/GATA1-dependent model covered the largest M/E-feasible parameter region. These results indicate that the M/E phenotype alone does not uniquely identify the FLI1 activation history. The model provides a quantitative basis for interpreting time-resolved single-cell data and for designing experiments to resolve the timing of FLI1 activation.",
+"date": "2026-12-29",
+"version": 1,
+"source": "bioRxiv",
+"category": "systems biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775208v1",
 "topics": [
 "Single-cell & spatial"
 ],
@@ -929,6 +1305,30 @@
 ]
 },
 {
+"doi": "10.21203/rs.3.rs-11848030/v1",
+"title": "Thermal-Model Representation and Maximum Core-Temperature Predictions in a Forced-Air-Cooled 4680 Battery Module",
+"authors": "Kamal WN, Ulus A, Allen NZ, Youn YJ, Choo K.",
+"abstract": " Abstract    The maximum temperature predicted for an air-cooled battery module depends on how each cell is represented in the thermal model. This study compares three representations of 4680 cylindrical lithium-ion cells in a forced-air-cooled 4 × 4 module: a homogeneous isotropic cell (ISO), a homogeneous orthotropic cell (ORT), and a reference cell (REF) with separate battery-body, can and positive-terminal regions. Fifteen steady three-dimensional conjugate heat-transfer simulations were run at inlet velocities of 1.0–3.0 m s⁻¹ with 6 W of heat generation per cell. The ISO conductivity was fitted to 1.8 W m⁻¹ K⁻¹ in a single-cell REF calculation at 2.0 m s⁻¹. The mean absolute difference from REF in module maximum core temperature was 1.18 K for ISO and 5.45 K for ORT. ORT was 4.28–6.68 K below REF at every velocity and was lower than REF at every cell position examined. The ISO error changed sign with airflow, from + 1.23 K at 1.5 m s⁻¹ to − 1.82 K at 3.0 m s⁻¹. Power-law fits of the maximum temperature rise against inlet velocity gave exponents of 0.645 for ISO, 0.632 for ORT and 0.560 for REF, so the reference cell responds more weakly to airflow than either homogeneous cell. The agreement obtained from the single-cell ISO calibration varied with module airflow velocity. ORT predicted lower maximum core temperatures than REF at all five tested velocities. Steady CFD predictions differed from published 1C forced-air measurements in the same duct by 1.66 K on average. ",
+"date": "2026-12-28",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11848030/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"single cell"
+]
+},
+{
 "doi": "10.21203/rs.3.rs-12062547/v1",
 "title": "A three-gene antigen-presentation score links an immune-cold microenvironment to predominantly pulmonary metastasis in osteosarcoma",
 "authors": "liu g, ma h, zhao x.",
@@ -975,30 +1375,6 @@
 "score": 2,
 "hits": [
 "epigenetic*"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-11848030/v1",
-"title": "Thermal-Model Representation and Maximum Core-Temperature Predictions in a Forced-Air-Cooled 4680 Battery Module",
-"authors": "Kamal WN, Ulus A, Allen NZ, Youn YJ, Choo K.",
-"abstract": " Abstract    The maximum temperature predicted for an air-cooled battery module depends on how each cell is represented in the thermal model. This study compares three representations of 4680 cylindrical lithium-ion cells in a forced-air-cooled 4 × 4 module: a homogeneous isotropic cell (ISO), a homogeneous orthotropic cell (ORT), and a reference cell (REF) with separate battery-body, can and positive-terminal regions. Fifteen steady three-dimensional conjugate heat-transfer simulations were run at inlet velocities of 1.0–3.0 m s⁻¹ with 6 W of heat generation per cell. The ISO conductivity was fitted to 1.8 W m⁻¹ K⁻¹ in a single-cell REF calculation at 2.0 m s⁻¹. The mean absolute difference from REF in module maximum core temperature was 1.18 K for ISO and 5.45 K for ORT. ORT was 4.28–6.68 K below REF at every velocity and was lower than REF at every cell position examined. The ISO error changed sign with airflow, from + 1.23 K at 1.5 m s⁻¹ to − 1.82 K at 3.0 m s⁻¹. Power-law fits of the maximum temperature rise against inlet velocity gave exponents of 0.645 for ISO, 0.632 for ORT and 0.560 for REF, so the reference cell responds more weakly to airflow than either homogeneous cell. The agreement obtained from the single-cell ISO calibration varied with module airflow velocity. ORT predicted lower maximum core temperatures than REF at all five tested velocities. Steady CFD predictions differed from published 1C forced-air measurements in the same duct by 1.66 K on average. ",
-"date": "2026-12-28",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11848030/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 2,
-"hits": [
-"single cell"
 ]
 },
 {
