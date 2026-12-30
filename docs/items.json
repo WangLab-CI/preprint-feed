@@ -1,5 +1,252 @@
 [
 {
+"doi": "10.64898/2026.12.24.776643",
+"title": "Boundary Strength and Domain Scale Shape Enhancer-Promoter Communication in Three-Dimensional Genome",
+"authors": "Senapati, S.; Prasad, V.; Sahoo, R.; Abbey, D.; Kumar, H.",
+"abstract": "The functional relationship between three-dimensional chromatin architecture and transcriptional regulation remains poorly understood, as structural disruptions of topologically associating domains (TADs) often result in divergent regulatory outcomes. Here, we propose a biophysical framework to explain this variability by defining the chromatin search space through the coupling of boundary insulation (TAD shift) and TAD size (confinement volume). By integrating HiC and single-cell RNA-seq analysis from human lymphoblastoid cell line with polymer modeling, we show that TAD boundaries and size influence mean and variability of gene expression level. By using polymer modeling, we showed that TAD boundary strength and TAD size act as complementary physical parameters that regulate gene expression by modulating the probability and stability of regulatory encounters. In this framework, TADs do not function as deterministic regulatory units, but instead define constrained spatial search spaces that bias Enhancer-Promoter distances and interaction dwell times. Boundary strength primarily governs inter-TAD communication by controlling domain permeability, whereas TAD size determines intra-TAD communication by setting the effective confinement volume explored by promoters. Together, these results provide a structural and physical basis for understanding how genome organization biases transcriptional outcomes and their variation.",
+"date": "2026-12-30",
+"version": 1,
+"source": "bioRxiv",
+"category": "biophysics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776643v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 6,
+"hits": [
+"chromatin",
+"enhancer-promoter"
+]
+},
+{
+"doi": "10.64898/2026.12.24.776527",
+"title": "A synthetic cis-regulatory grammar",
+"authors": "Mun, E.; Lin, E.; Turman, G.; Zhu, R.; Elowitz, M. B.",
+"abstract": "Cis-regulatory grammar allows different arrangements of DNA binding sites to specify an astonishing diversity of gene expression profiles across cell states - a requirement for multicellularity. It has remained unclear how such a grammar can arise from underlying protein interactions. To address this, we designed a fully synthetic, programmable cis-regulatory grammar based on engineered protein cofactors, multispecific binding, and higher level interactions among bound complexes. In this system, termed MultiReg, rearranging a limited set of binding sites allows predictable programming of combinatorial responses to at least four artificial transcription factors in a single cell, following quantitatively defined grammatical rules. MultiReg reveals cis-regulatory design principles, enables the design of exponentially scalable synthetic cell fate control systems, and provides a foundation for engineering synthetic multicellular systems.",
+"date": "2026-12-30",
+"version": 1,
+"source": "bioRxiv",
+"category": "synthetic biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776527v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 6,
+"hits": [
+"cis-regulatory"
+]
+},
+{
+"doi": "10.64898/2026.12.26.776792",
+"title": "Spatial proteomics identifies distinct muscle stem cell niches and altered cellular spatial associations in dermatomyositis and inclusion body myositis",
+"authors": "Tumerdem, B. S.; Li, Y.-N.; Filla, T.; Brunn, A.; Micu, A.; Bergmann, C.; Ruck, T.; Horuluoglu, B.; Lundberg, I. E.; Matei, A.-E.; Schroder, R.; Distler, J.; Gyorfi, A.-H.",
+"abstract": "Objectives: Skeletal muscle regeneration is impaired in idiopathic inflammatory myopathies, yet the underlying mechanisms remain poorly understood. Given the central role of muscle stem cells (MuSCs) in regeneration, we aimed to characterize their heterogeneity and spatial relationships in dermatomyositis (DM) and inclusion body myositis (IBM). Methods: We performed imaging mass cytometry on muscle biopsies from nine patients with DM, five with IBM and six controls. Marker-based phenotyping, neighborhood and permutation-based spatial analyses were integrated with histopathological assessment. Results: We identified 12,735 MuSCs comprising five phenotypically distinct subpopulations. CD82hi;PAX7low and CD56hi;CD90hi;PAX7low MuSCs were upregulated, whereas GLI1low;PAX7hi MuSCs were numerically decreased in DM and IBM compared with controls. CD82low;PAX7low and GLI1hi;PAX7hi MuSCs were numerically increased in IBM. Each MuSC subpopulation occupied a distinct niche. The niches of CD82hi;PAX7low, CD82low;PAX7low, GLI1hi;PAX7hi, and GLI1low;PAX7hi MuSCs were enriched in distinct fibro-adipogenic progenitor (FAP) and myofiber subsets, while the CD56hi;CD90hi;PAX7low MuSC niche was further enriched in distinct macrophage and T cell subsets. In IBM, MuSC and FAP populations exhibited spatial avoidance, but not in controls. Higher GLI1hi;PAX7hi MuSC abundance was associated with fatty degeneration, whereas lower CD82low;PAX7low MuSC abundance was associated with perimysial fibrosis. CD56hi;CD90hi;PAX7low MuSCs were located close to collagen deposits and their abundance correlated positively with collagen I signal. Conclusions: Spatial proteomics resolves MuSC phenotypic heterogeneity and distinct local microenvironments in DM and IBM. These associations link myogenic cell states to fatty degeneration and fibrotic tissue remodeling and identify cellular relationships for functional investigation of impaired muscle regeneration. Keywords: IIM; dermatomyositis; inclusion body myositis; muscle stem cells; imaging mass cytometry; fibrosis.",
+"date": "2026-12-30",
+"version": 1,
+"source": "bioRxiv",
+"category": "immunology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776792v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 6,
+"hits": [
+"imaging mass cytometry",
+"spatial proteomic*"
+]
+},
+{
+"doi": "10.64898/2026.12.20.775671",
+"title": "Inferring multi-target neuronal projection patterns from spatial transcriptomics with CoProjNet",
+"authors": "Chen, S.; He, Y.; Wang, J.",
+"abstract": "Individual neurons often innervate multiple distant brain regions, yet their joint projection patterns remain difficult to resolve from spatial molecular profiles. Existing prediction approaches primarily focus on individual targets without explicitly exploiting shared relationships among them. Here, we introduce CoProjNet, which integrates population-level co-projection relationships with the molecular and anatomical identity of individual neurons. Across 124,829 cells from 36 prefrontal cortex sections of one mouse, CoProjNet improved prediction for all 15 targets and 103 of 105 target pairs over a matched SPIDER-Seq baseline, with greater gains for complex projection patterns. CoProjNet distinguished neurons with shared projection targets but distinct additional connections within the same anatomical subregions. Integrating complementary single-cell and spatial projection measurements further prioritized infralimbic neurons for unmeasured lateral entorhinal projections, a regional connection supported by independent anatomical evidence. CoProjNet extends spatially resolved neuronal connectivity inference beyond directly measured cells and projection targets.\n\nTeaserCoProjNet infers multi-target neuronal projection patterns beyond the coverage of spatial tracing.",
+"date": "2026-12-30",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775671v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 5,
+"hits": [
+"single cell",
+"spatial transcriptomic*",
+"spatially resolved"
+]
+},
+{
+"doi": "10.64898/2026.12.26.776901",
+"title": "APOE4 and alpha-synuclein fibrils drive epigenomic and transcriptomic dysregulation of neuron-astrocyte metabolic and synaptic coupling in the hippocampus",
+"authors": "Grgurina, I.; Le Gras, S.; Paiva, I.; Gambi, J.; Burgard, A.; Cosquer, B.; Plassard, D.; Ternier, G.; Ngonza Nito, S. B.; Mathis, C.; Lutz, P.-E.; Marzi, S.; Melki, R.; Giacobini, P.; Merienne, K.; Boutillier, A.-L.",
+"abstract": "The APOE4 allele is the major genetic risk factor for Alzheimer's disease and dementia with Lewy bodies (DLB). How APOE4 drives cell type-specific alterations across the neuron-astrocyte axis in DLB remains poorly understood. Here, transcriptomic and epigenomic profiling (H3K27ac, H3K9ac, H3K27me3) of hippocampal astrocytes and neurons from humanized APOE3 and APOE4 knock-in mice revealed a progressive, non-cell-autonomous cascade in response to alpha-synuclein fibril challenge. While APOE3 astrocytes engaged adaptive bioenergetic and autophagic responses to alpha-synuclein fibril exposure, APOE4 astrocytes exhibited prominent metabolic dysfunction, increased chemokine expression and an aberrant pro-excitatory glutamatergic phenotype. Driven by impaired astrocytic lipid supply, APOE4 neurons engaged an energetically costly upregulation of de novo cholesterol biosynthesis genes that collapsed under alpha-synuclein fibril challenge. In the context of alpha-synuclein pathology, mature synaptic loci exhibited pronounced H3K27ac loss in APOE4 neurons, alongside widespread heterochromatin erosion. This was marked by H3K27me3 depletion with concomitant H3K27ac selective gain at genes involved in neuronal development, structural organization and excitability, directly driving their transcriptional reactivation. Together, these data demonstrate how interconnected astrocytic and neuronal metabolic dysfunction, including that of early cholesterol biosynthesis, converges on chromatin remodelling at developmental and excitability-related genomic regions, highlighting a novel mechanism through which APOE4 fuels hippocampal vulnerability.",
+"date": "2026-12-30",
+"version": 1,
+"source": "bioRxiv",
+"category": "neuroscience",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776901v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 5,
+"hits": [
+"chromatin",
+"epigenom*"
+]
+},
+{
+"doi": "10.64898/2026.12.21.775700",
+"title": "iSOV: an out-of-core format and viewer for cross-platform inspection of cell segmentation in high-resolution spatial transcriptomics",
+"authors": "Xu, Z.-G.; Qin, G.; Gao, J.; Guo, S.",
+"abstract": "Cell segmentation assigns transcripts to individual cells, so errors at this stage propagate into downstream analyses of cell state. Direct inspection of native-resolution expression alongside stain images and cell outlines is a straightforward way to spot these artefacts, yet remains difficult in practice because platforms use incompatible file formats, individual chips can contain hundreds of millions of expression records and existing viewers are often tied to a single platform. Here we present iSOV, an out-of-core, cross-platform file format, desktop viewer and command-line interface for inspecting cell outlines against native-resolution expression and stain images. iSOV stores native-resolution records in standard HDF5, sorted by gene and then along a space-filling curve, allowing any gene within a spatial quadtree node to be read as a single contiguous range and aggregated on the fly at coarser zoom levels. On simulated 1 cm2 chips containing 31-958 million expression records, expression-only import used 0.60-0.62 GB of peak memory (0.82 GB when importing a 20,000 x 20,000 stain image and one million outlines alongside 303 million records), and the viewer rendered its initial complete view of the 303-million-record chip in 92 ms using 0.19-0.23 GB of working memory. On a 7.876 GB real Stereo-seq GEF dataset (143.7 million records), iSOV completed import in 22.12 s with 399.7 MB of working memory, producing a 0.372 GB file in which all 48 indexed region queries matched a direct GEF reader. A companion command-line tool exposes the same indexed access with structured JSON output for scripted workflows and automated agents. Across both simulated and vendor datasets, these benchmarks confirm exact count preservation and bounded out-of-core memory usage for interactive visual quality control.",
+"date": "2026-12-30",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775700v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"Stereo-seq",
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.64898/2026.12.24.776709",
+"title": "HLApost: Robust HLA Genotyping from Limited RNA-seq Evidence",
+"authors": "Liang, J.; Yun, M.; Peng, X.; Zhang, Y.; Qiu, H.; VanBrocklin, M.; Chen, D.",
+"abstract": "Motivation: Allelic imbalance in human leukocyte antigen (HLA) class I expression can alter the repertoire of peptides presented by tumor cells. Single-cell RNA sequencing (scRNA-seq) enables the study of HLA expression across tumor and immune cell populations, but individual cells often yield too few informative reads for reliable HLA genotyping or allele-specific quantification. Results: We introduce HLApost, a probabilistic method that infers HLA class I genotypes from single-cell or bulk RNA-seq data and estimates the fraction of transcripts attributable to each allele at a locus given its genotype. By grouping reads according to the alleles they support, HLApost retains information from reads compatible with multiple alleles. HLApost achieved the highest genotyping accuracy at every tested cell count in both 3' and 5' scRNA-seq benchmarks and reached 99.24% accuracy at G-group resolution in full-depth bulk RNA-seq. In mixtures with known genotypes, HLApost estimated the fraction of RNA attributable to each HLA allele with a mean absolute error of 4.39 percentage points using only 200 HLA read pairs. In a Merkel cell carcinoma relapse biopsy, HLApost recovered the reported allelic imbalance at HLA-B and HLA-C and found lower RNA abundance for both HLA-A alleles in tumor cells than in infiltrating immune cells. Together, these expression changes could narrow the repertoire of peptides presented by tumor cells. Availability and Implementation: HLApost is available at https://github.com/the-sim-lab/Hlapost. Supporting data are available at https://doi.org/10.5281/zenodo.24122537. Supplementary Information: Supplementary figures, tables, notes and algorithms accompany the manuscript.",
+"date": "2026-12-30",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776709v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"scRNA-seq",
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.26.776381",
+"title": "A systematic mechanistic interrogation of machine learning-inferred biological associations",
+"authors": "Bendaoud, M.; Charan, K.; Sharma, N.; Erdem, C.",
+"abstract": "Understanding complex biological systems requires computational models that are both data-driven and mechanistically interpretable. While artificial intelligence (AI) and machine learning (ML) tools effectively uncover patterns in large datasets, they often lack causal grounding, whereas mechanistic models enable causal reasoning but are limited by scalability and parameterization. Here, we present a proof-of-concept framework that bridges these approaches to support causality exploration. We combine MOBILE, which identifies context-specific gene and pathway associations from multi-omics data, with SPARCED pipeline for large-scale mechanistic modeling. We test whether statistical associations can be mechanistically explained, where agreements support causal hypotheses and discrepancies reveal missing biological knowledge or modeling gaps. MOBILE-derived associations are used to in silico evaluate gene downregulation or overexpression perturbation responses. Focusing on associations involving genes already represented in the latest SPARCED-IFNG model, we ensure biological consistency and enable the direct mechanistic interrogation. Of 38 overlapping associations, four passed all filters and were simulated. The two HGF-specific associations (GRP-JUN and SPRY2-PI3K) were reproduced by the existing model topology, whereas the two IFNG-specific ones (CASP8-MCL1 and PIK3R1-CASP8) were not, and in both negative cases the simulations identify the feature of the model that prevents a response. Overall, this framework demonstrates how integrating statistical and mechanistic models can reduce spurious findings and improve biological insights.",
+"date": "2026-12-30",
+"version": 1,
+"source": "bioRxiv",
+"category": "systems biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776381v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 4,
+"hits": [
+"machine learning"
+]
+},
+{
+"doi": "10.64898/2026.12.24.776660",
+"title": "Genome-wide screens reveal how differentiation transitions from a reversible to irreversible state",
+"authors": "Qu, Y.; Smolyar, K.; Jiang, J.; Chen, D.-Y.; Saunders, R.; Wenderski, W.; Schaukowitch, K.; Zhang, Z.; Chen, S.; Joung, J.; Kim, E.; Kim, Y. S.; Nusse, R.; Zernicka-Goetz, M.; Crabtree, G.; Weissman, J. S.; Loh, K. M.",
+"abstract": "In biology, many processes are initially reversible, but later become irreversible. This is exemplified by stem cell differentiation into downstream cells. Differentiation is often initially reversible, but then becomes largely irreversible; these phases are respectively termed specification and commitment. This transition enables the developmental arrow of time to flow forward. Irreversible lineage commitment safeguards cellular identity, and its erosion enables cancer cells to adopt aberrant identities. To illuminate how reversibility transitions into irreversibility, we created an in vitro human pluripotent stem cell differentiation model wherein ectoderm specification was initially reversible, but subsequently commitment ensued. Genome-wide CRISPRi screening and mechanistic studies revealed that Polycomb Repressive Complex 2.2 (PRC2.2) and BAF are critical for irreversible lineage commitment, but dispensable for initial ectoderm specification. Disrupting these complexes impairs commitment, such that ectoderm inappropriately reacquires pluripotency when challenged with pluripotency medium, regaining the ability to generate other germ layers. It was surprising that PRC2.2 and BAF cooperate to stabilize cellular identity, given the prevailing model that Polycomb and BAF antagonize one another. However, we discovered that BAF physically associates with PRC2.2, but not PRC2.1. During commitment, BAF acutely promotes PRC2.2 recruitment to silence pluripotency genes and stabilize ectoderm identity. Acutely inhibiting these complexes in cultured mouse embryos likewise impairs ectoderm commitment. We highlight important functional differences between PRC2.1 and PRC2.2, and challenge the prevailing model of Polycomb-BAF antagonism. Our discovery that BAF disruption reopens earlier developmental programs may provide insight into the ~20% of human cancers that harbor mutations in BAF complex subunits. Our approach reveals commitment mechanisms that stabilize cellular identity after specification, and is generalizable to discover what flips the switch from reversibility to irreversibility in other biological processes.",
+"date": "2026-12-30",
+"version": 1,
+"source": "bioRxiv",
+"category": "cell biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776660v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 3,
+"hits": [
+"polycomb"
+]
+},
+{
+"doi": "10.64898/2026.12.28.777110",
+"title": "Dynamics-informed differentiable learning from multiscale data for adaptive combination therapy in cancer",
+"authors": "Wang, T.; Ma, H.; Pan, Z.; Zou, X.",
+"abstract": "Adaptive combination immunotherapy is limited by the mismatch between destructive single-cell immune snapshots and population-level tumor-burden measurements. We develop MultiNeD-DiFCoN, a multiscale computational framework to learn tumor-immune dynamics from multiscale data and translate them into adaptive dosing strategies. MultiNeD (Multiscale Neural-mechanistic Dynamics) integrates neural optimal transport with mechanistic modeling to infer treatment-conditioned tumor-immune dynamics from unpaired single-cell RNA-sequencing snapshots and longitudinal tumor-volume measurements, thereby predicting held-out cellular-state distributions and tumor trajectories. Model-based perturbation analysis yielded a sensitivity-weighted CD8+ T cell score (SW-CD8) associated with survival outcomes in independent human melanoma cohorts. DiFCoN (Differentiable Feedback-Control Network) then learns history-aware feedback dosing through a differentiable simulator. Across 32 virtual patients, it produced individualized schedules that reduced final tumor burden and total drug use versus fixed treatment, while revealing efficacy-dose trade-offs without patient-specific mechanistic parameters. This framework offers a generalizable computational strategy for learning multiscale dynamics and guiding adaptive interventions.",
+"date": "2026-12-30",
+"version": 1,
+"source": "bioRxiv",
+"category": "systems biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777110v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"single cell"
+]
+},
+{
 "doi": "10.64898/2026.12.17.774990",
 "title": "FISHi-C: A Unified Foundation model for Cross-Modal Imputation and Enhancement through Integrated 3D Genomic Data",
 "authors": "Xu, K.; Ma, L.; Huang, T.; Yu, Z.; Gou, C.; Ye, Y.; Sun, C.; Hu, B.; Chen, J.; Zhang, S.; Wang, Y.; Li, L.; Liu, Z.; Sun, Y.; Wu, Z.; Wang, J.; Bo, X.; Li, H.; Yu, G.; Chen, H.",
@@ -755,15 +1002,15 @@
 ]
 },
 {
-"doi": "10.20944/preprints202612.3119.v1",
-"title": "Shining a Light on Aquatic Life: Advanced Fluorescence Applications Across Marine and Freshwater Species",
-"authors": "Montanari M, Scatà MC, Ciacci C, Panza G, Rebecchi F, Grandoni F, Di Fabrizio L, De Iorio T, Papa S, Canonico B, Frontalini F.",
-"abstract": "Aquatic ecosystems face escalating pressure from complex anthropogenic contaminants, including trace metals, persistent organic pollutants, pharmaceuticals, and micro- and nanoplastics. Because conventional macro-level endpoints often fail to detect early, sub-lethal stress, modern ecotoxicology relies increasingly on single-cell and subcellular fluorescence-based diagnostics. This review provides a cross-taxa overview of fluorescence methods, specifically flow cytometry (FCM), imaging flow cytometry (IFC), confocal laser scanning microscopy (CLSM), and fluorescence lifetime imaging microscopy (FLIM), across five trophic levels: benthic foraminifera, marine and freshwater bivalves, crustaceans, teleost and elasmobranch fish, and marine mammals. Taxon-specific pre-analytical workflows (from non-lethal sampling to artifact controls) are examined together with contaminant driven cellular responses. Finally, a section addresses the emerging role of extracellular vesicles (EVs) and their analysis by nanoscale FCM (nano-FCM) and CLSM, under MISEV2023 guidelines. By integrating quantitative single-cell phenotyping, spatial tissue imaging, and emerging non-invasive EV profiling, this review outlines a practical approach to shift aquatic ecotoxicology from retrospective biomonitoring toward predictive environmental assessment.",
+"doi": "10.21203/rs.3.rs-12241058/v1",
+"title": "Counting cells, not transcripts: cell-size-calibrated, phylogenetically reconciled immune deconvolution across species",
+"authors": "Singh G.",
+"abstract": " Abstract      Linear bulk RNA-seq deconvolution returns each cell type's share of mRNA, not its share of cells. In whole blood, neutrophils carry roughly one-third the RNA of lymphocytes and one-fifth that of monocytes, causing systematic granulocyte under-counting. Outside human and mouse, sparse single-cell references and incomplete genome annotation compound this bias. We present phylodeconv v0.9.0, an open-source, offline Python package built on a seven-species single-cell atlas (39 donors; 230,986 annotated cells; 11 supported vertebrates) combining leukocyte cell-size calibration, divergence-time-weighted phylogenetic borrowing, a conserved granulocyte tissue gate (AUROC = 0.985;   n   = 290), and an exploratory opt-in Stage 2 cell-state overlay. Paired cell-count ground truth here is human-only. On longitudinal human whole blood with matched complete blood counts (GSE253782;   n   = 73, 20 patients; a development cohort), calibration improved six-mammal DWLS macro-averaged Lin's CCC from 0.248 to 0.643 (per-lineage   r   : 0.841 granulocytes, 0.843 lymphocytes, 0.555 monocytes; pooled RMSE 0.2151 to 0.0565), outperforming open-source cell-size-aware comparators quanTIseq (0.544), EPIC (0.380), ABIS (0.247), and a constant-mean null (0.000 despite pooled   r   = 0.973), whereas human-native references led on synthetic FACS mixtures (GSE297720). Across three exploratory external CIBERSORTx cohorts (   n   = 255), aligning units raised inter-method agreement (pooled CCC, which measures agreement rather than accuracy) from 0.375 to 0.918 (mRNA) and 0.821 (cell) in human blood, and from 0.230 to 0.651–0.786 (mRNA) and 0.954–0.961 (cell) in canine blood. Non-human bulk evaluation relied on clinical reference intervals in dog, swine, and horse without paired CBCs (16/24 [67%] DWLS and 15/24 [63%] NuSVR healthy-baseline checks passed; 3/3 Merck bounds for NuSVR vs. 2/3 for DWLS in untreated external dogs; constant-midpoint predictors also pass), leaving seven supported species unvalidated on bulk cohorts. We document failure modes including avian-reference thrombocyte leakage into mammalian PBMCs, granulocyte-gate triggering by inflamed PBMCs, and Stage 2 limits under marker bleed, lymphopenia, and independent vaccination data (GSE64655).   ",
 "date": "2026-12-29",
 "version": 1,
-"source": "Preprints.org",
+"source": "Research Square",
 "category": "",
-"url": "https://doi.org/10.20944/preprints202612.3119.v1",
+"url": "https://doi.org/10.21203/rs.3.rs-12241058/v1",
 "topics": [
 "Single-cell & spatial"
 ],
@@ -779,15 +1026,15 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-12241058/v1",
-"title": "Counting cells, not transcripts: cell-size-calibrated, phylogenetically reconciled immune deconvolution across species",
-"authors": "Singh G.",
-"abstract": " Abstract      Linear bulk RNA-seq deconvolution returns each cell type's share of mRNA, not its share of cells. In whole blood, neutrophils carry roughly one-third the RNA of lymphocytes and one-fifth that of monocytes, causing systematic granulocyte under-counting. Outside human and mouse, sparse single-cell references and incomplete genome annotation compound this bias. We present phylodeconv v0.9.0, an open-source, offline Python package built on a seven-species single-cell atlas (39 donors; 230,986 annotated cells; 11 supported vertebrates) combining leukocyte cell-size calibration, divergence-time-weighted phylogenetic borrowing, a conserved granulocyte tissue gate (AUROC = 0.985;   n   = 290), and an exploratory opt-in Stage 2 cell-state overlay. Paired cell-count ground truth here is human-only. On longitudinal human whole blood with matched complete blood counts (GSE253782;   n   = 73, 20 patients; a development cohort), calibration improved six-mammal DWLS macro-averaged Lin's CCC from 0.248 to 0.643 (per-lineage   r   : 0.841 granulocytes, 0.843 lymphocytes, 0.555 monocytes; pooled RMSE 0.2151 to 0.0565), outperforming open-source cell-size-aware comparators quanTIseq (0.544), EPIC (0.380), ABIS (0.247), and a constant-mean null (0.000 despite pooled   r   = 0.973), whereas human-native references led on synthetic FACS mixtures (GSE297720). Across three exploratory external CIBERSORTx cohorts (   n   = 255), aligning units raised inter-method agreement (pooled CCC, which measures agreement rather than accuracy) from 0.375 to 0.918 (mRNA) and 0.821 (cell) in human blood, and from 0.230 to 0.651–0.786 (mRNA) and 0.954–0.961 (cell) in canine blood. Non-human bulk evaluation relied on clinical reference intervals in dog, swine, and horse without paired CBCs (16/24 [67%] DWLS and 15/24 [63%] NuSVR healthy-baseline checks passed; 3/3 Merck bounds for NuSVR vs. 2/3 for DWLS in untreated external dogs; constant-midpoint predictors also pass), leaving seven supported species unvalidated on bulk cohorts. We document failure modes including avian-reference thrombocyte leakage into mammalian PBMCs, granulocyte-gate triggering by inflamed PBMCs, and Stage 2 limits under marker bleed, lymphopenia, and independent vaccination data (GSE64655).   ",
+"doi": "10.20944/preprints202612.3119.v1",
+"title": "Shining a Light on Aquatic Life: Advanced Fluorescence Applications Across Marine and Freshwater Species",
+"authors": "Montanari M, Scatà MC, Ciacci C, Panza G, Rebecchi F, Grandoni F, Di Fabrizio L, De Iorio T, Papa S, Canonico B, Frontalini F.",
+"abstract": "Aquatic ecosystems face escalating pressure from complex anthropogenic contaminants, including trace metals, persistent organic pollutants, pharmaceuticals, and micro- and nanoplastics. Because conventional macro-level endpoints often fail to detect early, sub-lethal stress, modern ecotoxicology relies increasingly on single-cell and subcellular fluorescence-based diagnostics. This review provides a cross-taxa overview of fluorescence methods, specifically flow cytometry (FCM), imaging flow cytometry (IFC), confocal laser scanning microscopy (CLSM), and fluorescence lifetime imaging microscopy (FLIM), across five trophic levels: benthic foraminifera, marine and freshwater bivalves, crustaceans, teleost and elasmobranch fish, and marine mammals. Taxon-specific pre-analytical workflows (from non-lethal sampling to artifact controls) are examined together with contaminant driven cellular responses. Finally, a section addresses the emerging role of extracellular vesicles (EVs) and their analysis by nanoscale FCM (nano-FCM) and CLSM, under MISEV2023 guidelines. By integrating quantitative single-cell phenotyping, spatial tissue imaging, and emerging non-invasive EV profiling, this review outlines a practical approach to shift aquatic ecotoxicology from retrospective biomonitoring toward predictive environmental assessment.",
 "date": "2026-12-29",
 "version": 1,
-"source": "Research Square",
+"source": "Preprints.org",
 "category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12241058/v1",
+"url": "https://doi.org/10.20944/preprints202612.3119.v1",
 "topics": [
 "Single-cell & spatial"
 ],
@@ -1578,54 +1825,6 @@
 ]
 },
 {
-"doi": "10.20944/preprints202612.3052.v1",
-"title": "Metabolic Remodeling during HL-60 Differentiation: Implications for Myeloid Maturation and Differentiation Therapy",
-"authors": "Kazim N, Yen A.",
-"abstract": "The human promyelocytic leukemia cell line HL-60 has served as a foundational model for investigating myeloid differentiation, leukemia biology, and differentiation-based therapeutic strategies. Since the discovery that all-trans retinoic acid (ATRA) induces terminal granulocytic maturation, HL-60 cells have provided key insights into lineage commitment, cellular maturation, and developmental regulation.This review examines evidence for metabolic remodeling during HL-60 differentiation, focusing on mitochondrial adaptation, oxygen metabolism, bioenergetic regulation, reactive oxygen species (ROS) signaling, and systems-level regulatory networks. Across diverse differentiation programs, maturation is consistently accompanied by alterations in mitochondrial organization, respiratory activity, redox homeostasis, and central metabolic pathway utilization, indicating that metabolic adaptation is a recurring feature of myeloid differentiation.Studies of mitochondrial remodeling, oxygen utilization, ROS-dependent signaling, metabolic pathway reorganization, and computational modeling increasingly suggest that metabolism is integrated with the regulatory processes governing differentiation. Metabolic state influences signaling activity, cellular physiology, and epigenetic regulation while contributing to the establishment and maintenance of differentiated cellular states. Advances in metabolomics, cellular bioenergetic profiling, multi-omics integration, and systems biology have further strengthened the view that differentiation represents a coordinated transition involving interconnected signaling, transcriptional, metabolic, and epigenetic programs. Collectively, the available literature implicates metabolic changes as a hallmark of HL-60 differentiation and an integral component of cellular reprogramming, with important implications for understanding myeloid maturation, cellular identity, and differentiation-based therapeutic strategies.",
-"date": "2026-12-28",
-"version": 1,
-"source": "Preprints.org",
-"category": "",
-"url": "https://doi.org/10.20944/preprints202612.3052.v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 2,
-"hits": [
-"epigenetic*"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-11848030/v1",
-"title": "Thermal-Model Representation and Maximum Core-Temperature Predictions in a Forced-Air-Cooled 4680 Battery Module",
-"authors": "Kamal WN, Ulus A, Allen NZ, Youn YJ, Choo K.",
-"abstract": " Abstract    The maximum temperature predicted for an air-cooled battery module depends on how each cell is represented in the thermal model. This study compares three representations of 4680 cylindrical lithium-ion cells in a forced-air-cooled 4 × 4 module: a homogeneous isotropic cell (ISO), a homogeneous orthotropic cell (ORT), and a reference cell (REF) with separate battery-body, can and positive-terminal regions. Fifteen steady three-dimensional conjugate heat-transfer simulations were run at inlet velocities of 1.0–3.0 m s⁻¹ with 6 W of heat generation per cell. The ISO conductivity was fitted to 1.8 W m⁻¹ K⁻¹ in a single-cell REF calculation at 2.0 m s⁻¹. The mean absolute difference from REF in module maximum core temperature was 1.18 K for ISO and 5.45 K for ORT. ORT was 4.28–6.68 K below REF at every velocity and was lower than REF at every cell position examined. The ISO error changed sign with airflow, from + 1.23 K at 1.5 m s⁻¹ to − 1.82 K at 3.0 m s⁻¹. Power-law fits of the maximum temperature rise against inlet velocity gave exponents of 0.645 for ISO, 0.632 for ORT and 0.560 for REF, so the reference cell responds more weakly to airflow than either homogeneous cell. The agreement obtained from the single-cell ISO calibration varied with module airflow velocity. ORT predicted lower maximum core temperatures than REF at all five tested velocities. Steady CFD predictions differed from published 1C forced-air measurements in the same duct by 1.66 K on average. ",
-"date": "2026-12-28",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11848030/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 2,
-"hits": [
-"single cell"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-12062547/v1",
 "title": "A three-gene antigen-presentation score links an immune-cold microenvironment to predominantly pulmonary metastasis in osteosarcoma",
 "authors": "liu g, ma h, zhao x.",
@@ -1672,6 +1871,54 @@
 "score": 2,
 "hits": [
 "epigenetic*"
+]
+},
+{
+"doi": "10.20944/preprints202612.3052.v1",
+"title": "Metabolic Remodeling during HL-60 Differentiation: Implications for Myeloid Maturation and Differentiation Therapy",
+"authors": "Kazim N, Yen A.",
+"abstract": "The human promyelocytic leukemia cell line HL-60 has served as a foundational model for investigating myeloid differentiation, leukemia biology, and differentiation-based therapeutic strategies. Since the discovery that all-trans retinoic acid (ATRA) induces terminal granulocytic maturation, HL-60 cells have provided key insights into lineage commitment, cellular maturation, and developmental regulation.This review examines evidence for metabolic remodeling during HL-60 differentiation, focusing on mitochondrial adaptation, oxygen metabolism, bioenergetic regulation, reactive oxygen species (ROS) signaling, and systems-level regulatory networks. Across diverse differentiation programs, maturation is consistently accompanied by alterations in mitochondrial organization, respiratory activity, redox homeostasis, and central metabolic pathway utilization, indicating that metabolic adaptation is a recurring feature of myeloid differentiation.Studies of mitochondrial remodeling, oxygen utilization, ROS-dependent signaling, metabolic pathway reorganization, and computational modeling increasingly suggest that metabolism is integrated with the regulatory processes governing differentiation. Metabolic state influences signaling activity, cellular physiology, and epigenetic regulation while contributing to the establishment and maintenance of differentiated cellular states. Advances in metabolomics, cellular bioenergetic profiling, multi-omics integration, and systems biology have further strengthened the view that differentiation represents a coordinated transition involving interconnected signaling, transcriptional, metabolic, and epigenetic programs. Collectively, the available literature implicates metabolic changes as a hallmark of HL-60 differentiation and an integral component of cellular reprogramming, with important implications for understanding myeloid maturation, cellular identity, and differentiation-based therapeutic strategies.",
+"date": "2026-12-28",
+"version": 1,
+"source": "Preprints.org",
+"category": "",
+"url": "https://doi.org/10.20944/preprints202612.3052.v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 2,
+"hits": [
+"epigenetic*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11848030/v1",
+"title": "Thermal-Model Representation and Maximum Core-Temperature Predictions in a Forced-Air-Cooled 4680 Battery Module",
+"authors": "Kamal WN, Ulus A, Allen NZ, Youn YJ, Choo K.",
+"abstract": " Abstract    The maximum temperature predicted for an air-cooled battery module depends on how each cell is represented in the thermal model. This study compares three representations of 4680 cylindrical lithium-ion cells in a forced-air-cooled 4 × 4 module: a homogeneous isotropic cell (ISO), a homogeneous orthotropic cell (ORT), and a reference cell (REF) with separate battery-body, can and positive-terminal regions. Fifteen steady three-dimensional conjugate heat-transfer simulations were run at inlet velocities of 1.0–3.0 m s⁻¹ with 6 W of heat generation per cell. The ISO conductivity was fitted to 1.8 W m⁻¹ K⁻¹ in a single-cell REF calculation at 2.0 m s⁻¹. The mean absolute difference from REF in module maximum core temperature was 1.18 K for ISO and 5.45 K for ORT. ORT was 4.28–6.68 K below REF at every velocity and was lower than REF at every cell position examined. The ISO error changed sign with airflow, from + 1.23 K at 1.5 m s⁻¹ to − 1.82 K at 3.0 m s⁻¹. Power-law fits of the maximum temperature rise against inlet velocity gave exponents of 0.645 for ISO, 0.632 for ORT and 0.560 for REF, so the reference cell responds more weakly to airflow than either homogeneous cell. The agreement obtained from the single-cell ISO calibration varied with module airflow velocity. ORT predicted lower maximum core temperatures than REF at all five tested velocities. Steady CFD predictions differed from published 1C forced-air measurements in the same duct by 1.66 K on average. ",
+"date": "2026-12-28",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11848030/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"single cell"
 ]
 },
 {
