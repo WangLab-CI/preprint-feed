@@ -2,8 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Epigenetics &amp; chromatin</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/epigenetics-chromatin.xml</id>
-<updated>2026-12-31T06:29:23Z</updated>
+<updated>2026-12-31T16:31:14Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/epigenetics-chromatin.xml"/>
+<entry>
+<title>FishNALM: A Family of DNA Language Models for Economically Important Fish Genomics</title>
+<id>https://doi.org/10.64898/2026.12.30.777456</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.30.777456v1"/>
+<updated>2026-12-31T00:00:00Z</updated>
+<published>2026-12-31T00:00:00Z</published>
+<author><name>Wang, B; Cao, Z; Fang, Q; Wang, S et al.</name></author>
+<category term="Computational &amp; ML biology"/>
+<category term="Epigenetics &amp; chromatin"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Computational &amp;amp; ML biology · Epigenetics &amp;amp; chromatin&lt;/b&gt; — bioRxiv · genomics&lt;/p&gt;&lt;p&gt;Wang, B; Cao, Z; Fang, Q; Wang, S et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: chromatin, foundation model*, language model*&lt;/i&gt;&lt;/p&gt;&lt;p&gt;With the rapid growth of fish genomic resources, deciphering regulatory information and identifying functional variants from DNA sequences has become a central challenge in fish functional genomics. However, lineage-specific foundation models for fish genomes are still lacking. Here, we present FishNALM, a family of DNA foundation language models pretrained on genomes from 8 core cyprinid species and 20 diverse fish species. We further established FishGUE, a fish genomics benchmark comprising 17 tasks covering chromatin features, transcription factor binding sites, promoter identification and splice-site recognition. FishNALM showed the best or highly competitive overall performance, with FishNALM-8L reaching an average MCC of 0.853. Further analyses showed particularly strong performance on chromatin-related regulatory tasks, robust promoter prediction across different context lengths and good cross-species generalization in splice-site prediction. Embedding, attention and attribution analyses indicated that FishNALM learned biologically relevant representations of functional regions and element-specific internal response patterns. In zero-shot analyses, FishNALM captured sequence signals associated with mutational consequences and prioritized low-frequency variants in real population data. Together, FishNALM provides a lineage-specific foundation-model framework for molecular phenotype prediction and functional variant interpretation in fish genomes. Pretrained models are publicly available on Hugging Face, together with an online prediction platform.&lt;/p&gt;</summary>
+</entry>
+<entry>
+<title>A chromosome-scale reference genome for hexaploid Psychotria viridis provides insights into gene retention and DNA methylation during early polyploid evolution</title>
+<id>https://doi.org/10.64898/2026.12.29.777345</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.29.777345v1"/>
+<updated>2026-12-31T00:00:00Z</updated>
+<published>2026-12-31T00:00:00Z</published>
+<author><name>Trinca, V; Filgueiras, J. P. C; Silva, S. R; Moraes, A. P et al.</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin&lt;/b&gt; — bioRxiv · genomics&lt;/p&gt;&lt;p&gt;Trinca, V; Filgueiras, J. P. C; Silva, S. R; Moraes, A. P et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: DNA methylation&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Psychotria viridis (Rubiaceae) is an Amazonian shrub whose leaves accumulate N,N-dimethyltryptamine (DMT), a psychoactive alkaloid used in ayahuasca, a beverage traditionally prepared by Indigenous Amazonian peoples and traditional communities. An autopolyploid origin has been proposed for P. viridis, an emerging model for studying how gene retention and DNA methylation vary among homologues following polyploidisation. PacBio HiFi and Omni-C data enabled chromosome-scale assembly of a new accession from southeastern Brazil. The 8.695-Gb assembly (2n = 6x = 66) contained 249,227 predicted genes and achieved 99.8% BUSCO completeness. Of 13,489 anchored Coffea canephora genes, 76.66% had exactly one syntenic counterpart on each of the six P. viridis homologues. An adapted polyploidy index indicated largely balanced syntenic gene recovery despite local variation in gene content. Molecular dating suggested relatively recent divergence of homologous gene copies. Neither gene trees nor repetitive DNA composition consistently distinguished ancestral subgenomes. Transposable elements (TEs) occupied 68.05% of the assembly, with Athila, Tekay and CRM together accounting for approximately 22%. CRM accumulated in discrete regions at similar relative positions among homologues. Inversions, translocations and duplications exhibited higher TE coverage than syntenic regions, suggesting a potential role for TEs in genome remodelling. On all 66 chromosomes, leaf CpG methylation correlated positively with TE coverage and negatively with gene density. Regional methylation profiles were more similar among homologues than between chromosome groups. These findings suggest recent autopolyploidisation in P. viridis and illustrate how extensive structural variation can coexist with conserved ancestral chromosome architecture and largely balanced gene retention during early polyploid evolution.&lt;/p&gt;</summary>
+</entry>
+<entry>
+<title>AlphaGenome-Predicted Molecular Sensitivity Characterizes Human Gene Architecture Beyond Sequence Composition and Evolutionary Conservation</title>
+<id>https://doi.org/10.64898/2026.12.30.777617</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.30.777617v1"/>
+<updated>2026-12-31T00:00:00Z</updated>
+<published>2026-12-31T00:00:00Z</published>
+<author><name>Qu, H.-Q; Hakonarson, H</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin&lt;/b&gt; — bioRxiv · genomics&lt;/p&gt;&lt;p&gt;Qu, H.-Q; Hakonarson, H&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: chromatin&lt;/i&gt;&lt;/p&gt;&lt;p&gt;We examined whether molecular sensitivity to nucleotide substitutions as predicted by AlphaGenome provides functional information about human genes beyond sequence composition and evolutionary conservation. In this study, molecular sensitivity at each nucleotide position was defined as the mean predicted molecular effect of the three alternative nucleotides. We analyzed 24,747,345 single-nucleotide substitutions in 698 protein-coding genes and 500 other genomic regions using regulatory molecular features from the AlphaGenome Atlas. Predicted molecular sensitivity varied systematically across functional compartments within genes. It distinguished authentic transcription start sites and splice donors from sites with comparable nucleotide and dinucleotide composition and evolutionary conservation. The greater molecular sensitivity at transcription start sites and splice donors persisted after accounting for predicted transcriptional activity. Evolutionary conservation further distinguished coding-frame organization. Using these genomic signatures, we characterized two putative coding ORFs proposed by Claude Conjectures. LINC03112 exhibited evolutionary constraints characteristic of protein-coding sequences and elevated chromatin contact sensitivity. LINC01278 showed prominent transcription-associated and chromatin accessibility sensitivity within its proposed coding sequence, with coding-position conservation exceeding that of most noncoding reference segments. Our findings establish AlphaGenome molecular sensitivity profiling as an additional source of functional information for characterizing human genes.&lt;/p&gt;</summary>
+</entry>
 <entry>
 <title>scPRIME: path-based regulatory inference and multi-entity embedding for single-cell chromatin accessibility</title>
 <id>https://doi.org/10.64898/2026.12.28.777128</id>
