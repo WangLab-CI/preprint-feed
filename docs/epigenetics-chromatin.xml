@@ -2,8 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Daily preprints: Epigenetics &amp; chromatin</title>
 <id>urn:preprint-feed:https://wanglab-ci.github.io/preprint-feed/epigenetics-chromatin.xml</id>
-<updated>2027-01-01T12:55:34Z</updated>
+<updated>2027-01-01T22:21:29Z</updated>
 <link rel="self" href="https://wanglab-ci.github.io/preprint-feed/epigenetics-chromatin.xml"/>
+<entry>
+<title>Septin 12 and sperm chromatin protamination as markers of human sperm quality</title>
+<id>https://doi.org/10.64898/2026.12.21.775805</id>
+<link href="https://www.biorxiv.org/content/10.64898/2026.12.21.775805v1"/>
+<updated>2027-01-01T00:00:00Z</updated>
+<published>2027-01-01T00:00:00Z</published>
+<author><name>Sanovec, O; Simonik, O; Tuslova, M; Spevakova, D et al.</name></author>
+<category term="Epigenetics &amp; chromatin"/>
+<summary type="html">&lt;p&gt;&lt;b&gt;Epigenetics &amp;amp; chromatin&lt;/b&gt; — bioRxiv · physiology&lt;/p&gt;&lt;p&gt;Sanovec, O; Simonik, O; Tuslova, M; Spevakova, D et al.&lt;/p&gt;&lt;p&gt;&lt;i&gt;Matched: chromatin&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Spermiogram, the conventional semen analysis, remains the primary method for evaluating male fertility, but its diagnostic value is limited, and the assessment of sperm DNA integrity remains a subject of ongoing scientific and clinical debate. This study aimed to optimise and compare flow cytometry-based methods for assessing human sperm quality, focusing on sperm DNA integrity and chromatin protamination, with a view to their clinical applications. Key methodological aspects of the study included the modification of the sperm chromatin structure assay (SCSA) using Hoechst 33342 (HSCSA) and the evaluation of septin 12 (SEPT12) by Western blotting as a novel candidate marker of sperm quality. Men were classified as normozoospermic (N = 14) or asthenozoospermic (N = 14) based on native semen analysis, and all further parameters were assessed after cryopreservation, allowing all samples to be analysed under identical conditions. Compared with normozoospermic men, asthenozoospermic men showed significantly higher sperm DNA damage, as determined by SCSA (28.9 % vs. 16.4 %), H-SCSA (19.4 % vs. 12.2 %) and TUNEL (16.8 % vs. 10.9 %) (all P &amp;lt; 0.05). They also had a higher proportion of spermatozoa with insufficient protamination (CMA3 positivity; 31.2 % vs. 19.7 %; P &amp;lt; 0.0001) and acrosomal damage (P &amp;lt; 0.0001). H-SCSA enabled a more precise definition of the sperm population analysed while maintaining a strong correlation with conventional SCSA (P &amp;lt; 0.0001). SEPT12 abundance correlated with sperm DNA damage assessed by H-SCSA results (P = 0.0033), SCSA (P = 0.0054) and TUNEL (P = 0.0268), as well as with chromatin protamination (P = 0.0497), the number of immotile sperm (P = 0.0340) and sperm count (P = 0.0302). In receiver operating characteristics (ROC) analysis, CMA3 staining best distinguished the groups (Area Under Curv AUC 0.969; sensitivity 92.9 %, specificity 100 %), followed by SCSA (AUC 0.872) and H-SCSA (areal under the curve [AUC] 0.763). SEPT12 (AUC 0.735) performed comparably to TUNEL (AUC 0.722). These findings indicate that flow cytometry provides detailed information on sperm quality, with chromatin protamination emerging as the most discriminative parameter. The modified HSCSA represents a practical approach to refine sperm DNA integrity assessment by enabling sperm population analysis while maintaining a correlation with conventional SCSA. Moreover, the association of SEPT12 with chromatin quality suggests that SEPT12 may serve as a novel marker of sperm quality. Validation of these methods in larger cohorts and assessment of their relationship with fertility and assisted reproduction outcomes are warranted.&lt;/p&gt;</summary>
+</entry>
 <entry>
 <title>3D genome remodeling during reprogramming occurs within a pre-existing chromatin landscape</title>
 <id>https://doi.org/10.64898/2026.12.31.777690</id>

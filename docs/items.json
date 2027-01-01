@@ -1,5 +1,29 @@
 [
 {
+"doi": "10.64898/2026.12.21.775805",
+"title": "Septin 12 and sperm chromatin protamination as markers of human sperm quality",
+"authors": "Sanovec, O.; Simonik, O.; Tuslova, M.; Spevakova, D.; Jeseta, M.; Koubek, P.; Tepla, O.; Postlerova, P.; Kratochvilova, I.; Masata, J.; Komrskova, K.",
+"abstract": "Spermiogram, the conventional semen analysis, remains the primary method for evaluating male fertility, but its diagnostic value is limited, and the assessment of sperm DNA integrity remains a subject of ongoing scientific and clinical debate. This study aimed to optimise and compare flow cytometry-based methods for assessing human sperm quality, focusing on sperm DNA integrity and chromatin protamination, with a view to their clinical applications. Key methodological aspects of the study included the modification of the sperm chromatin structure assay (SCSA) using Hoechst 33342 (HSCSA) and the evaluation of septin 12 (SEPT12) by Western blotting as a novel candidate marker of sperm quality. Men were classified as normozoospermic (N = 14) or asthenozoospermic (N = 14) based on native semen analysis, and all further parameters were assessed after cryopreservation, allowing all samples to be analysed under identical conditions. Compared with normozoospermic men, asthenozoospermic men showed significantly higher sperm DNA damage, as determined by SCSA (28.9 % vs. 16.4 %), H-SCSA (19.4 % vs. 12.2 %) and TUNEL (16.8 % vs. 10.9 %) (all P < 0.05). They also had a higher proportion of spermatozoa with insufficient protamination (CMA3 positivity; 31.2 % vs. 19.7 %; P < 0.0001) and acrosomal damage (P < 0.0001). H-SCSA enabled a more precise definition of the sperm population analysed while maintaining a strong correlation with conventional SCSA (P < 0.0001). SEPT12 abundance correlated with sperm DNA damage assessed by H-SCSA results (P = 0.0033), SCSA (P = 0.0054) and TUNEL (P = 0.0268), as well as with chromatin protamination (P = 0.0497), the number of immotile sperm (P = 0.0340) and sperm count (P = 0.0302). In receiver operating characteristics (ROC) analysis, CMA3 staining best distinguished the groups (Area Under Curv AUC 0.969; sensitivity 92.9 %, specificity 100 %), followed by SCSA (AUC 0.872) and H-SCSA (areal under the curve [AUC] 0.763). SEPT12 (AUC 0.735) performed comparably to TUNEL (AUC 0.722). These findings indicate that flow cytometry provides detailed information on sperm quality, with chromatin protamination emerging as the most discriminative parameter. The modified HSCSA represents a practical approach to refine sperm DNA integrity assessment by enabling sperm population analysis while maintaining a correlation with conventional SCSA. Moreover, the association of SEPT12 with chromatin quality suggests that SEPT12 may serve as a novel marker of sperm quality. Validation of these methods in larger cohorts and assessment of their relationship with fertility and assisted reproduction outcomes are warranted.",
+"date": "2027-01-01",
+"version": 1,
+"source": "bioRxiv",
+"category": "physiology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775805v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 6,
+"hits": [
+"chromatin"
+]
+},
+{
 "doi": "10.64898/2026.12.31.777690",
 "title": "3D genome remodeling during reprogramming occurs within a pre-existing chromatin landscape",
 "authors": "Anwar, I.; Wang, X.; Baksh, S.; Pratt, R.; Dzau, V.; Hodgkinson, C.",
@@ -487,30 +511,6 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-12246718/v1",
-"title": "A cross-disease comparison of inflammatory skin with public spatial and single-cell transcriptomes",
-"authors": "Maire K.",
-"abstract": " Abstract    Immune cells and the cytokines they release drive inflammatory skin diseases by changing the behaviour of the surrounding tissue. Although atlases have begun to map cell states and tissue niches across these diseases, it remains unclear which gene programmes are reproducibly shared between them and which set one apart. To address this, we analysed ~2.6 million cells profiled in situ from atopic dermatitis, psoriasis, dermatomyositis, cutaneous lupus and systemic sclerosis, together with independent spatial, single-cell and bulk transcriptomic cohorts; four of these diseases could be compared with controls. Our analyses show that psoriasis and cutaneous lupus signatures are recognised across technologies and patients, whereas atopic dermatitis is less well separated from psoriasis. The diseases share a programme of interferon-inducible genes that is weakest in atopic dermatitis. Against control cells matched on the local neighbourhood, the excess interferon response near interferon-γ-expressing cells is four times smaller than against controls matched on cell type alone, but still decays over about 50 micrometres, and a transcript-leakage tracer does not account for it. TNC and CA2 for atopic dermatitis, and CXCL17 and CLEC3A for psoriasis, passed prespecified tests against healthy skin, and in a descriptive comparison of lesions each pair was higher in its own disease. In psoriasis, early change in a disease signature predicted clinical response to treatment. These findings separate the common from the disease-specific components of skin inflammation and point to candidate markers for validation at the protein level. ",
-"date": "2026-12-31",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12246718/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 4,
-"hits": [
-"single cell"
-]
-},
-{
 "doi": "10.21203/rs.3.rs-12246696/v1",
 "title": "Errors of language model agents in long research projects and a path towards AI co-scientists",
 "authors": "Maire K.",
@@ -532,6 +532,30 @@
 "score": 4,
 "hits": [
 "language model*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12246718/v1",
+"title": "A cross-disease comparison of inflammatory skin with public spatial and single-cell transcriptomes",
+"authors": "Maire K.",
+"abstract": " Abstract    Immune cells and the cytokines they release drive inflammatory skin diseases by changing the behaviour of the surrounding tissue. Although atlases have begun to map cell states and tissue niches across these diseases, it remains unclear which gene programmes are reproducibly shared between them and which set one apart. To address this, we analysed ~2.6 million cells profiled in situ from atopic dermatitis, psoriasis, dermatomyositis, cutaneous lupus and systemic sclerosis, together with independent spatial, single-cell and bulk transcriptomic cohorts; four of these diseases could be compared with controls. Our analyses show that psoriasis and cutaneous lupus signatures are recognised across technologies and patients, whereas atopic dermatitis is less well separated from psoriasis. The diseases share a programme of interferon-inducible genes that is weakest in atopic dermatitis. Against control cells matched on the local neighbourhood, the excess interferon response near interferon-γ-expressing cells is four times smaller than against controls matched on cell type alone, but still decays over about 50 micrometres, and a transcript-leakage tracer does not account for it. TNC and CA2 for atopic dermatitis, and CXCL17 and CLEC3A for psoriasis, passed prespecified tests against healthy skin, and in a descriptive comparison of lesions each pair was higher in its own disease. In psoriasis, early change in a disease signature predicted clinical response to treatment. These findings separate the common from the disease-specific components of skin inflammation and point to candidate markers for validation at the protein level. ",
+"date": "2026-12-31",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12246718/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"single cell"
 ]
 },
 {
@@ -1813,15 +1837,15 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-12050430/v1",
-"title": "Dietary serine and glycine depletion alters aged skeletal muscle macrophage composition during early regeneration",
-"authors": "Thalacker-Mercer A, Dannemiller R, Yadav A, Lavin K, Rorrer S, Ma W, McDonald M, Alexander M.",
-"abstract": " Abstract      Serine and glycine (ser/gly) are nutritionally non-essential amino acids required for protein synthesis, metabolism, and cellular processes. Our lab determined that ser/gly are required for skeletal muscle regeneration; however, endogenous ser/gly declines with age. Others demonstrated that dietary ser/gly depletion impacts the inflammatory response following infection. Recognizing the immune and inflammatory response necessary for regeneration, our objective was to determine whether a disruption in the immune and inflammatory responses occurs after injury in aged mice fed a ser/gly depleted diet. Aged female C57BL/6N mice were randomized to either a ser/gly control (SG   CNT   ) or ser/gly depleted (SG   DEP   ) diet, with young mice fed the SG   CNT   serving as an age comparison. After four weeks of diet acclimation, injury was induced with an intramuscular cardiotoxin injection. Muscle was collected prior to, and throughout early regeneration and the immune response was analyzed using bulk RNA sequencing (RNAseq), spatial transcriptomics, immunofluorescence and qPCR. Total glutathione in muscle and serum was measured with a kit. We identified that dietary ser/gly is required for regulating immune cell composition and inflammation prior to and during early regeneration. RNAseq and spatial transcriptomics revealed an overactivation of the immune system at 3 days post injury, driven by an M2 macrophage and anti-inflammatory cytokine response. Prior to injury, an immunosuppressive phenotype characterized by reduced cytokine levels was seen, which coincided with reduced glutathione levels. This study demonstrates that ser/gly depletion impacts immune cell composition and inflammation prior to and throughout early regeneration in aged mice.   ",
+"doi": "10.21203/rs.3.rs-12002520/v1",
+"title": "Biglycan-expressing cancer-associated fibroblasts promote breast cancer outgrowth in the lung through paracrine TGF-β1 signaling",
+"authors": "Yu¹ J, Ge¹ T, Zhao¹ J, Yue¹ M, Zhao² L, Cui¹ Z, Wang¹ T, Mi¹ R, Zhang¹ T, Li¹ J, Wu¹ S, Li¹ L, Liu¹ Y.",
+"abstract": " Abstract    Cancer-associated fibroblasts (CAFs) are implicated in breast cancer metastasis, but the contribution of distinct CAF subsets to lung metastasis remains unclear. Here, we used single-cell RNA sequencing of matched primary breast tumors and lung metastases to identify a distinct CAF subset that was highly enriched in lung metastases and characterized by high expression of biglycan (BGN). Greater abundance of this subset was associated with breast cancer metastasis and poorer prognosis. These CAFs promoted breast cancer cell proliferation and metastatic outgrowth. Mechanistically, BGN⁺ CAFs activated TGF-β/SMAD signaling in breast cancer cells through paracrine TGF-β1 signaling, thereby enhancing their malignant phenotypes. These findings identify BGN⁺ CAFs as a stromal subset enriched in breast cancer lung metastases and support further investigation of the paracrine BGN–TGF-β1 axis as a therapeutic target.  Keywords:  breast cancer, lung metastasis, cancer-associated fibroblasts, biglycan (BGN), TGF-β1, single-cell RNA sequencing ",
 "date": "2026-12-30",
 "version": 1,
 "source": "Research Square",
 "category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12050430/v1",
+"url": "https://doi.org/10.21203/rs.3.rs-12002520/v1",
 "topics": [
 "Single-cell & spatial"
 ],
@@ -1833,7 +1857,7 @@
 ],
 "score": 2,
 "hits": [
-"spatial transcriptomic*"
+"single cell"
 ]
 },
 {
@@ -1862,15 +1886,15 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-12002520/v1",
-"title": "Biglycan-expressing cancer-associated fibroblasts promote breast cancer outgrowth in the lung through paracrine TGF-β1 signaling",
-"authors": "Yu¹ J, Ge¹ T, Zhao¹ J, Yue¹ M, Zhao² L, Cui¹ Z, Wang¹ T, Mi¹ R, Zhang¹ T, Li¹ J, Wu¹ S, Li¹ L, Liu¹ Y.",
-"abstract": " Abstract    Cancer-associated fibroblasts (CAFs) are implicated in breast cancer metastasis, but the contribution of distinct CAF subsets to lung metastasis remains unclear. Here, we used single-cell RNA sequencing of matched primary breast tumors and lung metastases to identify a distinct CAF subset that was highly enriched in lung metastases and characterized by high expression of biglycan (BGN). Greater abundance of this subset was associated with breast cancer metastasis and poorer prognosis. These CAFs promoted breast cancer cell proliferation and metastatic outgrowth. Mechanistically, BGN⁺ CAFs activated TGF-β/SMAD signaling in breast cancer cells through paracrine TGF-β1 signaling, thereby enhancing their malignant phenotypes. These findings identify BGN⁺ CAFs as a stromal subset enriched in breast cancer lung metastases and support further investigation of the paracrine BGN–TGF-β1 axis as a therapeutic target.  Keywords:  breast cancer, lung metastasis, cancer-associated fibroblasts, biglycan (BGN), TGF-β1, single-cell RNA sequencing ",
+"doi": "10.21203/rs.3.rs-12050430/v1",
+"title": "Dietary serine and glycine depletion alters aged skeletal muscle macrophage composition during early regeneration",
+"authors": "Thalacker-Mercer A, Dannemiller R, Yadav A, Lavin K, Rorrer S, Ma W, McDonald M, Alexander M.",
+"abstract": " Abstract      Serine and glycine (ser/gly) are nutritionally non-essential amino acids required for protein synthesis, metabolism, and cellular processes. Our lab determined that ser/gly are required for skeletal muscle regeneration; however, endogenous ser/gly declines with age. Others demonstrated that dietary ser/gly depletion impacts the inflammatory response following infection. Recognizing the immune and inflammatory response necessary for regeneration, our objective was to determine whether a disruption in the immune and inflammatory responses occurs after injury in aged mice fed a ser/gly depleted diet. Aged female C57BL/6N mice were randomized to either a ser/gly control (SG   CNT   ) or ser/gly depleted (SG   DEP   ) diet, with young mice fed the SG   CNT   serving as an age comparison. After four weeks of diet acclimation, injury was induced with an intramuscular cardiotoxin injection. Muscle was collected prior to, and throughout early regeneration and the immune response was analyzed using bulk RNA sequencing (RNAseq), spatial transcriptomics, immunofluorescence and qPCR. Total glutathione in muscle and serum was measured with a kit. We identified that dietary ser/gly is required for regulating immune cell composition and inflammation prior to and during early regeneration. RNAseq and spatial transcriptomics revealed an overactivation of the immune system at 3 days post injury, driven by an M2 macrophage and anti-inflammatory cytokine response. Prior to injury, an immunosuppressive phenotype characterized by reduced cytokine levels was seen, which coincided with reduced glutathione levels. This study demonstrates that ser/gly depletion impacts immune cell composition and inflammation prior to and throughout early regeneration in aged mice.   ",
 "date": "2026-12-30",
 "version": 1,
 "source": "Research Square",
 "category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12002520/v1",
+"url": "https://doi.org/10.21203/rs.3.rs-12050430/v1",
 "topics": [
 "Single-cell & spatial"
 ],
@@ -1882,7 +1906,7 @@
 ],
 "score": 2,
 "hits": [
-"single cell"
+"spatial transcriptomic*"
 ]
 },
 {
@@ -2690,15 +2714,15 @@
 ]
 },
 {
-"doi": "10.21203/rs.3.rs-12241058/v1",
-"title": "Counting cells, not transcripts: cell-size-calibrated, phylogenetically reconciled immune deconvolution across species",
-"authors": "Singh G.",
-"abstract": " Abstract      Linear bulk RNA-seq deconvolution returns each cell type's share of mRNA, not its share of cells. In whole blood, neutrophils carry roughly one-third the RNA of lymphocytes and one-fifth that of monocytes, causing systematic granulocyte under-counting. Outside human and mouse, sparse single-cell references and incomplete genome annotation compound this bias. We present phylodeconv v0.9.0, an open-source, offline Python package built on a seven-species single-cell atlas (39 donors; 230,986 annotated cells; 11 supported vertebrates) combining leukocyte cell-size calibration, divergence-time-weighted phylogenetic borrowing, a conserved granulocyte tissue gate (AUROC = 0.985;   n   = 290), and an exploratory opt-in Stage 2 cell-state overlay. Paired cell-count ground truth here is human-only. On longitudinal human whole blood with matched complete blood counts (GSE253782;   n   = 73, 20 patients; a development cohort), calibration improved six-mammal DWLS macro-averaged Lin's CCC from 0.248 to 0.643 (per-lineage   r   : 0.841 granulocytes, 0.843 lymphocytes, 0.555 monocytes; pooled RMSE 0.2151 to 0.0565), outperforming open-source cell-size-aware comparators quanTIseq (0.544), EPIC (0.380), ABIS (0.247), and a constant-mean null (0.000 despite pooled   r   = 0.973), whereas human-native references led on synthetic FACS mixtures (GSE297720). Across three exploratory external CIBERSORTx cohorts (   n   = 255), aligning units raised inter-method agreement (pooled CCC, which measures agreement rather than accuracy) from 0.375 to 0.918 (mRNA) and 0.821 (cell) in human blood, and from 0.230 to 0.651–0.786 (mRNA) and 0.954–0.961 (cell) in canine blood. Non-human bulk evaluation relied on clinical reference intervals in dog, swine, and horse without paired CBCs (16/24 [67%] DWLS and 15/24 [63%] NuSVR healthy-baseline checks passed; 3/3 Merck bounds for NuSVR vs. 2/3 for DWLS in untreated external dogs; constant-midpoint predictors also pass), leaving seven supported species unvalidated on bulk cohorts. We document failure modes including avian-reference thrombocyte leakage into mammalian PBMCs, granulocyte-gate triggering by inflamed PBMCs, and Stage 2 limits under marker bleed, lymphopenia, and independent vaccination data (GSE64655).   ",
+"doi": "10.20944/preprints202612.3119.v1",
+"title": "Shining a Light on Aquatic Life: Advanced Fluorescence Applications Across Marine and Freshwater Species",
+"authors": "Montanari M, Scatà MC, Ciacci C, Panza G, Rebecchi F, Grandoni F, Di Fabrizio L, De Iorio T, Papa S, Canonico B, Frontalini F.",
+"abstract": "Aquatic ecosystems face escalating pressure from complex anthropogenic contaminants, including trace metals, persistent organic pollutants, pharmaceuticals, and micro- and nanoplastics. Because conventional macro-level endpoints often fail to detect early, sub-lethal stress, modern ecotoxicology relies increasingly on single-cell and subcellular fluorescence-based diagnostics. This review provides a cross-taxa overview of fluorescence methods, specifically flow cytometry (FCM), imaging flow cytometry (IFC), confocal laser scanning microscopy (CLSM), and fluorescence lifetime imaging microscopy (FLIM), across five trophic levels: benthic foraminifera, marine and freshwater bivalves, crustaceans, teleost and elasmobranch fish, and marine mammals. Taxon-specific pre-analytical workflows (from non-lethal sampling to artifact controls) are examined together with contaminant driven cellular responses. Finally, a section addresses the emerging role of extracellular vesicles (EVs) and their analysis by nanoscale FCM (nano-FCM) and CLSM, under MISEV2023 guidelines. By integrating quantitative single-cell phenotyping, spatial tissue imaging, and emerging non-invasive EV profiling, this review outlines a practical approach to shift aquatic ecotoxicology from retrospective biomonitoring toward predictive environmental assessment.",
 "date": "2026-12-29",
 "version": 1,
-"source": "Research Square",
+"source": "Preprints.org",
 "category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12241058/v1",
+"url": "https://doi.org/10.20944/preprints202612.3119.v1",
 "topics": [
 "Single-cell & spatial"
 ],
@@ -2714,15 +2738,15 @@
 ]
 },
 {
-"doi": "10.20944/preprints202612.3119.v1",
-"title": "Shining a Light on Aquatic Life: Advanced Fluorescence Applications Across Marine and Freshwater Species",
-"authors": "Montanari M, Scatà MC, Ciacci C, Panza G, Rebecchi F, Grandoni F, Di Fabrizio L, De Iorio T, Papa S, Canonico B, Frontalini F.",
-"abstract": "Aquatic ecosystems face escalating pressure from complex anthropogenic contaminants, including trace metals, persistent organic pollutants, pharmaceuticals, and micro- and nanoplastics. Because conventional macro-level endpoints often fail to detect early, sub-lethal stress, modern ecotoxicology relies increasingly on single-cell and subcellular fluorescence-based diagnostics. This review provides a cross-taxa overview of fluorescence methods, specifically flow cytometry (FCM), imaging flow cytometry (IFC), confocal laser scanning microscopy (CLSM), and fluorescence lifetime imaging microscopy (FLIM), across five trophic levels: benthic foraminifera, marine and freshwater bivalves, crustaceans, teleost and elasmobranch fish, and marine mammals. Taxon-specific pre-analytical workflows (from non-lethal sampling to artifact controls) are examined together with contaminant driven cellular responses. Finally, a section addresses the emerging role of extracellular vesicles (EVs) and their analysis by nanoscale FCM (nano-FCM) and CLSM, under MISEV2023 guidelines. By integrating quantitative single-cell phenotyping, spatial tissue imaging, and emerging non-invasive EV profiling, this review outlines a practical approach to shift aquatic ecotoxicology from retrospective biomonitoring toward predictive environmental assessment.",
+"doi": "10.21203/rs.3.rs-12241058/v1",
+"title": "Counting cells, not transcripts: cell-size-calibrated, phylogenetically reconciled immune deconvolution across species",
+"authors": "Singh G.",
+"abstract": " Abstract      Linear bulk RNA-seq deconvolution returns each cell type's share of mRNA, not its share of cells. In whole blood, neutrophils carry roughly one-third the RNA of lymphocytes and one-fifth that of monocytes, causing systematic granulocyte under-counting. Outside human and mouse, sparse single-cell references and incomplete genome annotation compound this bias. We present phylodeconv v0.9.0, an open-source, offline Python package built on a seven-species single-cell atlas (39 donors; 230,986 annotated cells; 11 supported vertebrates) combining leukocyte cell-size calibration, divergence-time-weighted phylogenetic borrowing, a conserved granulocyte tissue gate (AUROC = 0.985;   n   = 290), and an exploratory opt-in Stage 2 cell-state overlay. Paired cell-count ground truth here is human-only. On longitudinal human whole blood with matched complete blood counts (GSE253782;   n   = 73, 20 patients; a development cohort), calibration improved six-mammal DWLS macro-averaged Lin's CCC from 0.248 to 0.643 (per-lineage   r   : 0.841 granulocytes, 0.843 lymphocytes, 0.555 monocytes; pooled RMSE 0.2151 to 0.0565), outperforming open-source cell-size-aware comparators quanTIseq (0.544), EPIC (0.380), ABIS (0.247), and a constant-mean null (0.000 despite pooled   r   = 0.973), whereas human-native references led on synthetic FACS mixtures (GSE297720). Across three exploratory external CIBERSORTx cohorts (   n   = 255), aligning units raised inter-method agreement (pooled CCC, which measures agreement rather than accuracy) from 0.375 to 0.918 (mRNA) and 0.821 (cell) in human blood, and from 0.230 to 0.651–0.786 (mRNA) and 0.954–0.961 (cell) in canine blood. Non-human bulk evaluation relied on clinical reference intervals in dog, swine, and horse without paired CBCs (16/24 [67%] DWLS and 15/24 [63%] NuSVR healthy-baseline checks passed; 3/3 Merck bounds for NuSVR vs. 2/3 for DWLS in untreated external dogs; constant-midpoint predictors also pass), leaving seven supported species unvalidated on bulk cohorts. We document failure modes including avian-reference thrombocyte leakage into mammalian PBMCs, granulocyte-gate triggering by inflamed PBMCs, and Stage 2 limits under marker bleed, lymphopenia, and independent vaccination data (GSE64655).   ",
 "date": "2026-12-29",
 "version": 1,
-"source": "Preprints.org",
+"source": "Research Square",
 "category": "",
-"url": "https://doi.org/10.20944/preprints202612.3119.v1",
+"url": "https://doi.org/10.21203/rs.3.rs-12241058/v1",
 "topics": [
 "Single-cell & spatial"
 ],
