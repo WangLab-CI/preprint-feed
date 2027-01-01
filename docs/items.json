@@ -1,5 +1,32 @@
 [
 {
+"doi": "10.64898/2026.12.31.777690",
+"title": "3D genome remodeling during reprogramming occurs within a pre-existing chromatin landscape",
+"authors": "Anwar, I.; Wang, X.; Baksh, S.; Pratt, R.; Dzau, V.; Hodgkinson, C.",
+"abstract": "Using high-resolution Micro-C mapping during direct fibroblast-to-cardiomyocyte reprogramming, we identify extensive remodeling of chromatin loops and topologically associating domains (TADs), including at genes associated with heart development. Integration of Micro-C with RNA-seq, ATAC-seq, MNase-seq, and ChIP-seq, using matched genomic background controls, revealed that chromatin loop anchors and TAD boundaries are associated with a pre-existing chromatin environment characterized by high transcriptional activity, increased chromatin accessibility, distinct nucleosome organization, and reduced occupancy of the gene silencer Cbx1. Importantly, this feature set is present before the formation of new loops and TAD boundaries, indicating that architectural remodeling occurs within regions that are already competent to support 3D genome organization. Functional perturbation further showed that PurB knockdown causes extensive loss of chromatin loops and TAD boundaries without disrupting the underlying chromatin features associated with architectural competence. Together, these findings support a model in which 3D genome remodeling during cell-fate conversion occurs within a pre-existing chromatin landscape, while engagement of competent regions into higher-order architecture is regulated separately by proteins including PurB.",
+"date": "2026-12-31",
+"version": 1,
+"source": "bioRxiv",
+"category": "genomics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.31.777690v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 13,
+"hits": [
+"3D genome",
+"ATAC-seq",
+"ChIP-seq",
+"chromatin"
+]
+},
+{
 "doi": "10.64898/2026.12.30.777612",
 "title": "Evaluation of spatial transcriptomics for scalable studies of neurodevelopmental and psychiatric disorder mouse models",
 "authors": "Nemera, M. T.; Law, T. E.; D'Souza, R. D.; Feng, A.; Edwards, J. R.; Dougherty, J.; Gabel, H. W.",
@@ -55,6 +82,32 @@
 ]
 },
 {
+"doi": "10.64898/2026.12.30.777464",
+"title": "An information-theoretic framework for epigenetic aging",
+"authors": "Karmakar, R.; Maybury-Lewis, S.; Sinclair, D. A.",
+"abstract": "The Information Theory of Aging (ITOA) proposes that epigenetic information loss is a contributing cause of aging, yet commonly used measures of epigenetic change cannot by themselves establish such loss. Here, we develop a unified mathematical framework for distinguishing and quantifying epigenetic change, molecular uncertainty and information retention over time. We express relative changes in departure from a younger methylome in decibels (dB), placing aging and restoration on a common scale. We also use mutual information to divide divergence from the younger methylome into systematic shifts and dispersion between individuals, and to separate the latter from within-individual uncertainty. In human monocytes, systematic changes predominated at Hannum clock sites, whereas dispersion predominated at Polycomb-repressed sites. After covariate adjustment, between-donor dispersion accounted for 94% of the age-associated increase in reference departure. Donor heterogeneity also predominated in rising pooled entropy, with no detectable genome-wide change in adjusted mean within-donor marginal entropy. Across 26 additional human cell populations, the balance of systematic change and dispersion varied, but Hannum clock sites showed greater systematic change than matched sites in 24 of them. In a preliminary study of aged mouse fibroblasts, partial reprogramming was associated with reduced reference departure, predominantly through systematic change. In these cells, mutual information about the youthful methylation pattern decreased with age and showed an estimated partial recovery following reprogramming. This framework provides a quantitative basis for investigating which epigenetic changes contribute to aging and how they are reversed.",
+"date": "2026-12-31",
+"version": 1,
+"source": "bioRxiv",
+"category": "genomics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777464v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 9,
+"hits": [
+"epigenetic*",
+"methylome",
+"polycomb"
+]
+},
+{
 "doi": "10.64898/2026.12.30.777456",
 "title": "FishNALM: A Family of DNA Language Models for Economically Important Fish Genomics",
 "authors": "Wang, B.; Cao, Z.; Fang, Q.; Wang, S.; Wei, Y.; Zhang, W.; Cheng, Y.; Sun, Y.; Shi, M.; Xia, X.-Q.",
@@ -81,6 +134,179 @@
 "chromatin",
 "foundation model*",
 "language model*"
+]
+},
+{
+"doi": "10.64898/2026.12.30.777644",
+"title": "Integrated Bulk and Single-Cell Analyses of Mesenchymal and Neuronal Phenotypes in Recurrent Glioblastoma",
+"authors": "Xu, J.-y.; Zhang, W.; Zhang, H.; Ye, R.; Yi, G.-z.",
+"abstract": "Abstract Background Recurrence following standard therapy is nearly universal in glioblastoma (GBM) and remains the major cause of treatment failure. Previous studies have identified both mesenchymal (MES) and neuronal (NEU) phenotypes in recurrent GBM. However, the relationship between these recurrence-associated phenotypes, their patterns across individual patients, and their biological significance remain incompletely understood. Moreover, compared with the extensively studied MES phenotype, the characteristics and potential functions of the NEU phenotype remain largely unexplored. Methods We integrated bulk RNA sequencing and single-cell RNA sequencing datasets of paired primary and recurrent GBM to characterize transcriptional alterations associated with recurrence. Gene signature scoring, pathway enrichment, cell-state analysis, cell-cell communication inference, and immune deconvolution analyses were performed to delineate recurrence-associated phenotypes and their microenvironmental features. Results Both MES and NEU transcriptional programs were associated with poor prognosis in GBM. Compared with primary tumors, recurrent GBMs displayed no significant increase in MES signatures but showed marked enrichment of NEU signatures and synaptic signaling pathways. Transcriptomic analyses revealed a significant inverse relationship between MES and NEU programs in primary tumors, recurrent tumors, and recurrence-associated transcriptional changes, suggesting that they represent distinct and potentially opposing recurrence-associated states. Single-cell analyses demonstrated substantial inter-patient heterogeneity. While some recurrent tumors exhibited expansion of MES-like tumor cells, others were characterized by increased proportions of neurons, oligodendrocytes, and NEU-like malignant cells. Neuronal signatures were preferentially enriched at infiltrative tumor margins and were accompanied by elevated expression of neurotransmitter receptors, including glutamate and cholinergic receptors, together with the activity-dependent glioma growth factor NLGN3. Cell-cell communication analyses identified extensive neuron-associated signaling between neurons and NEU-like malignant cells, particularly through glutamatergic and neuregulin pathways. Furthermore, elevated NEU signatures were consistently associated with reduced immune infiltration and enrichment of immunosuppressive cellular components in both primary and recurrent tumors. Conclusions Our integrative analyses provide a systematic comparison of MES and NEU recurrence-associated phenotypes in GBM and reveal their reciprocal relationship across bulk and single-cell transcriptomic datasets. We further demonstrate distinct patient-specific recurrence patterns and characterize the biological features of the NEU phenotype, including extensive neuron-tumor communications and an immunosuppressive microenvironment. These findings expand the current understanding of recurrent GBM heterogeneity and provide new insights into the cellular and microenvironmental mechanisms underlying tumor recurrence.",
+"date": "2026-12-31",
+"version": 1,
+"source": "bioRxiv",
+"category": "cancer biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777644v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 6,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.30.777621",
+"title": "Clodronate Liposome Administration Exacerbates Ischemic Brain Injury With Myeloid Alterations Resembling Those Observed in Diabetes",
+"authors": "Kato, Y.; Ito, R.; Yu, K.; Zhang, H.; Gilman, D.; Endo, H.; Liu, J.",
+"abstract": "Background: Functional recovery following ischemic stroke relies heavily on coordinated neurovascular remodeling and microenvironmental resolution of inflammation. Peripheral myeloid cells, historically viewed as uniform drivers of secondary ischemic destruction, comprise heterogeneous subpopulations with divergent reparative and destructive functions. However, the exact cellular subsets orchestrating cerebrovascular integrity and long-term tissue remodeling, and how metabolic comorbidities such as type 2 diabetes mellitus (T2DM) dysregulate this balance, remain unresolved. Methods: To interrogate the functional requirement for mononuclear phagocytes in stroke recovery, normoglycemic (db/+) and diabetic (db/db) mice received clodronate liposomes or vehicle control using a pre-stroke intraperitoneal regimen (days -6 and -3 relative to distal middle cerebral artery occlusion, dMCAO). Baseline cellular clearance was first defined in unperturbed db/+ mice via multidimensional flow cytometric profiling of blood, bone marrow, and spleen. Following dMCAO, splenic myeloid status, ischemic lesion volumes, neurological deficit scores (mNSS), and survival were systematically evaluated in both db/+ and db/db cohorts. High-plex in situ spatial transcriptomics (10x Genomics Xenium platform) interrogating a custom 297-gene panel derived from prior single-cell RNA sequencing datasets was performed on 12 brain hemispheres across sham, day 3, and day 14 post-stroke time points in both control and clodronate-treated db/+ and db/db mice to determine multicellular architectures, microvascular activation, and extracellular matrix (ECM) remodeling. Results: Pre-stroke clodronate liposome administration reduced splenic F4/80+; macrophages, CD11c+; and MHC-II+; immune cell populations in peripheral blood and bone marrow, and splenic regulatory T cells in non-diabetic mice. Clodronate treatment increased infarct volumes in both db/+ (26.8% vs. 19.5%) and db/db mice (37.8% vs. 30.1%) and worsened neurological outcomes, particularly in diabetic mice. Exploratory Xenium spatial transcriptomics revealed partially overlapping myeloid and stromal alterations in clodronate-treated db/+ and vehicle-treated db/db sections at day 14. Both exhibited a greater proportion of monocyte-derived macrophages expressing phagocytosis- and lipid metabolism-associated genes (Trem2, Lpl, and Cd68) and a lower proportion of MHC-II-high macrophages than vehicle-treated db/+ sections. Clodronate treatment was also associated with increased fibroblast proportions in both genotypes (db/+: 1.8% to 5.7%; db/db: 3.8% to 9.6%) and higher mean expression of ECM-associated genes (Col1a1, Col1a2, Fn1, and Lum) per fibroblast. Spatial imaging revealed qualitatively similar distributions of ECM-associated transcripts in clodronate-treated db/+ and vehicle-treated db/db sections. Discussion: Pre-stroke systemic clodronate liposome administration exacerbated ischemic brain injury in both non-diabetic and diabetic mice. Exploratory spatial transcriptomic analysis revealed partially overlapping alterations in myeloid cell composition and fibroblast-associated ECM transcription between clodronate-treated non-diabetic mice and vehicle-treated diabetic mice. These findings highlight the importance of considering the broader immunological effects of clodronate administration when investigating post-ischemic inflammation and tissue remodeling.",
+"date": "2026-12-31",
+"version": 1,
+"source": "bioRxiv",
+"category": "neuroscience",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777621v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 6,
+"hits": [
+"Xenium",
+"single cell",
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.64898/2026.12.30.777583",
+"title": "Virtual spatial transcriptomics from archived histology: An out-of-domain proof of concept for a rare paediatric disease",
+"authors": "Weinert, B.; Gindra, R. H.; Lance, C.; Tran, M.; Peng, T.; Marr, C.; Kotlarz, D.",
+"abstract": "Very early onset inflammatory bowel disease (VEO-IBD) comprises severe and often treatment-refractory intestinal disorders in young children, for which molecular characterization can inform diagnosis and therapy, but remains unavailable for many patients. Histology-to-expression models could derive spatial molecular information directly from routine H&E images, yet their evaluation is challenging because correlation against sparse, count-limited spatial transcriptomics lacks an interpretable denominator. Here we apply two published models, Phoenix and CellPin, without modification to ~700K cells from 36 paediatric patients, a tissue outside the domain of the adult colon sections used to fit the released Phoenix model. Per-cell correlation was modest ({rho}_gene = 0.064), 18% of the measurement-derived noise ceiling, whereas the same predictions preserved the relative spatial organisation of genes ({rho}_rank = 0.849). On a pathologist-annotated region task an image-only baseline matches the predicted expression pipeline, bounding what predicted expression contributes there. Virtual spatial transcriptomics therefore recovers biologically relevant spatial information in rare paediatric disease despite substantial domain shift, and its evaluation needs noise ceilings, permutation nulls, and morphology-only controls across spatial resolutions.",
+"date": "2026-12-31",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777583v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 5,
+"hits": [
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.64898/2026.12.30.777380",
+"title": "Single-Cell Functional Precision Profiling Identifies Small Molecule SYK Inhibitors as Dual Modulators of Leukemic and Immune Responses in Acute Myeloid Leukemia",
+"authors": "Robinson, B. A.; Tognon, C. E.; Sergeev, P.; Jacob, T.; Kosaka, Y.; Kaempf, A.; Jeng, S.; Zangene, E.; Johnson, K.; McWeeney, S.; Tyner, J.; Lind, E.; Heckman, C.; Vu, T.",
+"abstract": "Immunotherapy has transformed cancer care, yet durable responses remain limited by tumor-intrinsic resistance and immunosuppressive microenvironments. This challenge is particularly pronounced in acute myeloid leukemia (AML), where relapse is common and strategies to enhance T-cell-mediated antileukemic activity remain limited. Small-molecule inhibitors (SMIs) offer an underexplored opportunity to modulate intracellular signaling pathways that regulate both leukemic cell survival and immune function, but their effects across tumor and immune compartments remain poorly understood. Here, we applied an integrated single-cell functional precision medicine framework to characterize responses to SMIs in primary AML blood and bone marrow samples. Using complementary flow cytometry and imaging-based assays, we simultaneously quantified signaling activity, leukemic cell death, and T-cell proliferation in distinct cellular compartments following drug perturbation. Functional profiling identified spleen tyrosine kinase (SYK) inhibition as a dual-function modulator that suppressed SYK phosphorylation, induced leukemic cell death, and enhanced T-cell proliferation, particularly in samples with low baseline proliferative capacity. The SYK inhibitors entospletinib and lanraplenib elicited immunomodulatory effects comparable to those of PD-1 blockade, but in partially distinct patient subsets. Integration with genomic profiling further revealed greater sensitivity to SYK inhibition in NPM1-mutant AML. These findings demonstrate the utility of single-cell functional profiling for resolving coordinated tumor-immune cell-specific responses that may be obscured by conventional bulk drug-screening approaches. They identify SYK inhibition as a candidate strategy to combine antileukemic and immunomodulatory effects and support the use of functional and molecular biomarkers to guide therapeutic selection for AML patients.",
+"date": "2026-12-31",
+"version": 1,
+"source": "bioRxiv",
+"category": "cancer biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777380v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 5,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.30.777534",
+"title": "Single-cell transcriptomic profiling reveals MAIT cell loss and immunosenescence signatures in age-related macular degeneration",
+"authors": "Robichaud, R.; Provost, G.; Laurent, B.",
+"abstract": "Age-related macular degeneration (AMD) is a progressive retinal disease and a leading cause of vision loss among older adults. Although AMD has traditionally been considered a disorder of retinal aging and local inflammation, emerging evidence suggests that systemic immune dysregulation and the gut-immune axis may contribute to disease progression. Here, we analyzed publicly available single-cell RNA sequencing (scRNA-seq) data from peripheral blood mononuclear cells (PBMCs) of AMD patients to characterize disease-associated changes in immune cell composition and transcriptional states. We focused on T-cell populations with established roles in mucosal immunity, aging, and chronic inflammation, including mucosal-associated invariant T (MAIT) cells, CD8+ naive T cells, and CD8+ effector memory T (TEM) cells. AMD patients exhibited a significant reduction in circulating MAIT cell abundance compared with controls. Although no significant genome-wide transcriptional differences were detected in MAIT cells, targeted analyses identified a nominal enrichment of oxidative phosphorylation-related genes, suggesting altered immune regulation and metabolic remodeling within this population. Beyond MAIT cells, CD8+ naive T cells were significantly reduced, while CD8+ TEM cells showed a trend toward increased abundance, consistent with an immunosenescent shift. To determine whether MAIT cell depletion represents a broader feature of neurodegeneration, we analyzed an independent Alzheimer's disease cohort and observed a similar reduction in circulating MAIT cells. Collectively, our results identify MAIT cells as a potential immunological link between AMD, gut-associated immune dysfunction, and neurodegeneration. These findings support a model in which microbiome-associated alterations in mucosal immunity contribute to systemic immune changes affecting immune-privileged tissues such as the retina and brain, and highlight MAIT cells as potential biomarkers for future investigation.",
+"date": "2026-12-31",
+"version": 1,
+"source": "bioRxiv",
+"category": "immunology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777534v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 5,
+"hits": [
+"scRNA-seq",
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.25.776728",
+"title": "GrapeLLM 1.0: A large language model for grapevine science and breeding",
+"authors": "Su, X.; Zhou, Y.; Xu, Y.; Li, C.; Wang, X.; Xu, X.; Xue, H.; Zhang, T.; Chen, Z.; Zhang, M.; Qiao, S.; Shi, X.; Yang, S.; Zhang, Y.; Hou, T.; Liu, Z.; Zhang, Y.; Li, S.; Long, Q.; Zhang, Y.; Ali, Z.; Jin, Z.; Zhou, L.; Dong, Y.; Hu, F.; Peng, Y.; Xiao, H.; Zhang, K.; Leng, X.; Liu, Y.; Sun, L.; Liu, C.; Fang, Y.; Wang, H.",
+"abstract": "Grapevine (Vitis spp.) research encompasses diverse disciplines, including cultivation, physiology, genetics, genomics, crop protection, ecology, breeding, and enology, yet relevant knowledge remains fragmented across scientific publications and specialized databases. Here, we present GrapeLLM 1.0 (https://grapellm.com), an evidence centered platform integrating domain adapted large language modeling, literature retrieval, and structured biological resources to support multidisciplinary grapevine science and breeding. Built on a 27.78 billion parameter foundation model, GrapeLLM underwent continued pretraining on 21,793 documents and supervised fine tuning on 206,408 instruction response pairs, with retrieval augmented generation (RAG) incorporated to retrieve external scientific evidence. Across the question reference answer evaluation, reference answer cross entropy decreased from 2.134 nats per token for BASE to 1.967 for CPT and further to 1.668 for SFT. Retrieval augmentation further improved answer quality, increasing mean rubric scores from 42.4 for SFT alone to 83.9 with gene based retrieval (RAG-B) and 83.4 with retrieval based on the gene-associated publications (RAG-C). The platform demonstrated a gene-centered approach to multisource evidence integration, connecting genomic information, multi omics data, functional annotations, cultivar genetic backgrounds, and published research evidence to support gene function investigation, trait association analysis, and breeding-related hypothesis generation. GrapeLLM 1.0 provides an evidence-traceable framework for grapevine knowledge integration, facilitating grapevine biological research and genomic breeding.",
+"date": "2026-12-31",
+"version": 1,
+"source": "bioRxiv",
+"category": "genomics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776728v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 5,
+"hits": [
+"foundation model*",
+"language model*"
+]
+},
+{
+"doi": "10.64898/2026.12.30.777593",
+"title": "dbVisuals: interactive, database-backed visualization of spatial omics data",
+"authors": "Rizvanov, T.; Ruiz, E. C.; Dries, R.",
+"abstract": "High-resolution spatial omics technologies are rapidly becoming a cornerstone of tissue-based studies. Exploring these data requires iterative selection of tissue regions, cells or transcripts, followed by examination of how each selection relates to other molecular features and sample metadata. However, the latest technologies can easily generate datasets with millions of cells and transcripts, which challenge established tools for exploratory visualization. Here, we present dbVisuals, a database-backed visualization workspace that extends the dbverse framework with linked, interactive views of biological data. It can be used as a no-code workspace in the browser or from R through an interactive viewer. We demonstrate dbVisuals on real-world Vizgen MERFISH and 10x Genomics Atera datasets. In benchmarks with 20 million synthetic points, median plot startup was 11.3-fold faster with the dbVisuals R viewer than with ggplot2.",
+"date": "2026-12-31",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777593v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 5,
+"hits": [
+"MERFISH",
+"spatial omics"
 ]
 },
 {
@@ -117,6 +343,54 @@
 "source": "bioRxiv",
 "category": "bioinformatics",
 "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777149v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.30.777461",
+"title": "Cleo: Reconstruction of enhancer-based gene regulatory networks from multi-sample single-cell multiomics data augmented by prior knowledge",
+"authors": "Acharya, S.; Masaki, N.; Koturan, S.; Skene, N.; Malysheva, V.; Spivakov, M.",
+"abstract": "Enhancer-based gene regulatory networks (eGRNs) enable formally representing and interrogating regulatory relationships among enhancers, transcription factors (TFs) recruited to them and their target genes. We present Cleo, a framework for eGRN reconstruction from single-cell multi-omics data based on modified graphical ridge. Cleo incorporates mechanistic prior knowledge of TF binding and enhancer-promoter contacts and integrates information across multiple samples, including replicates and time points. Cleo is implemented as an automated Snakemake pipeline, enabling a streamlined, user-friendly and reproducible integrated analysis. We apply Cleo to multi-omics data from human monocytes and beta-cells isolated from healthy donors and type 2 diabetes patients, demonstrating its potential to provide insights into stimulus response, highlight differences in regulatory wiring between disease states and support GWAS interpretation.",
+"date": "2026-12-31",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777461v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.30.777648",
+"title": "Contribution of Cell Size to Proteome Variation in Arabidopsis Root Single-Cell Proteomics",
+"authors": "Hu, R.; Montes, C.; Walley, J. W.",
+"abstract": "The size of each cell analyzed is often not recorded in single-cell proteomics (SCP) studies, although cell size changes both the amount of protein analyzed and the composition of the proteome. We measured the volume and proteome of 137 Arabidopsis root cells, spanning a 54-fold range in volume, by combining image-enabled fluorescence-activated cell sorting (FACS) with label-free data-independent acquisition (LF-DIA). Proteome depth and signal intensity increased with volume (r = 0.87 and 0.85, respectively). The abundance of most proteins scaled close to proportionally with volume. Histones, assumed to be constant per cell when used as a size reference, also increased with volume, consistent with higher ploidy in larger cells due to endoreduplication. After normalization to a per-cell total, imaged volume explained 17% of the variance among core proteins (detected in at least 90% of cells), about 60% of the largest share that any single predictor could explain, so per-cell normalization does not remove size-associated changes in proteome composition. The summed signal intensity of the core proteins explained slightly more (21%), as it reflects protein recovery as well as size, whereas a histone-based estimate explained the least. In a published tandem mass tag (TMT) dataset of root cells without imaging, histones behaved like the other proteins and showed none of the behavior expected of a size reference. The core protein signal accounted for cell-to-cell proteome variance at least as well as measured volume, so the summed protein signal of each cell, rather than histones, can be used for normalization without measuring size.",
+"date": "2026-12-31",
+"version": 1,
+"source": "bioRxiv",
+"category": "plant biology",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777648v1",
 "topics": [
 "Single-cell & spatial"
 ],
@@ -177,6 +451,80 @@
 "score": 3,
 "hits": [
 "contrastive learning"
+]
+},
+{
+"doi": "10.64898/2026.12.30.777670",
+"title": "CoreSpan: persistence-based selection of edge-preserving co-expression modules in single-cell and spatial transcriptomes",
+"authors": "Im, G.; Nam, D.",
+"abstract": "Gene co-expression modules can change as the correlation threshold varies. We developed CoreSpan to identify groups of genes that remain connected across a range of thresholds. CoreSpan selects non-overlapping components by maximizing size-weighted persistence and retains the original weights of all within-component edges in the input graph. In the mouse hippocampus, a single component distinguished expression patterns shared by CA1 and CA3 pyramidal neurons from those enriched in CA1. In two human fetal intestinal sections, the two highest-ranked CoreSpan modules separated annotated populations more clearly than those identified by hdWGCNA and Smoothie. Retaining the 50 strongest positive correlations per gene before symmetrization preserved the components selected from the full positive graph in both sections. In human midbrain organoids, CoreSpan showed higher mean agreement in edge-weight rankings between discovery and held-out samples than hdWGCNA and CS-CORE with topological overlap at days 30 and 60. Across five culture days, CoreSpan selected three components comprising 51 genes and 485 edges from 9,555 genes in annotated dopaminergic neurons. These components captured distinct temporal patterns associated with translation, axonal development and vesicular trafficking.",
+"date": "2026-12-31",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777670v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 3,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.64898/2026.12.30.777673",
+"title": "Joint cell-state discovery and phenotype prediction through compositional learning",
+"authors": "Ren, T.; Zhao, F.; Danilov, A. V.; Shen, X.; Xia, Z.",
+"abstract": "Relating cell-state composition to patient phenotypes is a central goal of clinical single-cell studies. However, unsupervised clustering can merge transcriptionally similar states with distinct clinical associations. We present scJCP (single-cell Joint Clustering and Prediction), a framework that uses sample-level phenotypes to guide cell-state discovery. scJCP jointly optimizes a probabilistic encoder, soft K-means clustering and a linear predictor that assigns interpretable weights to state proportions. For spatial transcriptomics, scJCP incorporates local tissue structure through a spatially regularized encoder. Simulations show that scJCP recovers subtle survival-associated substates more accurately than unsupervised pipelines. In pancreatic cancer, scJCP maps tissue states associated with survival. In peripheral blood, scJCP predicts age from immune composition, identifies age-related shifts within immune lineages and reveals aging-like immune remodelling in lupus. In liver cancer, scJCP identifies prognostic substates within established cell populations and predicts survival independently of tumour stage. Through deconvolution, scJCP predicts age in blood and stratifies survival in both cancers across independent bulk cohorts. scJCP turns cell-state discovery from a preprocessing step into a supervised learning problem.",
+"date": "2026-12-31",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777673v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 3,
+"hits": [
+"single cell",
+"spatial transcriptomic*"
+]
+},
+{
+"doi": "10.64898/2026.12.30.26371780",
+"title": "Multicenter Study Protocol of Sex-Specific Cancer Risk After Kidney Transplantation",
+"authors": "Afzal, F.; Baumann, V. X.; Hahn, M.; Thamm, A.; Frister, S.; Pizon, M.; Tretter, M.; Halbritter, J.; Dabrock, P.; Budde, K.; Petzold, F.; Karakizlis, H.; Lippert, C.; Hennig, H.; Schapranow, M.-P.; Richter, A. M.",
+"abstract": "Introduction: GeGe4Nephro investigates whether risk factors for post-transplant malignancies (PTMs) differ between women and men after kidney transplantation. We aim to determine whether molecular markers improve post-transplant malignancy (PTM) prediction beyond clinical data alone. Methods: This multicenter longitudinal study combines retrospective and prospective data from kidney transplant recipients in Berlin, Leipzig, and Giessen. We will integrate longitudinal clinical and laboratory data with genetic, epigenetic, and liquid biopsy data where available. We will develop machine-learning models to predict individual PTM risk. We will use unsupervised learning to explore molecular patterns and supervised learning to develop separate risk models for women and men. We will assess model performance separately by sex and update individual risk estimates during follow-up. Results: The clinical dataset spans 1998-2026 and includes 6,569 kidney transplant recipients, 88 of whom had a recorded diagnosis of clear cell renal cell carcinoma (ccRCC). We compared DNA methylation in paired ccRCC and non-tumorous tissue samples from 20 recipients in a discovery cohort (n = 6) and an independent confirmation cohort (n = 14). Both cohorts showed consistent tumor-associated differences in DNA methylation. We are collecting serial blood samples to evaluate circulating tumor cells as potential biomarkers for PTM surveillance. Clinical data harmonization across three centers is ongoing, and model performance has yet to be evaluated. Conclusion: GeGe4Nephro will assess whether adding molecular markers to sex-specific clinical models improves PTM risk prediction. We will develop a web-based demonstrator for nephrologists to assess whether individual risk estimates could guide cancer surveillance after kidney transplantation.",
+"date": "2026-12-31",
+"version": 1,
+"source": "medRxiv",
+"category": "nephrology",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371780v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 3,
+"hits": [
+"DNA methylation",
+"epigenetic*"
 ]
 },
 {
@@ -276,6 +624,31 @@
 "hits": [
 "single cell",
 "spatially resolved"
+]
+},
+{
+"doi": "10.64898/2026.12.31.777695",
+"title": "Learning Fixed Points of Cell-Fate Landscapes by Exact Modular Assembly",
+"authors": "Verma, S.; Gupta, P.; Wang, M.; Grama, A.; Ramkrishna, D.",
+"abstract": "Stable fixed points of gene regulatory networks (GRNs) define cellular phenotypes, and unstable fixed points shape the transitions between them. Finding both is generally difficult since algebraic solvers scale exponentially and simulation methods reach only stable states. We show that under multiplicative Hill regulation, upstream feedback modules at steady state affect downstream modules by rescaling production rates only. This means fixed points and their stability compose deterministically across modules. Our method, CoFix, applies a graph neural network (GNN) and Newton refinement to each module. Trained only on modules of 2 to 8 genes, it recovers the exact fixed-point set in 88% of unseen 7- to 12-gene module pairs versus 75% for Newton's method from 64 random starts per module. In 4,000 randomly parameterized myeloid and colorectal models, our method recovers 50% and 60% of unstable fixed points versus 25% and 55% for random search. Random search recovers more of the stable states overall, so CoFix complements simpler methods rather than replacing them.",
+"date": "2026-12-31",
+"version": 1,
+"source": "bioRxiv",
+"category": "bioinformatics",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.31.777695v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 2,
+"hits": [
+"graph neural network*",
+"neural network*"
 ]
 },
 {
@@ -3462,207 +3835,6 @@
 "hits": [
 "ChIP-seq",
 "chromatin"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-11944931/v1",
-"title": "Identification of Monocyte/Macrophage-Associated Three-Gene Diagnostic Signature for Colorectal Cancer and Functional Characterization via scTenifoldKnk",
-"authors": "Li X, Hu B, Zhang Z.",
-"abstract": " Abstract    Background:  Colorectal cancer (CRC) remains one of the most prevalent malignancies worldwide, and its initiation and progression are profoundly influenced by the tumor immune microenvironment. Monocytes and macrophages are key components of the CRC immune microenvironment; however, their specific molecular mechanisms and diagnostic value remain poorly understood. Moreover, the functional roles of monocyte/macrophage-related genes in CRC development remain to be explored.  Methods:  In this study, we integrated single-cell RNA sequencing (scRNA-seq) data from GSE315534 with bulk transcriptomic data from the GEO (GSE292858, GSE87211) and TCGA (TCGA-COAD, TCGA-READ) databases. We used Seurat to characterize the cellular landscape of CRC and identify monocyte/macrophage subpopulations and performed differential expression analysis between normal and tumor samples. Three machine learning algorithms (LASSO, random forest, and SVM-RFE) were applied to screen for key monocyte/macrophage-related feature genes. A diagnostic nomogram was constructed and externally validated in the TCGA (TCGA-COAD, TCGA-READ) and GSE87211 cohorts. Immune infiltration analysis was performed using ssGSEA, and the regulatory roles of the identified genes were further investigated by in silico gene knockout with scTenifoldKnk.  Results:  Three overlapping monocyte/macrophage-related feature genes (CXCL1, ICAM1, and TIMP1) were identified across the three machine learning methods. Functional enrichment analysis revealed that these genes were primarily involved in innate immunity and inflammatory response pathways. The diagnostic nomogram based on these three genes demonstrated robust discriminatory ability, yielding AUC values of 0.971(GSE292858) in the training set and 0.979 (TCGA) and 0.965 (GSE87211) in the external validation cohorts. Immune infiltration analysis revealed significant correlations between these genes and multiple immune cell types. Furthermore, in silico knockout of CXCL1, ICAM1, and TIMP1 in the GSE315534 scRNA-seq dataset identified 49–70 differentially perturbed genes per knockout, with 30 commonly perturbed genes enriched in immune, metabolic, and ECM-related pathways, suggesting broad transcriptional reprogramming.  Conclusion:  Integrating single-cell RNA sequencing data with multiple machine learning algorithms, we identified CXCL1, ICAM1, and TIMP1 as monocyte/macrophage-related diagnostic biomarkers and potential therapeutic targets in CRC. These findings provide a foundation for further investigation into the role of CXCL1, ICAM1, and TIMP1 in monocyte/macrophage biology in CRC. ",
-"date": "2026-12-24",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11944931/v1",
-"topics": [
-"Single-cell & spatial",
-"Computational & ML biology"
-],
-"topics_short": [
-"Single-cell",
-"ML"
-],
-"slugs": [
-"single-cell-spatial",
-"computational-ml-biology"
-],
-"score": 7,
-"hits": [
-"machine learning",
-"scRNA-seq",
-"single cell"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-11988707/v1",
-"title": "CovGain: improving CpG recovery and sequencing efficiency for scalable whole-genome DNA methylation studies",
-"authors": "Gutierrez-Rodriguez A, Machado-Schiaffino G, Garcia-Vazquez E, Vandeputte M, Allal F, Sánchez-Baizán N.",
-"abstract": " Abstract      Epigenomic research provides insights into phenotypic plasticity and adaptation with implications for biomedicine, ecology and evolution. However, state-of-the-art techniques like Enzymatic Methyl Sequencing (EM-seq) remain financially and computationally demanding.   methylKit   , a widely used analysis software, applies a strand-specific minimum coverage threshold and then, commonly, merges both strands' CpG information to increase coverage. This logic inadvertently discards CpG sites that fail the threshold per strand individually but would pass if merged beforehand. It also reduces final coverage for CpG sites passing due to only one strand, leading to severe information loss. This loss comes from the order of operations, not from the software itself, and can occur in any DNA methylation (DNAm) workflow that filters strands before merging them. Here, we present   CovGain   , an R extension for   methylKit   that implements a combined-strand coverage filtering strategy. Validated using two European seabass (   Dicentrarchus labrax   ) EM-seq datasets representing different tissue types (liver vs. caudal fin) and library strategies (pooling vs. individual samples) across a sequencing depth gradient (2× to 30×),   CovGain   significantly outperformed the standard   methylKit   methodology in CpG recovery. Notably, at 15×,   CovGain   recovered ~ 77% of the CpG sites in the reference genome per sample, a yield the standard method only achieves at 25×, representing a 22.1% increase in CpG recovery. Furthermore, while the standard method at 15× virtually failed to construct a CpG matrix, providing 773,211 CpGs when merging seven samples and 488,949 when merging 24 (allowing 25% missing data),   CovGain   successfully consolidated a matrix of 4,097,186 and 5,050,795 common CpG sites, respectively. This increased CpG recovery did not alter methylation patterns.   CovGain   allows obtaining valuable DNAm data at 15× sequencing depth, reducing costs by approximately 30% per sample and halving bioinformatic storage and processing demands.   CovGain   is a cost-effective and accessible tool that enables researchers to prioritize larger sample sizes over higher sequencing depth, maximizing statistical power in epigenomic studies, particularly at the population scale. Beyond   methylKit   , we recommend applying the coverage threshold to the combined coverage of both strands in any DNAm workflow, to make the most of the sequenced reads.   ",
-"date": "2026-12-24",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11988707/v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 6,
-"hits": [
-"DNA methylation",
-"epigenom*"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-12219675/v1",
-"title": "Tobacco smoking and biological age measured by DNA methylation clocks: a systematic review and meta-analysis",
-"authors": "Shan J, Guan S, Tay JH, Wang W, Ye KX, You Y, Dong J, Luo Y, Zhao J, Li N, Chen C, Lee T, Maier AB, Feng L.",
-"abstract": " Abstract    Tobacco smoking refers to the smoking consumption of products manufactured wholly or partly from tobacco leaf,¹ encompassing the active inhalation and exhalation of emissions from such products. It is a major risk factor for age-related chronic diseases and has been linked to accelerated biological ageing. This systematic review and meta-analysis aimed to quantify the associations between tobacco smoking and deoxyribonucleic acid methylation (DNAm)-based measures of biological age, including DNAm clocks, epigenetic age acceleration (EAA), and age deviation (AgeDev).  Six electronic databases (Embase, Cochrane Central Register of Controlled Trials, PubMed, Ovid, Scopus, and Web of Science) were searched from 1 January 2011 to 15 April 2026. Eligible studies were peer-reviewed, English-language human studies that (1) included adult populations with a mean or median age >18 years; (2) measured DNA methylation (DNAm) in peripheral blood, saliva, buccal cells, skin, sperm, or other clearly reported human biospecimens; and (3) reported an effect estimate for the association between tobacco smoking and DNAm age, EAA, or AgeDev. Cross-sectional and longitudinal observational studies, randomised controlled trials (RCTs), and Mendelian randomisation (MR) studies with at least ten participants in each comparison group were included. When multiple eligible studies drew from the same cohort, the study with the largest sample size was included in the meta-analysis. Risk of bias was assessed using an adapted Newcastle-Ottawa Scale (NOS) or the Strengthening the Reporting of Observational Studies in Epidemiology Using Mendelian Randomisation (STROBE-MR). Random-effects meta-analyses were conducted using standardised effect estimates and their corresponding 95% confidence intervals.  The review included 151 articles, of which 55 contributed to meta-analyses of nine DNAm ageing measures. Compared with never smokers, current smokers had higher EAA across several DNAm clocks. Specifically, current smoking was associated with a 0.667 Standard Deviation (SD) higher GrimAge EAA (β = 0.667, 95% CI, [0.187-1.147]), equivalent to approximately 4.75 additional GrimAge years following rescaling to chronological age (β = 4.75, 95% CI, [1.33-8.17]); a 1.275 SD higher PCGrimAge EAA (β = 1.275, 95% CI, [0.928-1.623]), equivalent to approximately 7.97 additional PCGrimAge years (β = 7.97, 95% CI, [5.80-10.15]); a 0.090 SD higher PhenoAge EAA (β = 0.090, 95% CI, [0.021-0.159]), equivalent to approximately 0.86 additional PhenoAge years (β = 0.86, 95% CI, [0.20-1.52]); and a 0.237 SD higher PCPhenoAge EAA (β = 0.237, 95% CI, [0.176-0.297]), equivalent to approximately 2.05 additional PCPhenoAge years (β = 2.05, 95% CI, [1.52-2.57]). Current smoking was also associated with higher DunedinPACE (β = 0.654, 95% CI, [0.495-0.814]) and DunedinPoAm (β = 1.025, 95% CI, [0.918-1.132]) compared to never smoking. Between-study heterogeneity was substantial for GrimAge, PCGrimAge EAA and measures of the pace of biological ageing (I² = 87-99%). Twelve studies included longitudinal analyses, with clock-specific evidence on smoking exposure, within-person change, and smoking cessation. Four of the five MR studies reported significant associations between genetically predicted smoking behaviours and higher GrimAge EAA, including current smoking (two studies), smoking initiation (one study) and lifetime smoking (one study). The fifth study reported a significant association between genetic liability to smoking initiation and higher PhenoAge EAA. For several measures of epigenetic ageing, associations were smaller for former smokers than for current smokers, with never smokers as the reference group in both comparisons. No randomised controlled trials evaluated the effect of smoking cessation on DNAm age.  Tobacco smoking is associated with greater DNAm age acceleration, with the clearest evidence for GrimAge, DunedinPACE and DunedinPoAm. Longitudinal and MR analyses warrant further investigations, as it remains uncertain whether smoking cessation can reverse DNAm alterations. Future studies should assess the effect of smoking cessation on DNAm and clinical outcomes, and determine whether changes in DNAm age are associated with subsequent clinical outcomes. ",
-"date": "2026-12-24",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12219675/v1",
-"topics": [
-"Epigenetics & chromatin"
-],
-"topics_short": [
-"Epigenetics"
-],
-"slugs": [
-"epigenetics-chromatin"
-],
-"score": 6,
-"hits": [
-"DNA methylation",
-"epigenetic*"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-12047779/v1",
-"title": "Genomic, Transcriptomic, and Proteomic Characterization of MYC Amplification in Canine Osteosarcoma: Towards a Clinically Deployable ddPCR Assay",
-"authors": "Garg A, McGee LE, Beck JA, Edmondson EF, Warner A, Butcher D, Mazcko C, LeBlanc AK.",
-"abstract": " Abstract       Background:   Osteosarcoma (OS) is a highly heterogeneous malignancy, and current clinical stratification based on histologic response and clinicopathologic features fails to capture its underlying molecular diversity. Prior integrated multiomic profiling identified   MYC   amplification as a recurrent alteration potentially associated with poor prognosis in canine OS, mirroring emerging evidence in pediatric and young adult human OS.   Experimental design:   Here, we developed and validated a clinically deployable droplet digital PCR (ddPCR) assay to detect   MYC   amplification in canine tumor tissue and cell lines, and evaluated its concordance with whole-genome sequencing (WGS) and immunohistochemistry (IHC).   Results:   Across 62 primary tumors and 24 cell lines,   MYC   amplification was detected in 53.2% and 76% of samples, respectively. ddPCR-based copy number measurements showed strong, highly significant correlation with WGS-derived copy number in both frozen (r = 0.914) and FFPE (r = 0.838) tissues. In contrast, IHC showed only low-to-moderate correlation with genomic measurements, consistent with imperfect translation of gene dosage into protein expression. Transcriptomic analysis revealed that   MYC   -amplified tumors exhibited increased   MYC   expression, enrichment for an immune-desert tumor microenvironment, and upregulation of MYC targets, glycolysis, and oxidative phosphorylation pathways.   Conclusion:   These findings support ddPCR as a reliable, accessible alternative to WGS for identifying   MYC   amplification in routine veterinary diagnostic workflows using FFPE tissue. This assay could enable early molecular stratification of canine OS patients, thereby inform prognosis, treatment planning, and clinical trial design, while further supporting the use of canine OS as a translational model for MYC-driven disease in humans.   Translational relevance:    MYC   amplification is an emerging prognostic biomarker in pediatric/young adult and canine osteosarcoma, yet no clinically deployable assay exists to detect it in routine diagnostic tissue obtained from canine patients. Whole-genome sequencing remains impractical for widespread adoption due to cost and infrastructure demands. Here, we developed and validated a droplet digital PCR assay that reliably detects   MYC   amplification directly from formalin-fixed paraffin-embedded tissue, showing strong concordance with whole-genome sequencing and complementary insights from immunohistochemistry. Because canine osteosarcoma closely recapitulates human disease biology, this assay provides a practical tool for molecular stratification in veterinary clinical trials while advancing canine osteosarcoma as a translational model for MYC-driven disease in humans.   ",
-"date": "2026-12-24",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12047779/v1",
-"topics": [
-"Cancer genomics"
-],
-"topics_short": [
-"Cancer"
-],
-"slugs": [
-"cancer-genomics"
-],
-"score": 4,
-"hits": [
-"tumo* microenvironment",
-"whole genome sequencing"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-12230964/v1",
-"title": "hesjc: compact storage and rapid splicing and expression analysis of bulk, single-cell and long-read RNA-seq alignments",
-"authors": "Guo W.",
-"abstract": " Abstract    Quantitative analyses of RNA-seq data use the positions, splice junctions and flags of the aligned reads, but not their sequences. They nevertheless start from BAM files, which are large and have to be decompressed and parsed again by every tool. Tables of junction or gene counts are small, but the rules by which reads were counted can no longer be changed. Here we present hesjc, a file format and program that separates the storage of alignments from the choice of counting rules. Identical alignments are stored once with their number, and filters are applied only during analysis. The files are divided into indexed blocks, which allows random access to any gene or region and processing of whole samples without loading them into memory. The format supports bulk, single-cell, spatial and long-read data, and cells can be clustered and annotated from the same files. For eight human samples, the files were 103 times smaller than BAM and 56 times smaller than CRAM files. A BAM file with 87 million alignments was converted in 8 s, after which junctions, genes and base coverage were quantified 51, 11 and 31 times faster than with regtools, featureCounts and mosdepth. The results were highly concordant with those of these tools (r ≥ 0.998). The same files reproduced more than 99.9% of the splicing events defined by rMATS, Shiba, LeafCutter and DEXSeq from BAM files, and 98% of the differentially expressed genes were shared with featureCounts and DESeq2. For programs that require BAM files, alignments can be reconstructed with the reference sequence in place of the reads. hesjc thus allows large RNA-seq collections to be stored compactly and reanalysed under different counting rules without returning to the BAM files. ",
-"date": "2026-12-24",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12230964/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 4,
-"hits": [
-"single cell"
-]
-},
-{
-"doi": "10.64898/2026.12.22.776244",
-"title": "Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families",
-"authors": "Dong, C.; Zhu, H.; Chen, J.; Yang, Y.; Jiang, C.; Zhang, J.; Zeng, L.; Zhang, Y.; Wu, J.; Sun, Y.; Guo, F.-B.; Zhang, C.",
-"abstract": "Anti-CRISPRs (Acrs) are difficult to identify from genomic data because they are rare, rapidly evolving, and often lack recognizable sequence conservation, making false positives a major bottleneck in experimental screening. Based on sequence-structure fusion, a rare-event discovery method was developed for Acr identification under genomic imbalance, together with structure-guided matching to prioritize likely inhibitory types. Applied to large-scale genomic data, 30 SpyCas9-targeting candidates were prioritized for experimental testing. Seven candidates exhibited inhibitory activity and represented two previously uncharacterized AcrIIA families and one recently described family. Among them, Acr-2 (AcrIIA41.2) showed stronger inhibition of SpyCas9 than the widely used AcrIIA4 under the same bacterial assay conditions. AlphaFold3-based modeling further suggested that AcrIIA41.2 may engage multiple interfaces within SpyCas9, providing a plausible structural basis for its strong activity. The method was independently evaluated on 84 de novo-designed proteins. The balanced CMF_SO model recovered 10 of the 14 active proteins while correctly rejecting 43 of the 70 inactive proteins, yielding a more favorable trade-off between retaining active candidates and eliminating inactive ones than existing predictors evaluated here. Together, these results expand the known repertoire of SpyCas9 inhibitors and establish a practical reference for discovering rare, rapidly evolving functional proteins.",
-"date": "2026-12-24",
-"version": 1,
-"source": "bioRxiv",
-"category": "bioinformatics",
-"url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776244v1",
-"topics": [
-"Computational & ML biology"
-],
-"topics_short": [
-"ML"
-],
-"slugs": [
-"computational-ml-biology"
-],
-"score": 3,
-"hits": [
-"language model*"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-11995134/v1",
-"title": "Endothelial BMP2 links vascular dysfunction to hair follicle changes in alopecia areata",
-"authors": "Wang F, Yang R, Wang X, Zhang W, Li J, Zhou S.",
-"abstract": " Abstract    Alopecia areata (AA) is an autoimmune hair loss disorder associated with immune dysregulation and perifollicular inflammation. However, the contribution of vascular endothelial cells to the hair follicle microenvironment remains unclear. This study investigated AA-related molecules and the potential role of endothelial BMP2 in inflammatory vascular dysfunction. Bulk RNA sequencing, machine learning, single-cell RNA sequencing, and spatial transcriptomics were integrated, with CellChat and in silico knockout analyses used to explore potential cell–cell communication and regulatory effects. An IFN-γ-induced inflammatory model was established in human umbilical vein endothelial cells (HUVECs), followed by treatment with recombinant human BMP2 (rhBMP2) or the BMP type I receptor inhibitor LDN-193189. BMP2 was identified as a candidate gene predominantly expressed in vascular endothelial cells. CellChat predicted BMP2–BMPR1A/BMPR2 communication between endothelial and hair follicle-related cells, while spatial transcriptomics localized BMP2 to hair follicle structures and adjacent regions. IFN-γ reduced BMP2 expression and impaired HUVEC viability, proliferation, and tube formation, while increasing apoptosis. rhBMP2 partially restored BMP/SMAD1 signaling and improved these functional changes, whereas LDN-193189 attenuated the effects of rhBMP2. Together, these findings suggest that endothelial BMP2 may link AA-associated vascular dysfunction with changes in the hair follicle microenvironment, while exogenous BMP2 partially alleviates IFN-γ-induced endothelial dysfunction. ",
-"date": "2026-12-24",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-11995134/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 3,
-"hits": [
-"single cell",
-"spatial transcriptomic*"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-9968693/v1",
-"title": "Development and Validation of an Optimal Prognostic Model for Recurrence and Metastasis in Locally Advanced Triple-Negative Breast Cancer by Integrating Machine Learning with Multi-Omics Analysis",
-"authors": "Jiang R, Chen J, Peng Z, Dong F, Wang W, Zhang H, Xu J, Dong Z.",
-"abstract": " Abstract       Introduction:   Triple-negative breast cancer (TNBC) is an aggressive subtype of breast cancer with high recurrence and metastasis rates. Accurate prognostic prediction is crucial for guiding individualized treatment strategies. This study aimed to develop and validate an optimal multi-omics prognostic model for recurrence and metastasis in locally advanced TNBC by integrating genomic, transcriptomic, and epigenomic data with clinical features.   Methods:   A retrospective cohort of 81 patients with locally advanced TNBC treated between 2018 and 2022 was analyzed. Multi-omics profiling included whole-genome sequencing (WGS-seq), RNA sequencing (RNA-seq), and whole-genome bisulfite sequencing (WGBS-seq). Clinical and follow-up data, including progression-free survival (PFS), were collected. Candidate prognostic features were identified via univariate COX regression, followed by LASSO-COX and stepwise multivariate analysis to construct a predictive model. A nomogram integrating omics and clinical variables was developed, and model performance was evaluated using time-dependent ROC curves, calibration plots, and Kaplan–Meier survival analysis.   Results:   Five omics-based features (   RN7SL852P   CNV,   FBXO18   CNV,   PAUPAR_RCN1   expression,   SMARCA4   CNV,   TNFRSF19   methylation) and three clinical variables (Ki-67, cTNM stage, lymphovascular invasion) were selected for the final nomogram. Patients stratified as high-risk had significantly poorer PFS than low-risk patients (log-rank P = 0.0015). The model demonstrated excellent discriminative ability, with time-dependent AUCs of 0.932, 0.897, and 0.828 at 12-, 24-, and 36-months, respectively, and good calibration across time points.   Conclusion:   The integrative multi-omics and clinical nomogram provides an accurate and robust tool for predicting recurrence and metastasis in patients with locally advanced TNBC. It offers potential utility for personalized risk stratification and therapeutic decision-making in clinical practice.   ",
-"date": "2026-12-24",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-9968693/v1",
-"topics": [
-"Computational & ML biology"
-],
-"topics_short": [
-"ML"
-],
-"slugs": [
-"computational-ml-biology"
-],
-"score": 3,
-"hits": [
-"machine learning"
 ]
 }
 ]
