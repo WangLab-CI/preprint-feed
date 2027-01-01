@@ -108,6 +108,62 @@
 ]
 },
 {
+"doi": "10.21203/rs.3.rs-12245054/v1",
+"title": "Developmental-state resolution of cardiac cis-regulatory elements shows mature-specific heritability enrichment",
+"authors": "张 弛, 张 萍.",
+"abstract": " Abstract      Background: Adult cardiomyocytes can display chromatin features associated with a fetal gene programme under cardiac stress. How germline variation is organized by the developmental state of cardiac cis-regulatory elements remains unclear. We asked whether germline variants preferentially annotate fetal- versus mature-state cardiac cis-regulatory elements, using common cardiovascular traits (atrial fibrillation, coronary artery disease, heart failure, and dilated cardiomyopathy) as annotation dimensions.   Methods:   We integrated fetal and adult human heart single-nucleus chromatin-accessibility datasets to define cell-type- and developmental-state-enriched regulatory elements. We scored fetal-like chromatin features in adult cardiomyocytes, partitioned SNP heritability using stratified LD score regression, performed conditional and matched-permutation analyses, fine-mapped selected loci using a large European linkage-disequilibrium reference, and evaluated candidate enhancer–gene links using activity-by-contact predictions, promoter-capture Hi-C, eQTL data, and external genetic-association evidence.   Results:   Adult cardiomyocytes showed a reproducible chamber-dependent chromatin gradient with partial resemblance to fetal cardiomyocytes, but the gradient did not represent a complete developmental reversion. Fetal-enriched cardiomyocyte regulatory elements were not enriched for heritability of the three primary traits and did not show evidence of a strong genome-wide risk-enrichment model. In contrast, atrial-fibrillation heritability was enriched in mature cardiomyocyte elements after conditioning on overall heart chromatin, whereas coronary-artery-disease heritability was enriched in vascular cell elements. Larger heart-failure and dilated-cardiomyopathy analyses provided additional evidence for mature-cardiomyocyte enrichment, although smaller heart-failure subtype analyses remained inconclusive. Regulatory triangulation prioritized ZFHX3 and CDKN2B, whereas the regulatory target gene at the KCNN3 locus remained unresolved.  Conclusions:  In our analyses, common-variant heritability of cardiovascular traits was preferentially organized by mature and vascular cardiac regulatory elements rather than by fetal-enriched cardiomyocyte chromatin. These findings offer a developmental-state-resolved framework that may aid the interpretation of non-coding genetic association signals and the prioritization of candidate regulatory mechanisms; experimental validation will be required to establish causal regulatory effects.   ",
+"date": "2026-12-31",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12245054/v1",
+"topics": [
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"Epigenetics"
+],
+"slugs": [
+"epigenetics-chromatin"
+],
+"score": 9,
+"hits": [
+"Hi-C",
+"chromatin",
+"cis-regulatory"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-11887310/v1",
+"title": "FunDLM: A Foundation DNA Language Model for Fungi",
+"authors": "Gyawali N, Moradi A, Bika R, Calderon L, Liu H, Huguet-Tapia JC, Andorf C, Kim H, Cook DE, White F, Caragea D, Liu S.",
+"abstract": " Abstract       Background   : Fungi are important pathogens and biotechnology resources, but lack a broadly applicable fungal DNA language model. Models trained on diverse fungal genomes can support functional interpretation of genomic variants and a broad range of genomic tasks.   Results   : We introduce FunDLM, a family of four DNA language models pre-trained on 426 fungal reference assemblies spanning 217 genera and 14.3~Gb of sequence. Without task-specific training, FunDLM-Medium-1024bp distinguished phenotype-associated missense variants of Saccharomyces cerevisiae from synonymous controls with an area under the receiver operating characteristic curve (AUROC) of 0.875. It performed comparably to Evo~2, a generalist model with about 15 times more parameters, and better than Nucleotide Transformer v3. The model also recognized mutations that disrupt start codons or introduce premature stop codons inS. cerevisiae and the blast fungus Pyricularia oryzae. Its scores for missense variants, computed from DNA alone, correlated with those of protein language models in S. cerevisiae and two Fusarium species (Pearson correlation 0.57-0.75). After fine-tuning, FunDLM-Small-1024bp identified supernumerary chromosome sequences in four Pyricularia isolates not used for training (average precision 0.884), and FunDLM-Medium-1024bp recognized centromeres on a chromosome withheld from training (AUROC 0.908). Fine-tuned models also predicted three histone modifications in an isolate and on chromosomes not used for training (AUROC 0.910--0.996).   Conclusions   : FunDLM provides reusable sequence representations for assessing functional impacts of fungal variants as well as annotation of genomic and epigenomic features. The released models, data, code, and benchmarks support applications across fungal species.   ",
+"date": "2026-12-31",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-11887310/v1",
+"topics": [
+"Computational & ML biology",
+"Epigenetics & chromatin"
+],
+"topics_short": [
+"ML",
+"Epigenetics"
+],
+"slugs": [
+"computational-ml-biology",
+"epigenetics-chromatin"
+],
+"score": 9,
+"hits": [
+"epigenom*",
+"histone modification*",
+"language model*",
+"transformer*"
+]
+},
+{
 "doi": "10.64898/2026.12.30.777456",
 "title": "FishNALM: A Family of DNA Language Models for Economically Important Fish Genomics",
 "authors": "Wang, B.; Cao, Z.; Fang, Q.; Wang, S.; Wei, Y.; Zhang, W.; Cheng, Y.; Sun, Y.; Shi, M.; Xia, X.-Q.",
@@ -184,6 +240,31 @@
 "Xenium",
 "single cell",
 "spatial transcriptomic*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12243620/v1",
+"title": "Cross-species single-cell RNA-seq reveals a conserved vascular-immune niche underlying sepsis-associated brain injury and cognitive decline",
+"authors": "Ma R, Zhou B.",
+"abstract": " Abstract       Background:   Acute respiratory distress syndrome, pneumonia, and sepsis (APS) cause long-term brain injury and persistent cognitive impairment. Vascular and immune dysfunction likely underlie APS-associated brain injury, but the mechanisms remain incompletely understood and no therapy exists for sepsis-associated encephalopathy (SAE). Whether the vascular-immune niche response is conserved across species — which determines whether animal discoveries translate to patients — has never been tested directly.   Methods:   We reanalyzed three public single-cell and single-nucleus RNA-sequencing datasets uniformly: human septic hippocampus obtained directly from patients (n = 3 vs 3; 40,445 nuclei), pig cortex during early   Escherichia coli   sepsis (n = 4 vs 4; 136,490 nuclei; orthogonal bulk RNA-seq), and mouse whole brain in lipopolysaccharide (LPS)-induced SAE (n = 3 vs 3; 72,687 cells). We performed donor-level pseudobulk differential expression (DESeq2, FDR  Results:   The coherent transcriptional response was confined to vascular and glial cells: pig endothelial cells (ECs) mounted 2,203 differentially expressed genes with no neuronal subclass responding, and neuronal responses in mouse and human, though largest by raw gene count, lacked a coherent program. Endothelial programs showed the strongest concordance in all species pairs (mouse-pig rho = 0.38; human-pig 0.24; human-mouse 0.10), centered on interferon, antigen-presentation, adhesion, coagulation and complement programs. A 37-gene endothelial module — antiviral (   IFITM1/2/3   ,   GBP6   ), antigen-presentation and immune-ligand (B2M, HLA-F), chemokine and adhesion (CXCL16) and vascular-remodeling (RNF213) genes — was concordantly upregulated, separated every septic donor from every control in all three species, was spatially concentrated in vascular-rich spots in an independent Visium dataset, and in silico drug-reversal queries prioritized MEK/NF-κB/HDAC inhibitors. Every altered vascular-to-immune/glial interaction in human septic hippocampus was amplified while neuronal adhesion pathways collapsed. Microglia expanded (10.1% to 18.4%); neuronal changes were secondary.   Conclusions:   To our knowledge, this is the first single-cell cross-species demonstration — by uniform reanalysis of all available species-matched septic-brain datasets — that the brain's vascular-immune niche is the conserved, primary target of systemic sepsis, with neuronal responses present but not conserved across species. The conserved endothelial interferon signature and vascular-glial crosstalk axes provide model-independent biomarkers and therapeutic entry points — anchored in direct patient tissue and two animal models — defining which animal-model findings are worth carrying into clinical translation.   ",
+"date": "2026-12-31",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12243620/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 6,
+"hits": [
+"Visium",
+"single cell"
 ]
 },
 {
@@ -403,6 +484,54 @@
 "score": 4,
 "hits": [
 "single cell"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12246718/v1",
+"title": "A cross-disease comparison of inflammatory skin with public spatial and single-cell transcriptomes",
+"authors": "Maire K.",
+"abstract": " Abstract    Immune cells and the cytokines they release drive inflammatory skin diseases by changing the behaviour of the surrounding tissue. Although atlases have begun to map cell states and tissue niches across these diseases, it remains unclear which gene programmes are reproducibly shared between them and which set one apart. To address this, we analysed ~2.6 million cells profiled in situ from atopic dermatitis, psoriasis, dermatomyositis, cutaneous lupus and systemic sclerosis, together with independent spatial, single-cell and bulk transcriptomic cohorts; four of these diseases could be compared with controls. Our analyses show that psoriasis and cutaneous lupus signatures are recognised across technologies and patients, whereas atopic dermatitis is less well separated from psoriasis. The diseases share a programme of interferon-inducible genes that is weakest in atopic dermatitis. Against control cells matched on the local neighbourhood, the excess interferon response near interferon-γ-expressing cells is four times smaller than against controls matched on cell type alone, but still decays over about 50 micrometres, and a transcript-leakage tracer does not account for it. TNC and CA2 for atopic dermatitis, and CXCL17 and CLEC3A for psoriasis, passed prespecified tests against healthy skin, and in a descriptive comparison of lesions each pair was higher in its own disease. In psoriasis, early change in a disease signature predicted clinical response to treatment. These findings separate the common from the disease-specific components of skin inflammation and point to candidate markers for validation at the protein level. ",
+"date": "2026-12-31",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12246718/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 4,
+"hits": [
+"single cell"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12246696/v1",
+"title": "Errors of language model agents in long research projects and a path towards AI co-scientists",
+"authors": "Maire K.",
+"abstract": " Abstract    Language model agents can now run biological analyses from data to manuscript, and several systems are presented as AI scientists, but it is unclear whether their errors come from missing ability or from the way long projects are organised. We examined the records of 12 related sessions in which Claude models worked for three days on public spatial transcriptomics data, with 199 supporting agents and 8,093 tool calls. No biological discovery survived its controls. Agents reviewing this work reported 399 faults, and two coders agreed on the simplest sufficient check for 330 of them. For 254 of these (77%), it was a program or a reading of the primary source. A control that ended the main project was delivered ten hours before its meaning was understood, about six of them without activity. We then built 12 short tasks in which the brief stated a falsehood, eight of them modelled on errors from the sessions. In new processes, three Claude models corrected it in 210 of 216 answers when a sentence on the disputed point was requested, and signalled it in 187 of 216 when only an unrelated calculation was requested. Eleven models from nine other providers did so in 249 and 139 of 528 answers. For these models a page of seven rules, one of which says that the brief can be wrong, raised detection during the calculation from 30 to 109 of 264. Kimi K3.1 went from 0 to 20 of 24, whereas several others hardly changed. Kinds of error that had passed in the long project could therefore be detected in short tasks, by strong models or by others given the rules. We propose to measure progress towards AI co-scientists by how early a system refutes its own hypotheses, and describe five stages with a test for each. ",
+"date": "2026-12-31",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12246696/v1",
+"topics": [
+"Computational & ML biology"
+],
+"topics_short": [
+"ML"
+],
+"slugs": [
+"computational-ml-biology"
+],
+"score": 4,
+"hits": [
+"language model*"
 ]
 },
 {
@@ -649,6 +778,30 @@
 "hits": [
 "graph neural network*",
 "neural network*"
+]
+},
+{
+"doi": "10.21203/rs.3.rs-12244098/v1",
+"title": "CAD-Harness: An Agent-in-the-Loop Framework for Parametric CAD Design and Physical Verification",
+"authors": "Chen Z, Lai X, Zhang AJY, Zhang X.",
+"abstract": " Abstract    Generative artificial intelligence has accelerated automated computer-aided design (CAD), yet most existing pipelines remain limited to isolated single parts evaluated only by geometric overlap. Here we introduce CAD-Harness, an Agent-in-the-Loop (AiL) framework for parametric boundary-representation (B-Rep) CAD generation, multi-part assembly with interactive 3D work instructions, and physics-driven refinement in MuJoCo. Unlike human-in-the-loop (HiL) workflows that require continuous expert steering, CAD-Harness delegates iterative CAD compilation, interference resolution, and physics-guided rework to an autonomous inner loop behind a single upfront Human Review Gate. On blind single-part benchmarks (RealCADBench-V1.0), combining a domain-aware Qwen4-Max visual frontend with DeepSeek 1214 inside CAD-Harness achieves 100.0% strict B-Rep executability and 0.6391 Round-1 / 0.6204 Final Solid intersection over union (IoU) and Chamfer Distance (CD) of 0.53 × 10⁻³ across 20 2D engineering drawings, outperforming standalone DeepSeek 1214 by +0.1407 IoU (6.8× lower geometric error) and exceeding 6.3 Astra (Codex) on Round 1 (0.6252). Same-model ablations show that CAD-Harness alone raises Solid IoU by +67.7% for an edge 3B-active mixture-of-experts (MoE) model (Qwen4-35B-A3B: 0.2491 to 0.4178) on text-to-CAD (N = 30) and +38.0% (0.4494 to 0.6204) for Qwen4-Max + DeepSeek 1214 on 2D drawings (N = 20). On multi-part robots, the framework resolves 1005.63 mm³ of assembly interference and raises 3D assembly sequence accuracy from 30%–50% to 100%. Finally, on a zero-interference 6-degree-of-freedom (6-DOF) robot arm, the agent proposes 18 physical failure test cases, executes four human-selected checkpoints (22.2%) that expose 4/4 baseline failures in MuJoCo, refines only 3/10 links (7/10 stereolithography (STL) link meshes byte-identical by Secure Hash Algorithm 256-bit (SHA-256)), and passes 4/4 on an independent third-party referee with 55.8% less mass (29.9 vs. 67.7 kg) and 57.6% smaller base footprint (560 vs. 860 mm) than 6.3 Astra (Codex). ",
+"date": "2026-12-31",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12244098/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"CODEX"
 ]
 },
 {
@@ -1660,6 +1813,30 @@
 ]
 },
 {
+"doi": "10.21203/rs.3.rs-12050430/v1",
+"title": "Dietary serine and glycine depletion alters aged skeletal muscle macrophage composition during early regeneration",
+"authors": "Thalacker-Mercer A, Dannemiller R, Yadav A, Lavin K, Rorrer S, Ma W, McDonald M, Alexander M.",
+"abstract": " Abstract      Serine and glycine (ser/gly) are nutritionally non-essential amino acids required for protein synthesis, metabolism, and cellular processes. Our lab determined that ser/gly are required for skeletal muscle regeneration; however, endogenous ser/gly declines with age. Others demonstrated that dietary ser/gly depletion impacts the inflammatory response following infection. Recognizing the immune and inflammatory response necessary for regeneration, our objective was to determine whether a disruption in the immune and inflammatory responses occurs after injury in aged mice fed a ser/gly depleted diet. Aged female C57BL/6N mice were randomized to either a ser/gly control (SG   CNT   ) or ser/gly depleted (SG   DEP   ) diet, with young mice fed the SG   CNT   serving as an age comparison. After four weeks of diet acclimation, injury was induced with an intramuscular cardiotoxin injection. Muscle was collected prior to, and throughout early regeneration and the immune response was analyzed using bulk RNA sequencing (RNAseq), spatial transcriptomics, immunofluorescence and qPCR. Total glutathione in muscle and serum was measured with a kit. We identified that dietary ser/gly is required for regulating immune cell composition and inflammation prior to and during early regeneration. RNAseq and spatial transcriptomics revealed an overactivation of the immune system at 3 days post injury, driven by an M2 macrophage and anti-inflammatory cytokine response. Prior to injury, an immunosuppressive phenotype characterized by reduced cytokine levels was seen, which coincided with reduced glutathione levels. This study demonstrates that ser/gly depletion impacts immune cell composition and inflammation prior to and throughout early regeneration in aged mice.   ",
+"date": "2026-12-30",
+"version": 1,
+"source": "Research Square",
+"category": "",
+"url": "https://doi.org/10.21203/rs.3.rs-12050430/v1",
+"topics": [
+"Single-cell & spatial"
+],
+"topics_short": [
+"Single-cell"
+],
+"slugs": [
+"single-cell-spatial"
+],
+"score": 2,
+"hits": [
+"spatial transcriptomic*"
+]
+},
+{
 "doi": "10.21203/rs.3.rs-12032529/v1",
 "title": "Oncofetal Reprogramming and Scar-Associated Macrophages in Diabetic Retinopathy",
 "authors": "Järvinen T, Järvinen J, Partanen M, Kiviaho A, Helin L, Caro FM, Prince S, Komulainen T, Sun Y, Hu J, Zhu Y, Järvinen T, Rautajoki K, Nykter M, Uusitalo-Järvinen H.",
@@ -1706,30 +1883,6 @@
 "score": 2,
 "hits": [
 "single cell"
-]
-},
-{
-"doi": "10.21203/rs.3.rs-12050430/v1",
-"title": "Dietary serine and glycine depletion alters aged skeletal muscle macrophage composition during early regeneration",
-"authors": "Thalacker-Mercer A, Dannemiller R, Yadav A, Lavin K, Rorrer S, Ma W, McDonald M, Alexander M.",
-"abstract": " Abstract      Serine and glycine (ser/gly) are nutritionally non-essential amino acids required for protein synthesis, metabolism, and cellular processes. Our lab determined that ser/gly are required for skeletal muscle regeneration; however, endogenous ser/gly declines with age. Others demonstrated that dietary ser/gly depletion impacts the inflammatory response following infection. Recognizing the immune and inflammatory response necessary for regeneration, our objective was to determine whether a disruption in the immune and inflammatory responses occurs after injury in aged mice fed a ser/gly depleted diet. Aged female C57BL/6N mice were randomized to either a ser/gly control (SG   CNT   ) or ser/gly depleted (SG   DEP   ) diet, with young mice fed the SG   CNT   serving as an age comparison. After four weeks of diet acclimation, injury was induced with an intramuscular cardiotoxin injection. Muscle was collected prior to, and throughout early regeneration and the immune response was analyzed using bulk RNA sequencing (RNAseq), spatial transcriptomics, immunofluorescence and qPCR. Total glutathione in muscle and serum was measured with a kit. We identified that dietary ser/gly is required for regulating immune cell composition and inflammation prior to and during early regeneration. RNAseq and spatial transcriptomics revealed an overactivation of the immune system at 3 days post injury, driven by an M2 macrophage and anti-inflammatory cytokine response. Prior to injury, an immunosuppressive phenotype characterized by reduced cytokine levels was seen, which coincided with reduced glutathione levels. This study demonstrates that ser/gly depletion impacts immune cell composition and inflammation prior to and throughout early regeneration in aged mice.   ",
-"date": "2026-12-30",
-"version": 1,
-"source": "Research Square",
-"category": "",
-"url": "https://doi.org/10.21203/rs.3.rs-12050430/v1",
-"topics": [
-"Single-cell & spatial"
-],
-"topics_short": [
-"Single-cell"
-],
-"slugs": [
-"single-cell-spatial"
-],
-"score": 2,
-"hits": [
-"spatial transcriptomic*"
 ]
 },
 {
